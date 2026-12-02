@@ -854,6 +854,7 @@ void MPVProcess::setSubtitle(int type, int ID) {
 
 void MPVProcess::disableSubtitles() {
 	sendCommand("no-osd set sid no");
+	sendCommand("show-text \"Subtitles off\"");
 }
 
 void MPVProcess::setSecondarySubtitle(int ID) {
@@ -862,6 +863,7 @@ void MPVProcess::setSecondarySubtitle(int ID) {
 
 void MPVProcess::disableSecondarySubtitles() {
 	sendCommand("no-osd set secondary-sid no");
+	sendCommand("show-text \"Secondary Subtitles off\"");
 }
 
 void MPVProcess::setSubtitlesVisibility(bool b) {
