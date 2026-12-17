@@ -1,8 +1,8 @@
 TEMPLATE = app
 LANGUAGE = C++
 
-CONFIG += qt warn_on lrelease
-#CONFIG += release
+CONFIG += qt warn_on
+CONFIG += release
 #CONFIG += debug
 
 QT += network xml
@@ -59,25 +59,6 @@ greaterThan(QT_VERSION, 0x050400) {
 #DEFINES += IDOPT_BUILD
 
 #DEFINES += QT_DISABLE_DEPRECATED_BEFORE=0x050F00
-
-win32 {
-    CONFIG(debug, debug|release) {
-        BUILD_SUBDIR = debug
-    } else {
-        BUILD_SUBDIR = release
-    }
-    QM_SRC_DIR = $${OUT_PWD}/$${BUILD_SUBDIR}
-    QM_DST_DIR = $${OUT_PWD}/$${BUILD_SUBDIR}/translations
-    QMAKE_POST_LINK += $$quote(cmd /c if not exist $$shell_quote($$replace(QM_DST_DIR,"/","\\")) mkdir $$shell_quote($$replace(QM_DST_DIR,"/","\\")))$$escape_expand(\n\t)
-    QMAKE_POST_LINK += $$quote(cmd /c copy /y $$shell_quote($$replace(QM_SRC_DIR,"/","\\")\\)*.qm $$shell_quote($$replace(QM_DST_DIR,"/","\\")))$$escape_expand(\n\t)
-    QMAKE_CLEAN += $${QM_DST_DIR}/*.qm
-} else {
-    QM_SRC_DIR = $${OUT_PWD}/.qm
-    QM_DST_DIR = $${OUT_PWD}/translations
-    QMAKE_POST_LINK += mkdir -p $${QM_DST_DIR}$$escape_expand(\n\t)
-    QMAKE_POST_LINK += cp $${QM_SRC_DIR}/*.qm $${QM_DST_DIR}$$escape_expand(\n\t)
-    QMAKE_CLEAN += $${QM_DST_DIR}/*.qm
-}
 
 contains( DEFINES, SIMPLE_BUILD ) {
 	DEFINES -= SINGLE_INSTANCE
