@@ -84,10 +84,7 @@ UpdateChecker::UpdateChecker(QWidget * parent, UpdateCheckerData * data) : QObje
 
 	if ((!d->enabled) || (days < d->days_to_check)) return;
 
-	QNetworkRequest req(check_url);
-	req.setRawHeader("User-Agent", user_agent);
-	QNetworkReply *reply = net_manager->get(req);
-	connect(reply, SIGNAL(finished()), this, SLOT(gotReply()));
+	sendRequest(check_url, SLOT(gotReply()));
 }
 
 UpdateChecker::~UpdateChecker() {
@@ -97,10 +94,48 @@ UpdateChecker::~UpdateChecker() {
 void UpdateChecker::check() {
 	qDebug("UpdateChecker::check");
 
-	QNetworkRequest req(check_url);
+	sendRequest(check_url, SLOT(gotReplyFromUserRequest()));
+}
+
+void UpdateChecker::sendRequest(const QUrl & url, const char * slot, int redirects_left) {
+	qDebug() << "UpdateChecker::sendRequest:" << url << "redirects left:" << redirects_left;
+
+	QNetworkRequest req(url);
 	req.setRawHeader("User-Agent", user_agent);
 	QNetworkReply *reply = net_manager->get(req);
-	connect(reply, SIGNAL(finished()), this, SLOT(gotReplyFromUserRequest()));
+	// Remember the data needed in case the server answers with a redirection
+	reply->setProperty("redirects_left", redirects_left);
+	reply->setProperty("reply_slot", QByteArray(slot));
+	connect(reply, SIGNAL(finished()), this, slot);
+}
+
+bool UpdateChecker::followRedirect(QNetworkReply * reply) {
+	// Qt only sets this attribute when it has not followed the redirection
+	// by itself (always the case in Qt 5 unless a redirect policy is set).
+	QVariant target = reply->attribute(QNetworkRequest::RedirectionTargetAttribute);
+	if (!target.isValid()) return false;
+
+	int redirects_left = reply->property("redirects_left").toInt();
+	if (redirects_left <= 0) {
+		qDebug("UpdateChecker::followRedirect: too many redirections");
+		return false;
+	}
+
+	QUrl new_url = reply->url().resolved(target.toUrl());
+	qDebug() << "UpdateChecker::followRedirect: redirected from" << reply->url() << "to" << new_url;
+
+	// Only http and https are accepted, and never downgrade from https to http
+	QString scheme = new_url.scheme().toLower();
+	if (scheme != "http" && scheme != "https") return false;
+	if (reply->url().scheme().toLower() == "https" && scheme != "https") {
+		qDebug("UpdateChecker::followRedirect: refusing redirection from https to http");
+		return false;
+	}
+
+	QByteArray slot = reply->property("reply_slot").toByteArray();
+	reply->deleteLater();
+	sendRequest(new_url, slot.constData(), redirects_left - 1);
+	return true;
 }
 
 QString UpdateChecker::parseVersion(const QByteArray & data, const QString & name) {
@@ -130,6 +165,8 @@ void UpdateChecker::gotReply() {
 	QNetworkReply *reply = qobject_cast<QNetworkReply*>(sender());
 
 	if (reply) {
+		if (followRedirect(reply)) return;
+
 		if (reply->error() == QNetworkReply::NoError) {
 			QString version = parseVersion(reply->readAll(), "stable");
 			if (!version.isEmpty()) {
@@ -156,6 +193,8 @@ void UpdateChecker::gotReplyFromUserRequest() {
 	QNetworkReply *reply = qobject_cast<QNetworkReply*>(sender());
 
 	if (reply) {
+		if (followRedirect(reply)) return;
+
 		if (reply->error() == QNetworkReply::NoError) {
 			QString version = parseVersion(reply->readAll(), "unstable");
 			if (!version.isEmpty()) {

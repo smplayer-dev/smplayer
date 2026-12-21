@@ -24,6 +24,7 @@
 #include <QUrl>
 
 class QNetworkAccessManager;
+class QNetworkReply;
 class UpdateCheckerData;
 
 class UpdateChecker : public QObject {
@@ -48,6 +49,14 @@ signals:
 	void errorOcurred(int error_number, QString error_str);
 
 protected:
+	// Sends a GET request to url. When the request finishes, the slot is called.
+	// "slot" must be given with the SLOT() macro. Redirections are followed
+	// manually (up to redirects_left times), so it works with any version of Qt.
+	void sendRequest(const QUrl & url, const char * slot, int redirects_left = 5);
+	// Returns true if the reply was a redirection and a new request has been
+	// sent (in that case the reply has been scheduled for deletion).
+	bool followRedirect(QNetworkReply * reply);
+
 	void saveVersion(QString v);
 	static QString formattedVersion(const QString & version);
 	static QString parseVersion(const QByteArray & data, const QString & name);
