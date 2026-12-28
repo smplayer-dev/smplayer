@@ -1,119 +1,113 @@
-This document explains how to compile and install SMPlayer.
+This document explains how to build SMPlayer.
 
-Compiling SMPlayer should be easy. It only depends on Qt 4.
-
-
-1) How to make a deb package
-2) How to make a rpm package
-3) Generic compilation
-4) Changing installation path
-5) How to compile in Windows
+SMPlayer requires Qt 5 or Qt 6. Qt 4 is no longer supported.
 
 
-1) How to make a deb package
-----------------------------
-You need to install a compiler and some development packages:
-sudo apt-get install zlib1g-dev fakeroot build-essential devscripts debhelper g++
-
-You also need either Qt 5 or Qt 6.
-
-This will install the development packages of Qt 6:
-
-sudo apt-get install qt6-base-dev qt6-base-dev-tools qt6-tools-dev qt6-tools-dev-tools \
-                     libqt6opengl6-dev libqt6core5compat6-dev qt6-declarative-dev \
-                     qt6-declarative-dev-tools \
-                     qt6-base-private-dev --no-install-recommends
-
-This will install the development packages of Qt 5:
-
-sudo apt-get install qtbase5-dev qt5-qmake qtscript5-dev \
-                     qttools5-dev-tools qtbase5-private-dev qtdeclarative5-dev \
-                     libqt5webkit5-dev libqt5opengl5-dev --no-install-recommends
-
-Now run ./create_deb.sh
+1) Building packages with GitHub Actions (recommended)
+2) Compiling on Linux
+3) Making a deb package locally
+4) Changing the installation path
 
 
-2) How to make a rpm package
-----------------------------
-Building a rpm package is not easy. Better get a binary package from
-this repository:
-https://software.opensuse.org/download.html?project=home%3Asmplayerdev&package=smplayer
+1) Building packages with GitHub Actions (recommended)
+------------------------------------------------------
+The repository includes workflows that build packages for Linux, Windows
+and macOS, so you don't need to set up a build environment.
+
+  a) Fork https://github.com/smplayer-dev/smplayer
+  b) Open the "Actions" tab of your fork and enable the workflows.
+  c) Select a workflow, press "Run workflow" and choose the branch.
+  d) When the run finishes, download the package from the "Artifacts"
+     section of the run page (you need to be logged in to GitHub).
+
+Available workflows:
+
+  Debian                   Build deb packages
+  Ubuntu                   Build Ubuntu Packages
+  Fedora, openSUSE         Build rpm packages
+  Windows (Qt 5.15)        Build Windows Packages
+  Windows (Qt 6.8)         Build Windows Packages with Qt 6.8
+  Windows (Qt 5.6)         Build Windows Packages with Qt 5.6
+  Windows (no YouTube)     Build Windows Package - noyt (for the Windows Store)
+  macOS Apple Silicon      Build SMPlayer on Mac OS (arm64 - qt5)
+                           Build SMPlayer on Mac OS (arm64 - qt6)
+  macOS Intel              Build SMPlayer on Mac OS (x86_64 - qt5)
+                           Build SMPlayer on Mac OS (intel - qt6)
+
+These workflows are also available, but they build the code from the
+official repository, NOT the code in your fork:
+
+  AppImage                 Build Appimage (Ubuntu 22)
+  Arch Linux               Build Archlinux package
+  Flatpak                  Build flatpak packages
+
+The exact steps used to build each package can be found in the
+.github/workflows/ directory.
 
 
-3) Generic compilation
-----------------------
-(obsolete)
+2) Compiling on Linux
+---------------------
+You also need mpv or mplayer to run SMPlayer.
 
+Install the dependencies (these are the package names for Debian and
+Ubuntu; other distributions use different names).
 
-4) Changing installation path
------------------------------
-By default smplayer will be installed in /usr/local. You can change it by
-using PREFIX and DESTDIR.
+For Qt 6:
 
-Examples:
-make PREFIX=/usr
-make PREFIX=/usr install
+sudo apt-get install build-essential zlib1g-dev qt6-base-dev qt6-base-dev-tools \
+                     qt6-base-private-dev qt6-declarative-dev qt6-5compat-dev \
+                     qt6-tools-dev-tools qt6-l10n-tools --no-install-recommends
 
-That would install smplayer under /usr.
+For Qt 5:
 
-DESTDIR will be useful for package maintainers.
+sudo apt-get install build-essential zlib1g-dev qtbase5-dev qt5-qmake \
+                     qtbase5-private-dev qtdeclarative5-dev qttools5-dev-tools \
+                     libqt5opengl5-dev --no-install-recommends
 
-make PREFIX=/usr
-make PREFIX=/usr DESTDIR=/tmp/ install
+Get the source code:
 
-That would compile smplayer for /usr but in fact it will be installed in
-/tmp/usr/
-
-
-5) How to compile in Windows
-----------------------------
-Download components:
-Download latest QT Windows Installer:
-https://download.qt.io/archive/qt/5.14/5.14.2/qt-opensource-windows-x86-5.14.2.exe
-
-Download latest portable GIT for Windows:
-https://git-scm.com/download/win
-
-Install components:
-Install latest QT Windows Installer with all/full options.
-Hint:
-If you don't have an QT account, disable internet connection before start QT Installer.
-
-Start PortableGit installer to extract all files.
-copy the contents of "mingw32" folder to C:\Qt\Qt5.14.2\5.14.2\mingw73_32 and overwrite existing files
-
-Compile:
 git clone https://github.com/smplayer-dev/smplayer.git
 cd smplayer
-Call compile_windows.cmd nosmtube (don't compile SMTube)
 
-SMPlayer application will be found in .\src\release
-SMPlayer translation files (.qm) will be found in .\src\translation
-SMPlayer webserver application will be found in .\webserver
+Compile and install with Qt 6:
 
-Necessary files to run SMPLayer:
-Root directory:
-libcrypto-1_1.dll
-libgcc_s_dw2-1.dll
-libssl-1_1.dll
-libstdc++-6.dll
-libwinpthread-1.dll
-Qt5Core.dll
-Qt5DBus.dll
-Qt5Gui.dll
-Qt5Network.dll
-Qt5Qml.dll
-Qt5Script.dll
-Qt5Widgets.dll
-Qt5Xml.dll
-simple_web_server.exe
-smplayer.exe
+make QMAKE=qmake6 LRELEASE=/usr/lib/qt6/bin/lrelease
+sudo make install
 
-Create folder "translation" and put all translation files (.qm) from compiled source code folder ".\src\translation" in that folder
-Create folder "platforms" and put "qwindows.dll" files from C:\Qt\Qt5.14.2\5.14.2\mingw73_32\plugins\platforms in that folder
-Create folder "mplayer" and put mplayer application executable in that folder
-Create folder "mpv" and put mpv application executable in that folder
+Compile and install with Qt 5:
 
-Qt5 DLL files could be found in C:\Qt\Qt5.14.2\5.14.2\mingw73_32\bin
-lib DLL files could be found in C:\Qt\Qt5.14.2\Tools\QtCreator\bin, C:\Qt\Qt5.14.2\Tools\mingw730_32\bin and C:\Qt\Qt5.14.2\5.14.2\mingw73_32\bin
+make QMAKE=/usr/lib/qt5/bin/qmake LRELEASE=/usr/lib/qt5/bin/lrelease
+sudo make install
 
+
+3) Making a deb package locally
+-------------------------------
+Install the Qt 5 dependencies listed above, plus:
+
+sudo apt-get install fakeroot devscripts debhelper
+
+Then run:
+
+QT_SELECT=qt5 ./create_deb.sh
+
+
+4) Changing the installation path
+---------------------------------
+By default SMPlayer is installed in /usr/local. You can change it with
+PREFIX and DESTDIR. Add the QMAKE and LRELEASE variables from section 2
+to the first command.
+
+Example:
+
+make PREFIX=/usr
+sudo make PREFIX=/usr install
+
+That would install SMPlayer under /usr.
+
+DESTDIR is useful for package maintainers:
+
+make PREFIX=/usr
+make PREFIX=/usr DESTDIR=/tmp/smplayer install
+
+That compiles SMPlayer for /usr, but the files are copied to
+/tmp/smplayer/usr/
