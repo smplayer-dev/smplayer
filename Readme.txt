@@ -17,21 +17,34 @@
 
     -------------------------------------------------------------------------
 
-    SMPlayer intends to be a complete front-end for MPlayer, from basic
-    features like playing videos, DVDs, and VCDs to more advanced features
-    like support for MPlayer filters and more.
+    SMPlayer is a free and open-source media player for Windows, Linux and
+    macOS. It is a graphical front-end for the mpv and MPlayer playback
+    engines, and can play virtually all video and audio formats.
 
-    To know how to compile and install smplayer please read Install.txt.
+    Main features:
 
-    There are available two optional packages: smplayer-themes and smplayer-skins.
-    They contain some icon themes and skins for smplayer and it's highly recommended
-    that you install them too.
+      * Plays MP4, MKV, AVI, WebM, MOV, MPEG, H.264, MP3, FLAC and many
+        other formats and codecs.
+      * Remembers your settings for each file: resume where you left off,
+        with the same audio track, subtitles and volume.
+      * Plays videos from YouTube and other video-sharing sites (via yt-dlp).
+      * Searches and downloads subtitles from opensubtitles.org.
+      * Offers video and audio filters, speed control, a video equalizer,
+        thumbnail previews, casting to other devices and more.
+      * Includes several skins and icon themes.
+      * Is available in over 30 languages.
 
-    Visit the web for updates:
-    http://www.smplayer.info
+    For instructions on how to compile and install SMPlayer, please read
+    Install.txt.
 
-    Support forum:
-    http://forum.smplayer.info
+    Two optional packages, smplayer-themes and smplayer-skins, provide icon
+    themes and skins for SMPlayer. Installing them is highly recommended.
+
+    SMPlayer is released under the GNU General Public License (GPL).
+
+    Website: https://www.smplayer.info
+
+    Bug reports: https://github.com/smplayer-dev/smplayer/issues
 
     -------------------------------------------------------------------------
 
