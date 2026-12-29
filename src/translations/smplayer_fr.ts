@@ -221,7 +221,7 @@ Voulez-vous l&apos;écraser&#xa0;?</translation>
     <message>
         <location filename="../actionseditor.cpp" line="256"/>
         <source>&amp;Change shortcut...</source>
-        <translation>&amp;Changer le raccourci...</translation>
+        <translation>Changer le &amp;raccourci...</translation>
     </message>
 </context>
 <context>
@@ -252,7 +252,7 @@ Voulez-vous l&apos;écraser&#xa0;?</translation>
     <message>
         <location filename="../audioequalizer.cpp" line="203"/>
         <source>&amp;Preset</source>
-        <translation>Préselection</translation>
+        <translation>&amp;Présélection</translation>
     </message>
     <message>
         <location filename="../audioequalizer.cpp" line="204"/>
@@ -465,7 +465,7 @@ Voulez-vous l&apos;écraser&#xa0;?</translation>
     <message>
         <location filename="../basegui.cpp" line="2040"/>
         <source>&amp;Recent files</source>
-        <translation>&amp;Fichiers récents</translation>
+        <translation>Fi&amp;chiers récents</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1765"/>
@@ -490,7 +490,7 @@ Voulez-vous l&apos;écraser&#xa0;?</translation>
     <message>
         <location filename="../basegui.cpp" line="1789"/>
         <source>&amp;Normal speed</source>
-        <translation>&amp;Vitesse normale</translation>
+        <translation>Vitesse &amp;normale</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1791"/>
@@ -526,7 +526,7 @@ Voulez-vous l&apos;écraser&#xa0;?</translation>
     <message>
         <location filename="../basegui.cpp" line="1800"/>
         <source>&amp;Fullscreen</source>
-        <translation>&amp;Plein écran</translation>
+        <translation>P&amp;lein écran</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1801"/>
@@ -541,14 +541,14 @@ Voulez-vous l&apos;écraser&#xa0;?</translation>
     <message>
         <location filename="../basegui.cpp" line="2080"/>
         <source>&amp;Aspect ratio</source>
-        <translation>R&amp;apport largeur/hauteur</translation>
+        <translation>Rapport largeur/&amp;hauteur</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="2119"/>
         <location filename="../basegui.cpp" line="3638"/>
         <location filename="../basegui.cpp" line="3652"/>
         <source>&amp;None</source>
-        <translation>Aucu&amp;n</translation>
+        <translation>&amp;Aucun</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="2120"/>
@@ -588,7 +588,7 @@ Voulez-vous l&apos;écraser&#xa0;?</translation>
     <message>
         <location filename="../basegui.cpp" line="1834"/>
         <source>Add n&amp;oise</source>
-        <translation>Ajouter du &amp;bruit</translation>
+        <translation>Ajou&amp;ter du bruit</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="2086"/>
@@ -659,7 +659,7 @@ Voulez-vous l&apos;écraser&#xa0;?</translation>
     <message>
         <location filename="../basegui.cpp" line="2161"/>
         <source>&amp;Stereo mode</source>
-        <translation>&amp;Mode stéréo</translation>
+        <translation>Mode s&amp;téréo</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1842"/>
@@ -684,7 +684,7 @@ Voulez-vous l&apos;écraser&#xa0;?</translation>
     <message>
         <location filename="../basegui.cpp" line="1846"/>
         <source>D&amp;elay +</source>
-        <translation>D&amp;élai +</translation>
+        <translation>Dé&amp;lai +</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="2181"/>
@@ -749,7 +749,7 @@ Voulez-vous l&apos;écraser&#xa0;?</translation>
     <message>
         <location filename="../basegui.cpp" line="1907"/>
         <source>P&amp;references</source>
-        <translation>P&amp;références</translation>
+        <translation>&amp;Préférences</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1941"/>
@@ -909,7 +909,7 @@ La boîte de dialogue de configuration va s&apos;afficher pour que vous le fassi
     <message>
         <location filename="../basegui.cpp" line="1819"/>
         <source>&amp;Reset</source>
-        <translation>&amp;Réinitialiser</translation>
+        <translation>Réi&amp;nitialiser</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1823"/>
@@ -934,7 +934,7 @@ La boîte de dialogue de configuration va s&apos;afficher pour que vous le fassi
     <message>
         <location filename="../basegui.cpp" line="1870"/>
         <source>&amp;Previous line in subtitles</source>
-        <translation>Ligne &amp;précédente</translation>
+        <translation>&amp;Ligne précédente</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1872"/>
@@ -1040,18 +1040,18 @@ La boîte de dialogue de configuration va s&apos;afficher pour que vous le fassi
     <message>
         <location filename="../basegui.cpp" line="1882"/>
         <source>Secondary subtitle visibilit&amp;y</source>
-        <translation type="unfinished"></translation>
+        <translation>Visibilité &amp;des sous-titres secondaires</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1887"/>
         <source>Upload su&amp;btitles to %1...</source>
-        <translation>En&amp;voyer les sous-titres vers %1…</translation>
+        <translation>Envo&amp;yer les sous-titres vers %1…</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1896"/>
         <source>&amp;Default</source>
         <comment>subfps menu</comment>
-        <translation>Par &amp;défaut</translation>
+        <translation>&amp;Défaut</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1906"/>
@@ -1087,7 +1087,7 @@ La boîte de dialogue de configuration va s&apos;afficher pour que vous le fassi
         <location filename="../basegui.cpp" line="1939"/>
         <location filename="../basegui.cpp" line="4661"/>
         <source>&amp;Donate</source>
-        <translation>&amp;Faire un don</translation>
+        <translation>Faire un &amp;don</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1952"/>
@@ -1212,7 +1212,7 @@ La boîte de dialogue de configuration va s&apos;afficher pour que vous le fassi
     <message>
         <location filename="../basegui.cpp" line="2024"/>
         <source>Vie&amp;w</source>
-        <translation>&amp;Vue</translation>
+        <translation>V&amp;ue</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="2100"/>
@@ -1222,7 +1222,7 @@ La boîte de dialogue de configuration va s&apos;afficher pour que vous le fassi
     <message>
         <location filename="../basegui.cpp" line="2103"/>
         <source>Blur/S&amp;harp</source>
-        <translation>Flou / &amp;Net</translation>
+        <translation>&amp;Flou / Net</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="2126"/>
@@ -1234,13 +1234,13 @@ La boîte de dialogue de configuration va s&apos;afficher pour que vous le fassi
         <location filename="../basegui.cpp" line="2127"/>
         <source>&amp;Normal</source>
         <comment>denoise menu</comment>
-        <translation>Normal</translation>
+        <translation>&amp;Normal</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="2128"/>
         <source>&amp;Soft</source>
         <comment>denoise menu</comment>
-        <translation>&amp;Doux</translation>
+        <translation>Dou&amp;x</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="2130"/>
@@ -1263,7 +1263,7 @@ La boîte de dialogue de configuration va s&apos;afficher pour que vous le fassi
     <message>
         <location filename="../basegui.cpp" line="2139"/>
         <source>Rotate by 1&amp;80 degrees</source>
-        <translation>Rotation de 1&amp;80 degrès</translation>
+        <translation>Rotation de 1&amp;80 degrés</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="2153"/>
@@ -1288,12 +1288,12 @@ La boîte de dialogue de configuration va s&apos;afficher pour que vous le fassi
     <message>
         <location filename="../basegui.cpp" line="2175"/>
         <source>Re&amp;verse</source>
-        <translation>Inversée</translation>
+        <translation>&amp;Inversée</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="2179"/>
         <source>Prim&amp;ary track</source>
-        <translation>Première piste</translation>
+        <translation>Pre&amp;mière piste</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="2184"/>
@@ -1313,7 +1313,7 @@ La boîte de dialogue de configuration va s&apos;afficher pour que vous le fassi
     <message>
         <location filename="../basegui.cpp" line="2195"/>
         <source>F&amp;rames per second</source>
-        <translation>&amp;Images par seconde</translation>
+        <translation>Images pa&amp;r seconde</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="2209"/>
@@ -1529,7 +1529,7 @@ La boîte de dialogue de configuration va s&apos;afficher pour que vous le fassi
     <message>
         <location filename="../basegui.cpp" line="1848"/>
         <source>&amp;Load external file...</source>
-        <translation>&amp;Charger fichier extérieur...</translation>
+        <translation>Charger fichier &amp;extérieur...</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="2124"/>
@@ -1544,17 +1544,17 @@ La boîte de dialogue de configuration va s&apos;afficher pour que vous le fassi
     <message>
         <location filename="../basegui.cpp" line="2122"/>
         <source>Y&amp;adif (double framerate)</source>
-        <translation>Y&amp;adif (taux d&apos;image double)</translation>
+        <translation>Yadif (&amp;taux d&apos;image double)</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1960"/>
         <source>&amp;Next</source>
-        <translation>&amp;Suivant</translation>
+        <translation>Suiva&amp;nt</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1961"/>
         <source>Pre&amp;vious</source>
-        <translation>&amp;Précédent</translation>
+        <translation>Précéd&amp;ent</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1854"/>
@@ -1579,7 +1579,7 @@ La boîte de dialogue de configuration va s&apos;afficher pour que vous le fassi
     <message>
         <location filename="../basegui.cpp" line="1868"/>
         <source>Si&amp;ze +</source>
-        <translation>Ta&amp;ille +</translation>
+        <translation>&amp;Taille +</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1835"/>
@@ -1589,7 +1589,7 @@ La boîte de dialogue de configuration va s&apos;afficher pour que vous le fassi
     <message>
         <location filename="../basegui.cpp" line="1836"/>
         <source>Soft&amp;ware scaling</source>
-        <translation>Redimensionnement lo&amp;giciel</translation>
+        <translation>Redimensionnement &amp;logiciel</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1923"/>
@@ -1644,27 +1644,27 @@ La boîte de dialogue de configuration va s&apos;afficher pour que vous le fassi
     <message>
         <location filename="../basegui.cpp" line="2135"/>
         <source>&amp;Rotate by 90 degrees clockwise and flip</source>
-        <translation>&amp;Rotation de 90 degrès vers la droite et renversement</translation>
+        <translation>&amp;Rotation de 90 degrés vers la droite et renversement</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="2136"/>
         <source>Rotate by 90 degrees &amp;clockwise</source>
-        <translation>Rotation de 90 degrès ver&amp;s la droite</translation>
+        <translation>Rotation de 90 degrés ver&amp;s la droite</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="2137"/>
         <source>Rotate by 90 degrees counterclock&amp;wise</source>
-        <translation>Rotation de 90 degrès vers la &amp;gauche</translation>
+        <translation>Rotation de 90 degrés vers la &amp;gauche</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="2138"/>
         <source>Rotate by 90 degrees counterclockwise and &amp;flip</source>
-        <translation>Rotation de 90 degrès vers la gauche et &amp;renversement</translation>
+        <translation>Rotation de 90 degrés &amp;vers la gauche et renversement</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1786"/>
         <source>&amp;Jump to...</source>
-        <translation>&amp;Sauter à...</translation>
+        <translation>Sau&amp;ter à...</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1998"/>
@@ -1736,13 +1736,13 @@ La boîte de dialogue de configuration va s&apos;afficher pour que vous le fassi
         <location filename="../basegui.cpp" line="2067"/>
         <source>&amp;Track</source>
         <comment>video</comment>
-        <translation>&amp;Piste</translation>
+        <translation>Pi&amp;ste</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="2151"/>
         <source>&amp;Track</source>
         <comment>audio</comment>
-        <translation>&amp;Piste</translation>
+        <translation>Pi&amp;ste</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="5077"/>
@@ -1943,12 +1943,12 @@ La boîte de dialogue de configuration va s&apos;afficher pour que vous le fassi
     <message>
         <location filename="../basegui.cpp" line="1813"/>
         <source>Fli&amp;p image</source>
-        <translation>&amp;Renverser l&apos;image verticalement</translation>
+        <translation>Renverser l&apos;&amp;image verticalement</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="2077"/>
         <source>Zoo&amp;m</source>
-        <translation>Zoo&amp;m</translation>
+        <translation>&amp;Zoom</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1781"/>
@@ -1978,7 +1978,7 @@ La boîte de dialogue de configuration va s&apos;afficher pour que vous le fassi
     <message>
         <location filename="../basegui.cpp" line="2192"/>
         <source>&amp;Closed captions</source>
-        <translation>A&amp;ctiver le mode sourd et malentendant</translation>
+        <translation>&amp;Activer le mode sourd et malentendant</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="2044"/>
@@ -1988,7 +1988,7 @@ La boîte de dialogue de configuration va s&apos;afficher pour que vous le fassi
     <message>
         <location filename="../basegui.cpp" line="2048"/>
         <source>F&amp;avorites</source>
-        <translation>F&amp;avoris</translation>
+        <translation>Favo&amp;ris</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1925"/>
@@ -2051,7 +2051,7 @@ La boîte de dialogue de configuration va s&apos;afficher pour que vous le fassi
     <message>
         <location filename="../baseguiplus.cpp" line="464"/>
         <source>&amp;Restore</source>
-        <translation>&amp;Restaurer</translation>
+        <translation>Rest&amp;aurer</translation>
     </message>
     <message>
         <location filename="../baseguiplus.cpp" line="988"/>
@@ -2484,7 +2484,7 @@ La boîte de dialogue de configuration va s&apos;afficher pour que vous le fassi
     <message>
         <location filename="../defaultgui.cpp" line="701"/>
         <source>&amp;Toolbars</source>
-        <translation>&amp;Barre d&apos;outils</translation>
+        <translation>Barre d&apos;&amp;outils</translation>
     </message>
     <message>
         <location filename="../defaultgui.cpp" line="680"/>
@@ -2529,7 +2529,7 @@ La boîte de dialogue de configuration va s&apos;afficher pour que vous le fassi
     <message>
         <location filename="../defaultgui.cpp" line="721"/>
         <source>&amp;Bitrate info</source>
-        <translation>Info &amp;débit binaire</translation>
+        <translation>&amp;Info débit binaire</translation>
     </message>
     <message>
         <location filename="../defaultgui.cpp" line="722"/>
@@ -2835,12 +2835,12 @@ Exemple&#xa0;: extrastereo,karaoke</translation>
     <message>
         <location filename="../filepropertiesdialog.ui" line="287"/>
         <source>&amp;Options:</source>
-        <translation>&amp;Options&#xa0;:</translation>
+        <translation>Op&amp;tions&#xa0;:</translation>
     </message>
     <message>
         <location filename="../filepropertiesdialog.ui" line="347"/>
         <source>V&amp;ideo filters:</source>
-        <translation>Filtres v&amp;idéo&#xa0;:</translation>
+        <translation>Fi&amp;ltres vidéo&#xa0;:</translation>
     </message>
     <message>
         <location filename="../filepropertiesdialog.ui" line="406"/>
@@ -3015,7 +3015,7 @@ Exemple&#xa0;: extrastereo,karaoke</translation>
     <message>
         <location filename="../findsubtitles/findsubtitlesconfigdialog.ui" line="56"/>
         <source>A&amp;ppend language code to the subtitle filename</source>
-        <translation>Ajouter le code de langue au nom du fichier de sous-titres</translation>
+        <translation>Ajouter le &amp;code de langue au nom du fichier de sous-titres</translation>
     </message>
     <message>
         <location filename="../findsubtitles/findsubtitlesconfigdialog.ui" line="252"/>
@@ -3166,7 +3166,7 @@ Exemple&#xa0;: extrastereo,karaoke</translation>
     <message>
         <location filename="../findsubtitles/findsubtitleswindow.ui" line="49"/>
         <source>Search for &amp;title:</source>
-        <translation>Rechercher le &amp;titre&#xa0;:</translation>
+        <translation>Re&amp;chercher le titre&#xa0;:</translation>
     </message>
     <message>
         <location filename="../findsubtitles/findsubtitleswindow.ui" line="59"/>
@@ -3186,7 +3186,7 @@ Exemple&#xa0;: extrastereo,karaoke</translation>
     <message>
         <location filename="../findsubtitles/findsubtitleswindow.ui" line="126"/>
         <source>&amp;Refresh</source>
-        <translation>&amp;Rafraichir</translation>
+        <translation>Ra&amp;fraichir</translation>
     </message>
     <message>
         <location filename="../findsubtitles/findsubtitleswindow.cpp" line="635"/>
@@ -3252,12 +3252,12 @@ Veuillez vérifier les droits sur ce dossier.</translation>
     <message>
         <location filename="../globalshortcuts/globalshortcutsdialog.ui" line="49"/>
         <source>Media Pre&amp;vious</source>
-        <translation>Média &amp;précédent</translation>
+        <translation>Média p&amp;récédent</translation>
     </message>
     <message>
         <location filename="../globalshortcuts/globalshortcutsdialog.ui" line="56"/>
         <source>Media &amp;Next</source>
-        <translation>Média &amp;suivant</translation>
+        <translation>Mé&amp;dia suivant</translation>
     </message>
     <message>
         <location filename="../globalshortcuts/globalshortcutsdialog.ui" line="63"/>
@@ -5185,7 +5185,7 @@ Voulez-vous le remplacer&#xa0;?</translation>
     <message>
         <location filename="../playlist.cpp" line="834"/>
         <source>&amp;Edit</source>
-        <translation>&amp;Éditer</translation>
+        <translation>É&amp;diter</translation>
     </message>
     <message>
         <location filename="../playlist.cpp" line="1504"/>
@@ -5300,7 +5300,7 @@ Voulez-vous l&apos;écraser&#xa0;?</translation>
     <message>
         <location filename="../playlist.cpp" line="786"/>
         <source>Pau&amp;se</source>
-        <translation type="unfinished"></translation>
+        <translation>Pau&amp;se</translation>
     </message>
     <message>
         <location filename="../playlist.cpp" line="788"/>
@@ -5558,7 +5558,7 @@ Le nom de fichier de la liste de lecture doit se terminer avec un suffixe partic
     <message>
         <location filename="../prefadvanced.ui" line="387"/>
         <source>&amp;Options:</source>
-        <translation>&amp;Options&#xa0;:</translation>
+        <translation>Op&amp;tions&#xa0;:</translation>
     </message>
     <message>
         <location filename="../prefadvanced.ui" line="422"/>
@@ -5758,12 +5758,12 @@ Le nom de fichier de la liste de lecture doit se terminer avec un suffixe partic
     <message>
         <location filename="../prefadvanced.cpp" line="100"/>
         <source>&amp;Run %1 in its own window</source>
-        <translation>&amp;Exécuter %1 dans sa propre fenêtre</translation>
+        <translation>Exécuter %1 &amp;dans sa propre fenêtre</translation>
     </message>
     <message>
         <location filename="../prefadvanced.cpp" line="101"/>
         <source>&amp;Pass short filenames (8+3) to %1</source>
-        <translation>&amp;Envoyer les noms de fichiers courts (8+3) à %1</translation>
+        <translation>Envoyer les noms de fichiers &amp;courts (8+3) à %1</translation>
     </message>
     <message>
         <location filename="../prefadvanced.cpp" line="533"/>
@@ -5773,7 +5773,7 @@ Le nom de fichier de la liste de lecture doit se terminer avec un suffixe partic
     <message>
         <location filename="../prefadvanced.cpp" line="107"/>
         <source>Log %1 &amp;output</source>
-        <translation>Journaliser la sortie de %1</translation>
+        <translation>Journaliser &amp;la sortie de %1</translation>
     </message>
     <message>
         <location filename="../prefadvanced.cpp" line="102"/>
@@ -5788,12 +5788,12 @@ Le nom de fichier de la liste de lecture doit se terminer avec un suffixe partic
     <message>
         <location filename="../prefadvanced.cpp" line="108"/>
         <source>A&amp;utosave %1 log to file</source>
-        <translation>Sauvegarde automatique du journal de %1 dans un fichier</translation>
+        <translation>Sauvegarde automatique du journal de %1 dans &amp;un fichier</translation>
     </message>
     <message>
         <location filename="../prefadvanced.cpp" line="110"/>
         <source>Pa&amp;ss the %1 option to MPlayer (security risk)</source>
-        <translation>Envoyer l&apos;option de %1 dans MPlayer (risque de sécurité)</translation>
+        <translation>Envoyer l&apos;option de %1 dans &amp;MPlayer (risque de sécurité)</translation>
     </message>
     <message>
         <location filename="../prefadvanced.cpp" line="487"/>
@@ -5910,7 +5910,7 @@ Envoyer l&apos;option de %1 dans MPlayer (risque de sécurité)</translation>
     <message>
         <location filename="../prefadvanced.ui" line="457"/>
         <source>A&amp;udio filters:</source>
-        <translation>Filtres &amp;audio&#xa0;:</translation>
+        <translation>&amp;Filtres audio&#xa0;:</translation>
     </message>
     <message>
         <location filename="../prefadvanced.ui" line="527"/>
@@ -5933,7 +5933,7 @@ Envoyer l&apos;option de %1 dans MPlayer (risque de sécurité)</translation>
     <message>
         <location filename="../prefadvanced.ui" line="146"/>
         <source>C&amp;orrect PTS:</source>
-        <translation>C&amp;orrection PTS&#xa0;:</translation>
+        <translation>Correction &amp;PTS&#xa0;:</translation>
     </message>
     <message>
         <location filename="../prefadvanced.ui" line="638"/>
@@ -6457,7 +6457,7 @@ Envoyer l&apos;option de %1 dans MPlayer (risque de sécurité)</translation>
     <message>
         <location filename="../prefgeneral.ui" line="82"/>
         <source>&amp;Remember settings for all files (audio track, subtitles...)</source>
-        <translation>&amp;Se rappeler de la configuration de chaque fichier (piste audio, sous-titres...)</translation>
+        <translation>Se rappeler de la &amp;configuration de chaque fichier (piste audio, sous-titres...)</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="1191"/>
@@ -6472,7 +6472,7 @@ Envoyer l&apos;option de %1 dans MPlayer (risque de sécurité)</translation>
     <message>
         <location filename="../prefgeneral.ui" line="35"/>
         <source>Multimedia &amp;engine:</source>
-        <translation>M&amp;oteur multimédia&#xa0;:</translation>
+        <translation>Moteur mult&amp;imédia&#xa0;:</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="163"/>
@@ -6482,17 +6482,17 @@ Envoyer l&apos;option de %1 dans MPlayer (risque de sécurité)</translation>
     <message>
         <location filename="../prefgeneral.ui" line="220"/>
         <source>Temp&amp;late:</source>
-        <translation>Patr&amp;on&#xa0;:</translation>
+        <translation>Pat&amp;ron&#xa0;:</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="240"/>
         <source>F&amp;ormat:</source>
-        <translation>Format&#xa0;:</translation>
+        <translation>For&amp;mat&#xa0;:</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="269"/>
         <source>&amp;Keep selected speed across files</source>
-        <translation>&amp;Garder la vitesse sélectionnée pour tous les fichiers</translation>
+        <translation>Garder la vitesse sélectionnée pour tous les fic&amp;hiers</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="315"/>
@@ -6507,12 +6507,12 @@ Envoyer l&apos;option de %1 dans MPlayer (risque de sécurité)</translation>
     <message>
         <location filename="../prefgeneral.ui" line="641"/>
         <source>Disable &amp;screensaver</source>
-        <translation>Désactiver l&apos;écran de &amp;veille</translation>
+        <translation>Désactiver l&apos;écran d&amp;e veille</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="775"/>
         <source>Global audio e&amp;qualizer</source>
-        <translation>E&amp;galiseur audio global</translation>
+        <translation>Égaliseur aud&amp;io global</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="784"/>
@@ -6557,12 +6557,12 @@ Envoyer l&apos;option de %1 dans MPlayer (risque de sécurité)</translation>
     <message>
         <location filename="../prefgeneral.ui" line="435"/>
         <source>&amp;Enable postprocessing by default</source>
-        <translation>&amp;Utiliser le post-traitement par défaut</translation>
+        <translation>Utiliser le post-traite&amp;ment par défaut</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="945"/>
         <source>Volume &amp;normalization by default</source>
-        <translation>&amp;Normalisation du volume par défaut</translation>
+        <translation>No&amp;rmalisation du volume par défaut</translation>
     </message>
     <message>
         <location filename="../prefgeneral.cpp" line="1143"/>
@@ -6592,12 +6592,12 @@ Envoyer l&apos;option de %1 dans MPlayer (risque de sécurité)</translation>
     <message>
         <location filename="../prefgeneral.ui" line="799"/>
         <source>C&amp;hannels by default:</source>
-        <translation>Canau&amp;x par défaut&#xa0;:</translation>
+        <translation>Canaux &amp;par défaut&#xa0;:</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="276"/>
         <source>&amp;Pause when minimized</source>
-        <translation>&amp;Pause lorsque l&apos;application est réduite</translation>
+        <translation>Pause &amp;lorsque l&apos;application est réduite</translation>
     </message>
     <message>
         <location filename="../prefgeneral.cpp" line="1138"/>
@@ -6667,7 +6667,7 @@ Envoyer l&apos;option de %1 dans MPlayer (risque de sécurité)</translation>
     <message>
         <location filename="../prefgeneral.cpp" line="1335"/>
         <source>Specifies the default audio track which will be used when playing new files. If the track doesn&apos;t exist, the first one will be used. &lt;br&gt;&lt;b&gt;Note:&lt;/b&gt; the &lt;i&gt;&quot;preferred audio language&quot;&lt;/i&gt; has preference over this option.</source>
-        <translation>Spécifie la piste audio par défaut qui sera utilisée quand les nouveaux fichiers seront lus. Si la piste n&apos;existe pas, la première sera utilisée.&lt;br&gt;&lt;b&gt;Note&#xa0;: &lt;/b&gt; la &lt;i&gt;langue audio préférée&lt;/li&gt; est prioritaire sur cette option.</translation>
+        <translation>Spécifie la piste audio par défaut qui sera utilisée quand les nouveaux fichiers seront lus. Si la piste n&apos;existe pas, la première sera utilisée.&lt;br&gt;&lt;b&gt;Note&#xa0;: &lt;/b&gt; la &lt;i&gt;langue audio préférée&lt;/i&gt; est prioritaire sur cette option.</translation>
     </message>
     <message>
         <location filename="../prefgeneral.cpp" line="1340"/>
@@ -6677,7 +6677,7 @@ Envoyer l&apos;option de %1 dans MPlayer (risque de sécurité)</translation>
     <message>
         <location filename="../prefgeneral.cpp" line="1341"/>
         <source>Specifies the default subtitle track which will be used when playing new files. If the track doesn&apos;t exist, the first one will be used. &lt;br&gt;&lt;b&gt;Note:&lt;/b&gt; the &lt;i&gt;&quot;preferred subtitle language&quot;&lt;/i&gt; has preference over this option.</source>
-        <translation>Spécifie la piste de sous-titrage par défaut qui sera utilisée quand les nouveaux fichiers seront lus. Si la piste n&apos;existe pas, la première sera utilisée.&lt;br&gt;&lt;b&gt;Note&#xa0;: &lt;/b&gt; la &lt;i&gt;langue préférée pour les sous-titres&lt;/li&gt; est prioritaire sur cette option.</translation>
+        <translation>Spécifie la piste de sous-titrage par défaut qui sera utilisée quand les nouveaux fichiers seront lus. Si la piste n&apos;existe pas, la première sera utilisée.&lt;br&gt;&lt;b&gt;Note&#xa0;: &lt;/b&gt; la &lt;i&gt;langue préférée pour les sous-titres&lt;/i&gt; est prioritaire sur cette option.</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="1312"/>
@@ -6687,7 +6687,7 @@ Envoyer l&apos;option de %1 dans MPlayer (risque de sécurité)</translation>
     <message>
         <location filename="../prefgeneral.ui" line="1253"/>
         <source>Audi&amp;o:</source>
-        <translation>Audi&amp;o&#xa0;:</translation>
+        <translation>Aud&amp;io&#xa0;:</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="1207"/>
@@ -6722,12 +6722,12 @@ Envoyer l&apos;option de %1 dans MPlayer (risque de sécurité)</translation>
     <message>
         <location filename="../prefgeneral.ui" line="523"/>
         <source>Add blac&amp;k borders for subtitles by default</source>
-        <translation>Ajouter des bordures noir&amp;es pour les sous-titres par défaut</translation>
+        <translation>A&amp;jouter des bordures noires pour les sous-titres par défaut</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="586"/>
         <source>Use s&amp;oftware video equalizer</source>
-        <translation>Utiliser l&apos;égaliseur l&amp;ogiciel vidéo</translation>
+        <translation>Utiliser l&apos;égaliseur &amp;logiciel vidéo</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="685"/>
@@ -6832,7 +6832,7 @@ Envoyer l&apos;option de %1 dans MPlayer (risque de sécurité)</translation>
     <message>
         <location filename="../prefgeneral.ui" line="607"/>
         <source>Dra&amp;w video using slices</source>
-        <translation>Dessiner la vidéo en utilisant des &amp;tranches</translation>
+        <translation>Dessiner la vidéo en utilisant des tranc&amp;hes</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="283"/>
@@ -6939,7 +6939,7 @@ Envoyer l&apos;option de %1 dans MPlayer (risque de sécurité)</translation>
     <message>
         <location filename="../prefgeneral.ui" line="128"/>
         <source>&amp;Store settings in</source>
-        <translation>&amp;Stocker les paramètres dans</translation>
+        <translation>Stoc&amp;ker les paramètres dans</translation>
     </message>
     <message>
         <location filename="../prefgeneral.cpp" line="1099"/>
@@ -7074,12 +7074,12 @@ Envoyer l&apos;option de %1 dans MPlayer (risque de sécurité)</translation>
     <message>
         <location filename="../prefgeneral.ui" line="992"/>
         <source>&amp;Factor:</source>
-        <translation>Facte&amp;ur&#xa0;:</translation>
+        <translation>&amp;Facteur&#xa0;:</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="1028"/>
         <source>A-V sync &amp;correction</source>
-        <translation>&amp;Correction de la synchronisation Audio/Vidéo</translation>
+        <translation>Correction de la sync&amp;hronisation Audio/Vidéo</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="1051"/>
@@ -7094,7 +7094,7 @@ Envoyer l&apos;option de %1 dans MPlayer (risque de sécurité)</translation>
     <message>
         <location filename="../prefgeneral.ui" line="488"/>
         <source>Dei&amp;nterlace by default (except for TV):</source>
-        <translation>Dése&amp;ntrelacement par défaut (sauf pour la TV)&#xa0;:</translation>
+        <translation>Désentrelacement par dé&amp;faut (sauf pour la TV)&#xa0;:</translation>
     </message>
     <message>
         <location filename="../prefgeneral.cpp" line="1263"/>
@@ -7132,7 +7132,7 @@ Envoyer l&apos;option de %1 dans MPlayer (risque de sécurité)</translation>
     <message>
         <location filename="../prefinput.ui" line="24"/>
         <source>&amp;Keyboard</source>
-        <translation>&amp;Clavier</translation>
+        <translation>C&amp;lavier</translation>
     </message>
     <message>
         <location filename="../prefinput.ui" line="84"/>
@@ -7162,7 +7162,7 @@ Envoyer l&apos;option de %1 dans MPlayer (risque de sécurité)</translation>
     <message>
         <location filename="../prefinput.ui" line="406"/>
         <source>Don&apos;t &amp;trigger the left click action with a double click</source>
-        <translation>Ne pas déclencher l&apos;action du clic gauche avec un double clic.</translation>
+        <translation>Ne pas déclencher l&apos;&amp;action du clic gauche avec un double clic.</translation>
     </message>
     <message>
         <location filename="../prefinput.cpp" line="161"/>
@@ -7201,7 +7201,7 @@ Envoyer l&apos;option de %1 dans MPlayer (risque de sécurité)</translation>
     <message>
         <location filename="../prefinput.ui" line="177"/>
         <source>&amp;Left click</source>
-        <translation>Clic &amp;gauche</translation>
+        <translation>&amp;Clic gauche</translation>
     </message>
     <message>
         <location filename="../prefinput.ui" line="200"/>
@@ -7605,7 +7605,7 @@ Envoyer l&apos;option de %1 dans MPlayer (risque de sécurité)</translation>
         <location filename="../prefinput.ui" line="459"/>
         <location filename="../prefinput.cpp" line="167"/>
         <source>Media &amp;seeking</source>
-        <translation>Navigation temporelle</translation>
+        <translation>Navigation &amp;temporelle</translation>
     </message>
     <message>
         <location filename="../prefinput.ui" line="473"/>
@@ -7653,7 +7653,7 @@ Envoyer l&apos;option de %1 dans MPlayer (risque de sécurité)</translation>
     <message>
         <location filename="../prefinput.ui" line="437"/>
         <source>M&amp;ouse wheel functions</source>
-        <translation>Fonctions de la molette de la s&amp;ouris</translation>
+        <translation>&amp;Fonctions de la molette de la souris</translation>
     </message>
     <message>
         <location filename="../prefinput.ui" line="449"/>
@@ -7673,7 +7673,7 @@ Envoyer l&apos;option de %1 dans MPlayer (risque de sécurité)</translation>
     <message>
         <location filename="../prefinput.ui" line="413"/>
         <source>R&amp;everse wheel media seeking</source>
-        <translation>I&amp;nverser le sens de la roulette</translation>
+        <translation>In&amp;verser le sens de la roulette</translation>
     </message>
 </context>
 <context>
@@ -7713,7 +7713,7 @@ Envoyer l&apos;option de %1 dans MPlayer (risque de sécurité)</translation>
     <message>
         <location filename="../prefinterface.ui" line="891"/>
         <source>Privac&amp;y</source>
-        <translation>Vie pr&amp;ivée</translation>
+        <translation>Vie &amp;privée</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="897"/>
@@ -7749,12 +7749,12 @@ Envoyer l&apos;option de %1 dans MPlayer (risque de sécurité)</translation>
     <message>
         <location filename="../prefinterface.cpp" line="211"/>
         <source>&amp;Long jump</source>
-        <translation>Saut &amp;long</translation>
+        <translation>&amp;Saut long</translation>
     </message>
     <message>
         <location filename="../prefinterface.cpp" line="212"/>
         <source>Mouse &amp;wheel jump</source>
-        <translation>Saut de la &amp;molette</translation>
+        <translation>Saut &amp;de la molette</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="697"/>
@@ -7774,7 +7774,7 @@ Envoyer l&apos;option de %1 dans MPlayer (risque de sécurité)</translation>
     <message>
         <location filename="../prefinterface.ui" line="251"/>
         <source>Ico&amp;n set:</source>
-        <translation>Icô&amp;ne&#xa0;:</translation>
+        <translation>Icôn&amp;e&#xa0;:</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="182"/>
@@ -7789,12 +7789,12 @@ Envoyer l&apos;option de %1 dans MPlayer (risque de sécurité)</translation>
     <message>
         <location filename="../prefinterface.ui" line="50"/>
         <source>Auto&amp;resize:</source>
-        <translation>&amp;Redimensionnement  automatique&#xa0;:</translation>
+        <translation>Redimensionnement  automati&amp;que&#xa0;:</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="121"/>
         <source>&amp;Prevent window to get outside of screen</source>
-        <translation>&amp;Empêche la fenêtre de sortir de l&apos;écran</translation>
+        <translation>Empêche la fenêtre &amp;de sortir de l&apos;écran</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="143"/>
@@ -7804,7 +7804,7 @@ Envoyer l&apos;option de %1 dans MPlayer (risque de sécurité)</translation>
     <message>
         <location filename="../prefinterface.ui" line="150"/>
         <source>R&amp;emember position and size</source>
-        <translation>S&amp;e rappeler de la position et de la taille</translation>
+        <translation>&amp;Se rappeler de la position et de la taille</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="308"/>
@@ -7829,7 +7829,7 @@ Envoyer l&apos;option de %1 dans MPlayer (risque de sécurité)</translation>
     <message>
         <location filename="../prefinterface.ui" line="603"/>
         <source>&amp;Behaviour of time slider:</source>
-        <translation>&amp;Comportement de la barre de temps&#xa0;:</translation>
+        <translation>Comportement de la &amp;barre de temps&#xa0;:</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="620"/>
@@ -7844,12 +7844,12 @@ Envoyer l&apos;option de %1 dans MPlayer (risque de sécurité)</translation>
     <message>
         <location filename="../prefinterface.ui" line="513"/>
         <source>Pressi&amp;ng the stop button once resets the time position</source>
-        <translation>Cliquer une fois sur le bouto&amp;n Stop réinitialise la position de lecture</translation>
+        <translation>Cliquer une &amp;fois sur le bouton Stop réinitialise la position de lecture</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="674"/>
         <source>S&amp;how thumbnail preview on hover</source>
-        <translation type="unfinished"></translation>
+        <translation>Afficher &amp;un aperçu en miniature au survol</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="739"/>
@@ -7879,7 +7879,7 @@ Envoyer l&apos;option de %1 dans MPlayer (risque de sécurité)</translation>
     <message>
         <location filename="../prefinterface.ui" line="1017"/>
         <source>&amp;Remember last directory</source>
-        <translation>Se souveni&amp;r du dernier répertoire</translation>
+        <translation>&amp;Se souvenir du dernier répertoire</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="1038"/>
@@ -7919,17 +7919,17 @@ Envoyer l&apos;option de %1 dans MPlayer (risque de sécurité)</translation>
     <message>
         <location filename="../prefinterface.ui" line="477"/>
         <source>&amp;Seeking</source>
-        <translation>&amp;Navigation</translation>
+        <translation>Na&amp;vigation</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="563"/>
         <source>&amp;Absolute seeking</source>
-        <translation>Position absolue</translation>
+        <translation>Position &amp;absolue</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="576"/>
         <source>&amp;Relative seeking</source>
-        <translation>Position relative</translation>
+        <translation>Position r&amp;elative</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="682"/>
@@ -8019,7 +8019,7 @@ Envoyer l&apos;option de %1 dans MPlayer (risque de sécurité)</translation>
     <message>
         <location filename="../prefinterface.cpp" line="270"/>
         <source>Pixel rati&amp;o:</source>
-        <translation>F&amp;ormat des pixels&#xa0;:</translation>
+        <translation>&amp;Format des pixels&#xa0;:</translation>
     </message>
     <message>
         <location filename="../prefinterface.cpp" line="757"/>
@@ -8157,12 +8157,12 @@ Sinon, il utilisera celui qui est intégré.</translation>
     <message>
         <location filename="../prefinterface.cpp" line="842"/>
         <source>Show thumbnail preview on hover</source>
-        <translation type="unfinished"></translation>
+        <translation>Afficher un aperçu en miniature au survol</translation>
     </message>
     <message>
         <location filename="../prefinterface.cpp" line="843"/>
         <source>Shows a thumbnail of the video when hovering the mouse over the seek bar. Only available for local files, not for streams.</source>
-        <translation type="unfinished"></translation>
+        <translation>Affiche une miniature de la vidéo lorsque la souris survole la barre de temps. Disponible uniquement pour les fichiers locaux, pas pour les flux en ligne.</translation>
     </message>
     <message>
         <location filename="../prefinterface.cpp" line="847"/>
@@ -8313,7 +8313,7 @@ Sinon, il utilisera celui qui est intégré.</translation>
     <message>
         <location filename="../prefinterface.ui" line="733"/>
         <source>&amp;Floating control</source>
-        <translation>Contrôle &amp;flottant</translation>
+        <translation>Contrôle f&amp;lottant</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="749"/>
@@ -8360,7 +8360,7 @@ Sinon, il utilisera celui qui est intégré.</translation>
     <message>
         <location filename="../prefinterface.ui" line="157"/>
         <source>&amp;Hide video window when playing audio files</source>
-        <translation>Cacher la &amp;fenêtre vidéo lors de la lecture de fichiers audio</translation>
+        <translation>Cacher la fenêtre vidéo lors de la lecture de fichiers a&amp;udio</translation>
     </message>
     <message>
         <location filename="../prefinterface.cpp" line="837"/>
@@ -8375,7 +8375,7 @@ Sinon, il utilisera celui qui est intégré.</translation>
     <message>
         <location filename="../prefinterface.ui" line="499"/>
         <source>&amp;Precise seeking</source>
-        <translation>Recherche &amp;précise</translation>
+        <translation>Rec&amp;herche précise</translation>
     </message>
 </context>
 <context>
@@ -8428,7 +8428,7 @@ Sinon, il utilisera celui qui est intégré.</translation>
     <message>
         <location filename="../prefnetwork.ui" line="253"/>
         <source>C&amp;hromecast</source>
-        <translation>C&amp;hromecast</translation>
+        <translation>&amp;Chromecast</translation>
     </message>
     <message>
         <location filename="../prefnetwork.ui" line="259"/>
@@ -8468,7 +8468,7 @@ Sinon, il utilisera celui qui est intégré.</translation>
     <message>
         <location filename="../prefnetwork.ui" line="409"/>
         <source>&amp;Overwrite existing VTT files</source>
-        <translation>&amp;Écraser les fichiers VTT existants</translation>
+        <translation>Écraser les &amp;fichiers VTT existants</translation>
     </message>
     <message>
         <location filename="../prefnetwork.ui" line="416"/>
@@ -8483,7 +8483,7 @@ Sinon, il utilisera celui qui est intégré.</translation>
     <message>
         <location filename="../prefnetwork.ui" line="480"/>
         <source>&amp;Proxy</source>
-        <translation>&amp;Proxy</translation>
+        <translation>P&amp;roxy</translation>
     </message>
     <message>
         <location filename="../prefnetwork.ui" line="486"/>
@@ -8776,7 +8776,7 @@ Sinon, il utilisera celui qui est intégré.</translation>
     <message>
         <location filename="../prefnetwork.cpp" line="422"/>
         <source>Enable proxy</source>
-        <translation>Activ&amp;er le proxy</translation>
+        <translation>Activer le proxy</translation>
     </message>
     <message>
         <location filename="../prefnetwork.cpp" line="423"/>
@@ -8952,7 +8952,7 @@ Sinon, il utilisera celui qui est intégré.</translation>
     <message>
         <location filename="../prefperformance.ui" line="290"/>
         <source>&amp;Fast audio track switching</source>
-        <translation>&amp;Changement rapide de pistes audio</translation>
+        <translation>Changement &amp;rapide de pistes audio</translation>
     </message>
     <message>
         <location filename="../prefperformance.ui" line="318"/>
@@ -9062,7 +9062,7 @@ Sinon, il utilisera celui qui est intégré.</translation>
     <message>
         <location filename="../prefperformance.ui" line="244"/>
         <source>Loop &amp;filter</source>
-        <translation>&amp;Filtre anti-bloc</translation>
+        <translation>Filtre anti-&amp;bloc</translation>
     </message>
     <message>
         <location filename="../prefperformance.cpp" line="362"/>
@@ -9148,7 +9148,7 @@ Sinon, il utilisera celui qui est intégré.</translation>
     <message>
         <location filename="../prefperformance.cpp" line="370"/>
         <source>&lt;b&gt;Enabled&lt;/b&gt;: the loop filter is not skipped</source>
-        <translation>&lt;b&gt;Activé&lt;b/&gt;&#xa0;: le filtre anti-bloc n&apos;est pas ignoré</translation>
+        <translation>&lt;b&gt;Activé&lt;/b&gt;&#xa0;: le filtre anti-bloc n&apos;est pas ignoré</translation>
     </message>
     <message>
         <location filename="../prefperformance.cpp" line="371"/>
@@ -9223,7 +9223,7 @@ Sinon, il utilisera celui qui est intégré.</translation>
     <message>
         <location filename="../prefperformance.ui" line="159"/>
         <source>&amp;Threads for decoding (MPEG-1/2 and H.264 only):</source>
-        <translation>&amp;Threads pour le décodage (seulement pour MPEG-1/2 et H.264)&#xa0;:</translation>
+        <translation>Threads pour le décodage (seulement pour &amp;MPEG-1/2 et H.264)&#xa0;:</translation>
     </message>
     <message>
         <location filename="../prefperformance.cpp" line="377"/>
@@ -9451,12 +9451,12 @@ Sinon, il utilisera celui qui est intégré.</translation>
     <message>
         <location filename="../prefplaylist.ui" line="101"/>
         <source>Add files from &amp;folder:</source>
-        <translation>Ajouter des fichiers du &amp;répertoire&#xa0;:</translation>
+        <translation>Ajouter des fic&amp;hiers du répertoire&#xa0;:</translation>
     </message>
     <message>
         <location filename="../prefplaylist.ui" line="36"/>
         <source>P&amp;lay files from start</source>
-        <translation>&amp;Lire les fichiers depuis le début</translation>
+        <translation>Lire les fichiers depuis le dé&amp;but</translation>
     </message>
     <message>
         <location filename="../prefplaylist.ui" line="30"/>
@@ -9466,7 +9466,7 @@ Sinon, il utilisera celui qui est intégré.</translation>
     <message>
         <location filename="../prefplaylist.ui" line="43"/>
         <source>S&amp;tart playback after loading a playlist</source>
-        <translation>C&amp;ommencer à lire après le chargement d&apos;une liste de lecture</translation>
+        <translation>&amp;Commencer à lire après le chargement d&apos;une liste de lecture</translation>
     </message>
     <message>
         <location filename="../prefplaylist.ui" line="50"/>
@@ -9476,7 +9476,7 @@ Sinon, il utilisera celui qui est intégré.</translation>
     <message>
         <location filename="../prefplaylist.ui" line="57"/>
         <source>Ig&amp;nore playback errors</source>
-        <translation>Ig&amp;norer les erreurs de lecture</translation>
+        <translation>Ignorer le&amp;s erreurs de lecture</translation>
     </message>
     <message>
         <location filename="../prefplaylist.ui" line="67"/>
@@ -9486,7 +9486,7 @@ Sinon, il utilisera celui qui est intégré.</translation>
     <message>
         <location filename="../prefplaylist.ui" line="73"/>
         <source>&amp;Add files to the playlist automatically</source>
-        <translation>&amp;Ajouter automatiquement les fichiers à la liste de lecture</translation>
+        <translation>Ajouter au&amp;tomatiquement les fichiers à la liste de lecture</translation>
     </message>
     <message>
         <location filename="../prefplaylist.ui" line="133"/>
@@ -9531,7 +9531,7 @@ Sinon, il utilisera celui qui est intégré.</translation>
     <message>
         <location filename="../prefplaylist.ui" line="212"/>
         <source>Enable the option to delete files from &amp;disk</source>
-        <translation>Activer l&apos;option de suppression des fichiers du &amp;disque dur</translation>
+        <translation>&amp;Activer l&apos;option de suppression des fichiers du disque dur</translation>
     </message>
 </context>
 <context>
@@ -9603,7 +9603,7 @@ Sinon, il utilisera celui qui est intégré.</translation>
     <message>
         <location filename="../prefsubtitles.ui" line="123"/>
         <source>&amp;Default subtitle encoding:</source>
-        <translation>Encodage par d&amp;éfaut des sous-titres&#xa0;:</translation>
+        <translation>Encodage par &amp;défaut des sous-titres&#xa0;:</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.ui" line="210"/>
@@ -9743,7 +9743,7 @@ Sinon, il utilisera celui qui est intégré.</translation>
     <message>
         <location filename="../prefsubtitles.cpp" line="481"/>
         <source>If checked, the text will be displayed in &lt;i&gt;italic&lt;/i&gt;.</source>
-        <translation>Si la case est cochée, le texte sera affiché en &lt;b&gt;italique&lt;/b&gt;.</translation>
+        <translation>Si la case est cochée, le texte sera affiché en &lt;i&gt;italique&lt;/i&gt;.</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.cpp" line="492"/>
@@ -9818,7 +9818,7 @@ Sinon, il utilisera celui qui est intégré.</translation>
     <message>
         <location filename="../prefsubtitles.ui" line="386"/>
         <source>Si&amp;ze:</source>
-        <translation>Ta&amp;ille&#xa0;:</translation>
+        <translation>&amp;Taille&#xa0;:</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.ui" line="428"/>
@@ -9828,7 +9828,7 @@ Sinon, il utilisera celui qui est intégré.</translation>
     <message>
         <location filename="../prefsubtitles.ui" line="435"/>
         <source>&amp;Italic</source>
-        <translation>&amp;Italique</translation>
+        <translation>Itali&amp;que</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.ui" line="447"/>
@@ -9838,7 +9838,7 @@ Sinon, il utilisera celui qui est intégré.</translation>
     <message>
         <location filename="../prefsubtitles.ui" line="456"/>
         <source>&amp;Text:</source>
-        <translation>&amp;Texte&#xa0;:</translation>
+        <translation>Te&amp;xte&#xa0;:</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.ui" line="482"/>
@@ -9858,12 +9858,12 @@ Sinon, il utilisera celui qui est intégré.</translation>
     <message>
         <location filename="../prefsubtitles.ui" line="563"/>
         <source>&amp;Right:</source>
-        <translation>D&amp;roite&#xa0;:</translation>
+        <translation>&amp;Droite&#xa0;:</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.ui" line="583"/>
         <source>Verti&amp;cal:</source>
-        <translation>Verti&amp;cal&#xa0;:</translation>
+        <translation>Vertic&amp;al&#xa0;:</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.ui" line="619"/>
@@ -9903,7 +9903,7 @@ Sinon, il utilisera celui qui est intégré.</translation>
     <message>
         <location filename="../prefsubtitles.ui" line="790"/>
         <source>A&amp;pply style to ASS files too</source>
-        <translation>A&amp;ppliquer aussi le style aux fichiers ASS</translation>
+        <translation>Appliquer aussi le style aux &amp;fichiers ASS</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.ui" line="839"/>
@@ -10144,7 +10144,7 @@ Sinon, il utilisera celui qui est intégré.</translation>
     <message>
         <location filename="../preftv.ui" line="55"/>
         <source>Dei&amp;nterlace by default for TV:</source>
-        <translation>Dése&amp;ntrelacement par défaut pour la TV&#xa0;:</translation>
+        <translation>&amp;Désentrelacement par défaut pour la TV&#xa0;:</translation>
     </message>
     <message>
         <location filename="../preftv.cpp" line="110"/>
@@ -10162,7 +10162,7 @@ Sinon, il utilisera celui qui est intégré.</translation>
     <message>
         <location filename="../prefupdates.ui" line="24"/>
         <source>U&amp;pdates</source>
-        <translation>Mises à jo&amp;ur</translation>
+        <translation>&amp;Mises à jour</translation>
     </message>
     <message>
         <location filename="../prefupdates.ui" line="30"/>
@@ -10177,7 +10177,7 @@ Sinon, il utilisera celui qui est intégré.</translation>
     <message>
         <location filename="../prefupdates.ui" line="104"/>
         <source>&amp;Open an informative page after an upgrade</source>
-        <translation>&amp;Ouvrir une page d&apos;information après une mise à jour</translation>
+        <translation>Ouvrir une page d&apos;&amp;information après une mise à jour</translation>
     </message>
     <message>
         <location filename="../prefupdates.cpp" line="46"/>
@@ -10592,22 +10592,22 @@ Sinon, il utilisera celui qui est intégré.</translation>
     <message>
         <location filename="../skingui/skingui.cpp" line="391"/>
         <source>&amp;Toolbars</source>
-        <translation>&amp;Barres d&apos;outils</translation>
+        <translation>Barre d&apos;&amp;outils</translation>
     </message>
     <message>
         <location filename="../skingui/skingui.cpp" line="394"/>
         <source>Status&amp;bar</source>
-        <translation>&amp;Barre de status</translation>
+        <translation>&amp;Barre d&apos;état</translation>
     </message>
     <message>
         <location filename="../skingui/skingui.cpp" line="397"/>
         <source>&amp;Main toolbar</source>
-        <translation>Barre d&apos;outils &amp;principale</translation>
+        <translation>Barre d&apos;outils pri&amp;ncipale</translation>
     </message>
     <message>
         <location filename="../skingui/skingui.cpp" line="401"/>
         <source>Edit main &amp;toolbar</source>
-        <translation>Éditer la &amp;barre d&apos;outils principale</translation>
+        <translation>Éditer la barre d&apos;ou&amp;tils principale</translation>
     </message>
     <message>
         <location filename="../skingui/skingui.cpp" line="403"/>
@@ -10622,7 +10622,7 @@ Sinon, il utilisera celui qui est intégré.</translation>
     <message>
         <location filename="../skingui/skingui.cpp" line="408"/>
         <source>&amp;Scroll title</source>
-        <translation>&amp;Défillement du titre</translation>
+        <translation>&amp;Défilement du titre</translation>
     </message>
     <message>
         <location filename="../skingui/skingui.cpp" line="416"/>
@@ -11013,7 +11013,7 @@ Sinon, il utilisera celui qui est intégré.</translation>
     <message>
         <location filename="../vdpauproperties.ui" line="79"/>
         <source>&amp;Disable software video filters</source>
-        <translation>Désactiver les filtres vidéos logiciels</translation>
+        <translation>&amp;Désactiver les filtres vidéo logiciels</translation>
     </message>
 </context>
 <context>
@@ -11051,7 +11051,7 @@ Sinon, il utilisera celui qui est intégré.</translation>
     <message>
         <location filename="../videoequalizer.ui" line="309"/>
         <source>Software &amp;equalizer</source>
-        <translation>&amp;Égaliseur logiciel</translation>
+        <translation>Égaliseur l&amp;ogiciel</translation>
     </message>
     <message>
         <location filename="../videoequalizer.ui" line="316"/>
@@ -11364,7 +11364,7 @@ Sinon, il utilisera celui qui est intégré.</translation>
     <message>
         <location filename="../videopreview/videopreviewconfigdialog.ui" line="291"/>
         <source>Remember folder used to &amp;save the preview</source>
-        <translation>Se souvenir du dossier utilisé pour enregi&amp;strer l&apos;aperçu</translation>
+        <translation>Se souvenir du dossier &amp;utilisé pour enregistrer l&apos;aperçu</translation>
     </message>
 </context>
 <context>
