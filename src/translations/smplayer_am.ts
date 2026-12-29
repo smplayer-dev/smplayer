@@ -145,81 +145,81 @@
 <context>
     <name>ActionsEditor</name>
     <message>
-        <location filename="../actionseditor.cpp" line="244"/>
+        <location filename="../actionseditor.cpp" line="247"/>
         <source>Name</source>
         <translation>ስም</translation>
     </message>
     <message>
-        <location filename="../actionseditor.cpp" line="244"/>
+        <location filename="../actionseditor.cpp" line="247"/>
         <source>Description</source>
         <translation>መግለጫ</translation>
     </message>
     <message>
-        <location filename="../actionseditor.cpp" line="244"/>
+        <location filename="../actionseditor.cpp" line="247"/>
         <source>Shortcut</source>
         <translation>አቋራጭ</translation>
     </message>
     <message>
-        <location filename="../actionseditor.cpp" line="246"/>
+        <location filename="../actionseditor.cpp" line="249"/>
         <source>&amp;Save</source>
         <translation>&amp;ማስቀመጫ</translation>
     </message>
     <message>
-        <location filename="../actionseditor.cpp" line="249"/>
+        <location filename="../actionseditor.cpp" line="252"/>
         <source>&amp;Load</source>
         <translation>&amp;መጫኛ</translation>
     </message>
     <message>
-        <location filename="../actionseditor.cpp" line="507"/>
-        <location filename="../actionseditor.cpp" line="557"/>
+        <location filename="../actionseditor.cpp" line="510"/>
+        <location filename="../actionseditor.cpp" line="562"/>
         <source>Key files</source>
         <translation>ቁልፍ ፋይሎች</translation>
     </message>
     <message>
-        <location filename="../actionseditor.cpp" line="505"/>
+        <location filename="../actionseditor.cpp" line="508"/>
         <source>Choose a filename</source>
         <translation>የ ፋይል ስም ይምረጡ</translation>
     </message>
     <message>
-        <location filename="../actionseditor.cpp" line="217"/>
+        <location filename="../actionseditor.cpp" line="220"/>
         <source>Type to search</source>
         <translation>ይጻፉ ለ መፈለግ</translation>
     </message>
     <message>
-        <location filename="../actionseditor.cpp" line="516"/>
+        <location filename="../actionseditor.cpp" line="519"/>
         <source>Confirm overwrite?</source>
         <translation>በላዩ ላይ ደርቦ መጻፉን ያረጋግጡ</translation>
     </message>
     <message>
-        <location filename="../actionseditor.cpp" line="517"/>
+        <location filename="../actionseditor.cpp" line="520"/>
         <source>The file %1 already exists.
 Do you want to overwrite?</source>
         <translation>ፋይሉ %1 ቀደም ብሎ ነበር
 በ ላዩ ላይ ደርበው መጻፍ ይፈልጋሉ?</translation>
     </message>
     <message>
-        <location filename="../actionseditor.cpp" line="556"/>
+        <location filename="../actionseditor.cpp" line="561"/>
         <source>Choose a file</source>
         <translation>ፋይል ይምረጡ</translation>
     </message>
     <message>
-        <location filename="../actionseditor.cpp" line="529"/>
-        <location filename="../actionseditor.cpp" line="563"/>
+        <location filename="../actionseditor.cpp" line="532"/>
+        <location filename="../actionseditor.cpp" line="568"/>
         <source>Error</source>
         <translation>ስህተት</translation>
     </message>
     <message>
-        <location filename="../actionseditor.cpp" line="530"/>
+        <location filename="../actionseditor.cpp" line="533"/>
         <source>The file couldn&apos;t be saved</source>
         <translation>ፋይሉን ማስቀመጥ አልተቻለም</translation>
     </message>
     <message>
-        <location filename="../actionseditor.cpp" line="564"/>
+        <location filename="../actionseditor.cpp" line="569"/>
         <source>The file couldn&apos;t be loaded</source>
         <translation>ፋይሉን መጫን አልተቻለም</translation>
     </message>
     <message>
-        <location filename="../actionseditor.cpp" line="253"/>
+        <location filename="../actionseditor.cpp" line="256"/>
         <source>&amp;Change shortcut...</source>
         <translation>አቋራጭ &amp;መቀየሪያ...</translation>
     </message>
@@ -393,1605 +393,1605 @@ Do you want to overwrite?</source>
 <context>
     <name>BaseGui</name>
     <message>
-        <location filename="../basegui.cpp" line="2014"/>
+        <location filename="../basegui.cpp" line="2018"/>
         <source>&amp;Open</source>
         <translation>&amp;መክፈቻ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2015"/>
+        <location filename="../basegui.cpp" line="2019"/>
         <source>&amp;Play</source>
         <translation>&amp;ማጫወቻ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2016"/>
+        <location filename="../basegui.cpp" line="2020"/>
         <source>&amp;Video</source>
         <translation>&amp;ቪዲዮ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2017"/>
+        <location filename="../basegui.cpp" line="2021"/>
         <source>&amp;Audio</source>
         <translation>&amp;ድምፅ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2018"/>
+        <location filename="../basegui.cpp" line="2022"/>
         <source>&amp;Subtitles</source>
         <translation>&amp;ንዑስ አርእስት</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2019"/>
+        <location filename="../basegui.cpp" line="2023"/>
         <source>&amp;Browse</source>
         <translation>&amp;መቃኛ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2021"/>
+        <location filename="../basegui.cpp" line="2025"/>
         <source>Op&amp;tions</source>
         <translation>ምር&amp;ጫዎች</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2022"/>
+        <location filename="../basegui.cpp" line="2026"/>
         <source>&amp;Help</source>
         <translation>&amp;እርዳታ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1726"/>
+        <location filename="../basegui.cpp" line="1730"/>
         <source>&amp;File...</source>
         <translation>&amp;ፋይል...</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1727"/>
+        <location filename="../basegui.cpp" line="1731"/>
         <source>D&amp;irectory...</source>
         <translation>ዳ&amp;ይሬክቶሪ...</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1728"/>
+        <location filename="../basegui.cpp" line="1732"/>
         <source>&amp;Playlist...</source>
         <translation>የ &amp;ማጫወቻ ዝርዝር</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1731"/>
+        <location filename="../basegui.cpp" line="1735"/>
         <source>&amp;DVD from drive</source>
         <translation>&amp;ዲቪዲ ከ ማጫወቻው</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1737"/>
+        <location filename="../basegui.cpp" line="1741"/>
         <source>&amp;URL...</source>
         <translation>&amp;URL...</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2038"/>
+        <location filename="../basegui.cpp" line="2042"/>
         <source>&amp;Clear</source>
         <translation>&amp;ማጽጃ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2036"/>
+        <location filename="../basegui.cpp" line="2040"/>
         <source>&amp;Recent files</source>
         <translation>የ &amp;ቅርብ ጊዜ ፋይሎች</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1761"/>
+        <location filename="../basegui.cpp" line="1765"/>
         <source>P&amp;lay</source>
         <translation>ማ&amp;ጫወቻ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1764"/>
+        <location filename="../basegui.cpp" line="1768"/>
         <source>&amp;Pause</source>
         <translation>&amp;ማስቆሚያ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1765"/>
+        <location filename="../basegui.cpp" line="1769"/>
         <source>&amp;Stop</source>
         <translation>&amp;ማስቆሚያ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1766"/>
+        <location filename="../basegui.cpp" line="1770"/>
         <source>&amp;Frame step</source>
         <translation>የ &amp;ክፈፍ ደረጃ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1785"/>
+        <location filename="../basegui.cpp" line="1789"/>
         <source>&amp;Normal speed</source>
         <translation>&amp;መደበኛ ፍጥነት</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1787"/>
+        <location filename="../basegui.cpp" line="1791"/>
         <source>&amp;Double speed</source>
         <translation>&amp;ድርብ ፍጥነት</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1788"/>
+        <location filename="../basegui.cpp" line="1792"/>
         <source>Speed &amp;-10%</source>
         <translation>ፍጥነት &amp;-10%</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1789"/>
+        <location filename="../basegui.cpp" line="1793"/>
         <source>Speed &amp;+10%</source>
         <translation>ፍጥነት &amp;+10%</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1886"/>
+        <location filename="../basegui.cpp" line="1890"/>
         <source>&amp;Off</source>
         <comment>closed captions menu</comment>
         <translation>&amp;ማጥፊያ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2056"/>
+        <location filename="../basegui.cpp" line="2060"/>
         <source>Sp&amp;eed</source>
         <translation>ፍጥ&amp;ነት</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1780"/>
+        <location filename="../basegui.cpp" line="1784"/>
         <source>&amp;Repeat</source>
         <translation>&amp;መድገሚያ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1796"/>
+        <location filename="../basegui.cpp" line="1800"/>
         <source>&amp;Fullscreen</source>
         <translation>በ &amp;ሙሉ መመልከቻ ዘዴ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1797"/>
+        <location filename="../basegui.cpp" line="1801"/>
         <source>&amp;Compact mode</source>
         <translation>በ &amp;ዝቅተኛ ዘዴ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2066"/>
+        <location filename="../basegui.cpp" line="2070"/>
         <source>Si&amp;ze</source>
         <translation>መጠ&amp;ን</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2076"/>
+        <location filename="../basegui.cpp" line="2080"/>
         <source>&amp;Aspect ratio</source>
         <translation> የ &amp;ማነፃፀሪያ መጠን</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2115"/>
-        <location filename="../basegui.cpp" line="3634"/>
-        <location filename="../basegui.cpp" line="3648"/>
+        <location filename="../basegui.cpp" line="2119"/>
+        <location filename="../basegui.cpp" line="3638"/>
+        <location filename="../basegui.cpp" line="3652"/>
         <source>&amp;None</source>
         <translation>&amp;ምንም</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2116"/>
+        <location filename="../basegui.cpp" line="2120"/>
         <source>&amp;Lowpass5</source>
         <translation>&amp;አነስተኛ ማለፊያ5</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2119"/>
+        <location filename="../basegui.cpp" line="2123"/>
         <source>Linear &amp;Blend</source>
         <translation>ቀጥተኛ &amp;ማዋሀጃ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2079"/>
+        <location filename="../basegui.cpp" line="2083"/>
         <source>&amp;Deinterlace</source>
         <translation>&amp;መቀየሪያ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1825"/>
+        <location filename="../basegui.cpp" line="1829"/>
         <source>&amp;Postprocessing</source>
         <translation>ከ &amp;ሂደት በኋላ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1826"/>
+        <location filename="../basegui.cpp" line="1830"/>
         <source>&amp;Autodetect phase</source>
         <translation>&amp;በራሱ ፈልጎ ማግኛ ዘዴ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1827"/>
+        <location filename="../basegui.cpp" line="1831"/>
         <source>&amp;Deblock</source>
         <translation>&amp;Deblock</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1828"/>
+        <location filename="../basegui.cpp" line="1832"/>
         <source>De&amp;ring</source>
         <translation>De&amp;ring</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1830"/>
+        <location filename="../basegui.cpp" line="1834"/>
         <source>Add n&amp;oise</source>
         <translation>ረ&amp;ብሻ መጨመሪያ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2082"/>
+        <location filename="../basegui.cpp" line="2086"/>
         <source>F&amp;ilters</source>
         <translation>ማ&amp;ጣሪያዎች</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1798"/>
+        <location filename="../basegui.cpp" line="1802"/>
         <source>&amp;Equalizer</source>
         <translation>&amp;እኩል ማድረጊያ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1799"/>
+        <location filename="../basegui.cpp" line="1803"/>
         <source>&amp;Screenshot</source>
         <translation>የ &amp;መመልከቻ ፎቶ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2088"/>
+        <location filename="../basegui.cpp" line="2092"/>
         <source>S&amp;tay on top</source>
         <translation>ከ ላይ ማ&amp;ድረጊያ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1848"/>
+        <location filename="../basegui.cpp" line="1852"/>
         <source>&amp;Extrastereo</source>
         <translation>&amp;ተጨማሪ ስቴሪዮ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1849"/>
+        <location filename="../basegui.cpp" line="1853"/>
         <source>&amp;Karaoke</source>
         <translation>&amp;ካሪዮኪ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2151"/>
+        <location filename="../basegui.cpp" line="2155"/>
         <source>&amp;Filters</source>
         <translation>&amp;ማጣሪያዎች</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2161"/>
-        <location filename="../basegui.cpp" line="2167"/>
+        <location filename="../basegui.cpp" line="2165"/>
+        <location filename="../basegui.cpp" line="2171"/>
         <source>&amp;Stereo</source>
         <translation>&amp;ስቴሪዮ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2162"/>
+        <location filename="../basegui.cpp" line="2166"/>
         <source>&amp;4.0 Surround</source>
         <translation>&amp;4.0 የተከበበ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2163"/>
+        <location filename="../basegui.cpp" line="2167"/>
         <source>&amp;5.1 Surround</source>
         <translation>&amp;5.1 የተከበበ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2154"/>
+        <location filename="../basegui.cpp" line="2158"/>
         <source>&amp;Channels</source>
         <translation>&amp;ጣቢያዎች</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2168"/>
+        <location filename="../basegui.cpp" line="2172"/>
         <source>&amp;Left channel</source>
         <translation>የ &amp;ግራ ጣቢያ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2169"/>
+        <location filename="../basegui.cpp" line="2173"/>
         <source>&amp;Right channel</source>
         <translation>የ &amp;ቀኝ ጣቢያ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2157"/>
+        <location filename="../basegui.cpp" line="2161"/>
         <source>&amp;Stereo mode</source>
         <translation>በ &amp;ስቴሪዮ ዘደ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1838"/>
+        <location filename="../basegui.cpp" line="1842"/>
         <source>&amp;Mute</source>
         <translation>&amp;መቀነሻ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1839"/>
+        <location filename="../basegui.cpp" line="1843"/>
         <source>Volume &amp;-</source>
         <translation>መጠን &amp;-</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1840"/>
+        <location filename="../basegui.cpp" line="1844"/>
         <source>Volume &amp;+</source>
         <translation>መጠን &amp;+</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1841"/>
+        <location filename="../basegui.cpp" line="1845"/>
         <source>&amp;Delay -</source>
         <translation>&amp;ማዘግያ -</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1842"/>
+        <location filename="../basegui.cpp" line="1846"/>
         <source>D&amp;elay +</source>
         <translation>ማ&amp;ዘግያ +</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2177"/>
+        <location filename="../basegui.cpp" line="2181"/>
         <source>&amp;Select</source>
         <translation>&amp;ይምረጡ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1856"/>
+        <location filename="../basegui.cpp" line="1860"/>
         <source>&amp;Load...</source>
         <translation>&amp;መጫኛ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1858"/>
+        <location filename="../basegui.cpp" line="1862"/>
         <source>Delay &amp;-</source>
         <translation>ማዘግያ &amp;-</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1859"/>
+        <location filename="../basegui.cpp" line="1863"/>
         <source>Delay &amp;+</source>
         <translation>ማዘግያ &amp;+</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1861"/>
+        <location filename="../basegui.cpp" line="1865"/>
         <source>&amp;Up</source>
         <translation>ወደ &amp;ላይ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1862"/>
+        <location filename="../basegui.cpp" line="1866"/>
         <source>&amp;Down</source>
         <translation>ወደ &amp;ታች</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2195"/>
+        <location filename="../basegui.cpp" line="2199"/>
         <source>&amp;Title</source>
         <translation>&amp;አርእስት</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2198"/>
+        <location filename="../basegui.cpp" line="2202"/>
         <source>&amp;Chapter</source>
         <translation>&amp;ምእራፍ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2201"/>
+        <location filename="../basegui.cpp" line="2205"/>
         <source>&amp;Angle</source>
         <translation>&amp;አንግል</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1901"/>
+        <location filename="../basegui.cpp" line="1905"/>
         <source>&amp;Playlist</source>
         <translation>የ &amp;ማጫወቻ ዝርዝር</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2113"/>
+        <location filename="../basegui.cpp" line="2117"/>
         <source>&amp;Disabled</source>
         <translation>&amp;ተሰናክሏል</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2233"/>
+        <location filename="../basegui.cpp" line="2237"/>
         <source>&amp;OSD</source>
         <translation>&amp;OSD</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1903"/>
+        <location filename="../basegui.cpp" line="1907"/>
         <source>P&amp;references</source>
         <translation>ም&amp;ርጫዎች</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1937"/>
+        <location filename="../basegui.cpp" line="1941"/>
         <source>About &amp;SMPlayer</source>
         <translation>ስለ SMP ማጫወቻ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="3671"/>
-        <location filename="../basegui.cpp" line="3687"/>
-        <location filename="../basegui.cpp" line="3703"/>
-        <location filename="../basegui.cpp" line="3718"/>
-        <location filename="../basegui.cpp" line="3752"/>
-        <location filename="../basegui.cpp" line="3772"/>
-        <location filename="../basegui.cpp" line="3848"/>
+        <location filename="../basegui.cpp" line="3675"/>
+        <location filename="../basegui.cpp" line="3691"/>
+        <location filename="../basegui.cpp" line="3707"/>
+        <location filename="../basegui.cpp" line="3722"/>
+        <location filename="../basegui.cpp" line="3756"/>
+        <location filename="../basegui.cpp" line="3776"/>
+        <location filename="../basegui.cpp" line="3856"/>
         <source>&lt;empty&gt;</source>
         <translation>&lt;ባዶ&gt;</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="4315"/>
+        <location filename="../basegui.cpp" line="4323"/>
         <source>Video</source>
         <translation>ቪዲዮ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="4316"/>
-        <location filename="../basegui.cpp" line="4562"/>
+        <location filename="../basegui.cpp" line="4324"/>
+        <location filename="../basegui.cpp" line="4570"/>
         <source>Audio</source>
         <translation>ድምፅ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="4317"/>
+        <location filename="../basegui.cpp" line="4325"/>
         <source>Playlists</source>
         <translation>የ ማጫወቻ ዝርዝር</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="4318"/>
-        <location filename="../basegui.cpp" line="4537"/>
-        <location filename="../basegui.cpp" line="4563"/>
+        <location filename="../basegui.cpp" line="4326"/>
+        <location filename="../basegui.cpp" line="4545"/>
+        <location filename="../basegui.cpp" line="4571"/>
         <source>All files</source>
         <translation>ሁሉንም ፋይሎች</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="4313"/>
-        <location filename="../basegui.cpp" line="4534"/>
-        <location filename="../basegui.cpp" line="4560"/>
+        <location filename="../basegui.cpp" line="4321"/>
+        <location filename="../basegui.cpp" line="4542"/>
+        <location filename="../basegui.cpp" line="4568"/>
         <source>Choose a file</source>
         <translation>ፋይል ይምረጡ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1882"/>
+        <location filename="../basegui.cpp" line="1886"/>
         <source>D&amp;ownload subtitles from %1...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1905"/>
+        <location filename="../basegui.cpp" line="1909"/>
         <source>&amp;YouTube%1 browser</source>
         <translation>&amp;ዩቲዩብ%1 መቃኛ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1933"/>
+        <location filename="../basegui.cpp" line="1937"/>
         <source>&amp;Donate / Share with your friends</source>
         <translation>&amp;ይለግሱ / ከ ጓደኞቾ ጋር ይጋሩ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="4377"/>
+        <location filename="../basegui.cpp" line="4385"/>
         <source>SMPlayer - Information</source>
         <translation>የ SMP መረጃ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="4378"/>
+        <location filename="../basegui.cpp" line="4386"/>
         <source>The CDROM / DVD drives are not configured yet.
 The configuration dialog will be shown now, so you can do it.</source>
         <translation>የ ሲዲ ራም / ዲቪዲ አካል ገና አልተዋቀረም
 የ ማዋቀሪያው ንግግር ይታያል እና ከዛ ያሰናዱት</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="4500"/>
+        <location filename="../basegui.cpp" line="4508"/>
         <source>Choose a directory</source>
         <translation>ዳይሬክቶሪ ይምረጡ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="4536"/>
+        <location filename="../basegui.cpp" line="4544"/>
         <source>Subtitles</source>
         <translation>ንዑስ አርእስት</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="4650"/>
+        <location filename="../basegui.cpp" line="4658"/>
         <source>&amp;Donate with PayPal</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="4651"/>
+        <location filename="../basegui.cpp" line="4659"/>
         <source>&amp;Not now</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="4654"/>
+        <location filename="../basegui.cpp" line="4662"/>
         <source>&amp;No</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="5182"/>
-        <location filename="../basegui.cpp" line="5211"/>
+        <location filename="../basegui.cpp" line="5194"/>
+        <location filename="../basegui.cpp" line="5223"/>
         <source>Error detected</source>
         <translation>ስህተት ተግኝቷል</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="5212"/>
+        <location filename="../basegui.cpp" line="5224"/>
         <source>Unfortunately this video can&apos;t be played.</source>
         <translation>ይህን ቪዲዮ ማጫወት አልተቻለም</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="5449"/>
+        <location filename="../basegui.cpp" line="5461"/>
         <source>Pause</source>
         <translation>ማስቆሚያ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="5450"/>
+        <location filename="../basegui.cpp" line="5462"/>
         <source>Stop</source>
         <translation>ማስቆሚያ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1769"/>
+        <location filename="../basegui.cpp" line="1773"/>
         <source>Play / Pause</source>
         <translation>ማጫወቻ/ማስቆሚያ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1772"/>
+        <location filename="../basegui.cpp" line="1776"/>
         <source>Pause / Frame step</source>
         <translation>ማስቆሚያ / የ ክፈፍ ደረጃ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1845"/>
-        <location filename="../basegui.cpp" line="1857"/>
+        <location filename="../basegui.cpp" line="1849"/>
+        <location filename="../basegui.cpp" line="1861"/>
         <source>U&amp;nload</source>
         <translation>ማ&amp;ራገፊያ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1729"/>
+        <location filename="../basegui.cpp" line="1733"/>
         <source>V&amp;CD</source>
         <translation>ቪ&amp;ሲዲ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1738"/>
+        <location filename="../basegui.cpp" line="1742"/>
         <source>C&amp;lose</source>
         <translation>መ&amp;ዝጊያ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1813"/>
+        <location filename="../basegui.cpp" line="1817"/>
         <source>Zoom &amp;-</source>
         <translation>ማሳያ &amp;-</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1814"/>
+        <location filename="../basegui.cpp" line="1818"/>
         <source>Zoom &amp;+</source>
         <translation>ማሳያ &amp;+</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1815"/>
+        <location filename="../basegui.cpp" line="1819"/>
         <source>&amp;Reset</source>
         <translation>&amp;እንደ ነበር መመለሻ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1819"/>
+        <location filename="../basegui.cpp" line="1823"/>
         <source>Move &amp;left</source>
         <translation>ወደ &amp;ግራ ማንቀሳቀሻ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1820"/>
+        <location filename="../basegui.cpp" line="1824"/>
         <source>Move &amp;right</source>
         <translation>ወደ &amp;ቀኝ ማንቀሳቀሻ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1821"/>
+        <location filename="../basegui.cpp" line="1825"/>
         <source>Move &amp;up</source>
         <translation>ወደ &amp;ላይ ማንቀሳቀሻ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1822"/>
+        <location filename="../basegui.cpp" line="1826"/>
         <source>Move &amp;down</source>
         <translation>ወደ &amp;ታች ማንቀሳቀሻ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1866"/>
+        <location filename="../basegui.cpp" line="1870"/>
         <source>&amp;Previous line in subtitles</source>
         <translation>&amp;ያለፈው መስመር በ ንዑስ አርእስት </translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1868"/>
+        <location filename="../basegui.cpp" line="1872"/>
         <source>N&amp;ext line in subtitles</source>
         <translation>የ&amp;ሚቀጥለው መስመር በ ንዑስ አርእስት </translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1910"/>
-        <location filename="../basegui.cpp" line="2255"/>
+        <location filename="../basegui.cpp" line="1914"/>
+        <location filename="../basegui.cpp" line="2259"/>
         <source>%1 log</source>
         <translation>%1 መግቢያ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1913"/>
-        <location filename="../basegui.cpp" line="2258"/>
+        <location filename="../basegui.cpp" line="1917"/>
+        <location filename="../basegui.cpp" line="2262"/>
         <source>SMPlayer log</source>
         <translation>SMP ማጫወቻ መግቢያ</translation>
-    </message>
-    <message>
-        <location filename="../basegui.cpp" line="2271"/>
-        <location filename="../basegui.cpp" line="2272"/>
-        <location filename="../basegui.cpp" line="2273"/>
-        <source>-%1</source>
-        <translation>-%1</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="2275"/>
         <location filename="../basegui.cpp" line="2276"/>
         <location filename="../basegui.cpp" line="2277"/>
+        <source>-%1</source>
+        <translation>-%1</translation>
+    </message>
+    <message>
+        <location filename="../basegui.cpp" line="2279"/>
+        <location filename="../basegui.cpp" line="2280"/>
+        <location filename="../basegui.cpp" line="2281"/>
         <source>+%1</source>
         <translation>+%1</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1966"/>
+        <location filename="../basegui.cpp" line="1970"/>
         <source>Dec volume (2)</source>
         <translation>መጠን መቀነሻ (2)</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1734"/>
+        <location filename="../basegui.cpp" line="1738"/>
         <source>&amp;Blu-ray from drive</source>
         <translation>&amp;ብሉ-ሬይ ከ ማጫወቻው</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1767"/>
+        <location filename="../basegui.cpp" line="1771"/>
         <source>Fra&amp;me back step</source>
         <translation>ክፈ&amp;ፍ ደረጃ ወደ ኋላ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1786"/>
+        <location filename="../basegui.cpp" line="1790"/>
         <source>&amp;Half speed</source>
         <translation>&amp;ግማሽ ፍጥነት</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1800"/>
+        <location filename="../basegui.cpp" line="1804"/>
         <source>Screenshot with subtitles</source>
         <translation>የ መመልከቻ ፎቶ ከ ንዑስ አርእስት ጋር</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1801"/>
+        <location filename="../basegui.cpp" line="1805"/>
         <source>Screenshot without subtitles</source>
         <translation>የ መመልከቻ ፎቶ ያለ ንዑስ አርእስት</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1804"/>
+        <location filename="../basegui.cpp" line="1808"/>
         <source>Start/stop capturing stream</source>
         <translation>ማስተላለፊያ ማስጀመሪያ/ማስቆሚያ:</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1807"/>
+        <location filename="../basegui.cpp" line="1811"/>
         <source>Thumb&amp;nail Generator...</source>
         <translation>በ አውራ &amp;ጥፍር ልክ መፍጠሪያ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1811"/>
+        <location filename="../basegui.cpp" line="1815"/>
         <source>Stereo &amp;3D filter</source>
         <translation>ስቴሪዮ 3ዲ ማጣሪያ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1829"/>
+        <location filename="../basegui.cpp" line="1833"/>
         <source>Debanding (&amp;gradfun)</source>
         <translation>Debanding (&amp;gradfun)</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1852"/>
+        <location filename="../basegui.cpp" line="1856"/>
         <source>&amp;Headphone optimization</source>
         <translation>&amp;በ ጆሮ ማድመጫ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1870"/>
+        <location filename="../basegui.cpp" line="1874"/>
         <source>Seek to next subtitle</source>
         <translation>የሚቀጥለውን ንዑስ አርእስት መፈለጊያ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1871"/>
+        <location filename="../basegui.cpp" line="1875"/>
         <source>Seek to previous subtitle</source>
         <translation>ያለፈውን ንዑስ አርእስት መፈለጊያ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1873"/>
+        <location filename="../basegui.cpp" line="1877"/>
         <source>Use custo&amp;m style</source>
         <translation>ዘዴ ማስተካከ&amp;ያ ይጠቀሙ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1878"/>
+        <location filename="../basegui.cpp" line="1882"/>
         <source>Secondary subtitle visibilit&amp;y</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1883"/>
+        <location filename="../basegui.cpp" line="1887"/>
         <source>Upload su&amp;btitles to %1...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1892"/>
+        <location filename="../basegui.cpp" line="1896"/>
         <source>&amp;Default</source>
         <comment>subfps menu</comment>
         <translation>&amp;ነባር</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1902"/>
+        <location filename="../basegui.cpp" line="1906"/>
         <source>&amp;Information and properties...</source>
         <translation>&amp;መረጃ እና ባህሪዎች መመልከቻ...</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1915"/>
+        <location filename="../basegui.cpp" line="1919"/>
         <source>T&amp;ablet mode</source>
         <translation>በ ታ&amp;ብሌት ዘዴ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1918"/>
+        <location filename="../basegui.cpp" line="1922"/>
         <source>First Steps &amp;Guide</source>
         <translation>የ መጀመሪያ ደረጃ &amp;መምሪያ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1925"/>
+        <location filename="../basegui.cpp" line="1929"/>
         <source>Update &amp;YouTube support</source>
         <translation>ማሻሻያ የ &amp;ዩቲዩብ ድጋፍ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1927"/>
+        <location filename="../basegui.cpp" line="1931"/>
         <source>Install / Update &amp;YouTube support</source>
         <translation>መግጠሚያ / ማሻሻያ የ &amp;ዩቲዩብ ድጋፍ:</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1931"/>
+        <location filename="../basegui.cpp" line="1935"/>
         <source>&amp;Open configuration folder</source>
         <translation>የማዋቀሪያ ፎልደር &amp;መክፈቻ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1935"/>
-        <location filename="../basegui.cpp" line="4653"/>
+        <location filename="../basegui.cpp" line="1939"/>
+        <location filename="../basegui.cpp" line="4661"/>
         <source>&amp;Donate</source>
         <translation>&amp;ይለግሱ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1948"/>
+        <location filename="../basegui.cpp" line="1952"/>
         <source>Size &amp;+</source>
         <translation>መጠን &amp;+</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1949"/>
+        <location filename="../basegui.cpp" line="1953"/>
         <source>Size &amp;-</source>
         <translation>መጠን &amp;-</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1952"/>
+        <location filename="../basegui.cpp" line="1956"/>
         <source>Show times with &amp;milliseconds</source>
         <translation>ጊዜ በ &amp;ሚሊ ሰከንዶች ማሳያ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1967"/>
+        <location filename="../basegui.cpp" line="1971"/>
         <source>Inc volume (2)</source>
         <translation>መጠን መጨመሪያ (2)</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1970"/>
+        <location filename="../basegui.cpp" line="1974"/>
         <source>Exit fullscreen</source>
         <translation>ከ ሙሉ መመልከቻ ዘዴ መውጫ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1972"/>
+        <location filename="../basegui.cpp" line="1976"/>
         <source>OSD - Next level</source>
         <translation>OSD - የሚቀጥለው ደረጃ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1973"/>
+        <location filename="../basegui.cpp" line="1977"/>
         <source>Dec contrast</source>
         <translation>ማነፃፀሪያ መቀነሻ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1974"/>
+        <location filename="../basegui.cpp" line="1978"/>
         <source>Inc contrast</source>
         <translation>ማነፃፀሪያ መጨመሪያ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1975"/>
+        <location filename="../basegui.cpp" line="1979"/>
         <source>Dec brightness</source>
         <translation>ብርሁነት መቀነሻ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1976"/>
+        <location filename="../basegui.cpp" line="1980"/>
         <source>Inc brightness</source>
         <translation>ብርሁነት መጨመሪያ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1977"/>
+        <location filename="../basegui.cpp" line="1981"/>
         <source>Dec hue</source>
         <translation>Dec hue</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1978"/>
+        <location filename="../basegui.cpp" line="1982"/>
         <source>Inc hue</source>
         <translation>Inc hue</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1979"/>
+        <location filename="../basegui.cpp" line="1983"/>
         <source>Dec saturation</source>
         <translation>Dec saturation</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1981"/>
+        <location filename="../basegui.cpp" line="1985"/>
         <source>Dec gamma</source>
         <translation>ጋማ መቀነሻ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1983"/>
+        <location filename="../basegui.cpp" line="1987"/>
         <source>Previous video</source>
         <translation>ያለፈው ቪዲዮ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1985"/>
+        <location filename="../basegui.cpp" line="1989"/>
         <source>Previous audio</source>
         <translation>ያለፈው ድምፅ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1986"/>
+        <location filename="../basegui.cpp" line="1990"/>
         <source>Next audio</source>
         <translation>የሚቀጥለው ድምፅ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1987"/>
+        <location filename="../basegui.cpp" line="1991"/>
         <source>Previous subtitle</source>
         <translation>ያለፈው ንዑስ አርእስት</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1988"/>
+        <location filename="../basegui.cpp" line="1992"/>
         <source>Next subtitle</source>
         <translation>የሚቀጥለው ንዑስ አርእስት</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1989"/>
+        <location filename="../basegui.cpp" line="1993"/>
         <source>Next chapter</source>
         <translation>የሚቀጥለው ምእራፍ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1990"/>
+        <location filename="../basegui.cpp" line="1994"/>
         <source>Previous chapter</source>
         <translation>ያለፈው ምእራፍ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1998"/>
+        <location filename="../basegui.cpp" line="2002"/>
         <source>Show filename on OSD</source>
         <translation>የ ፋይል ስም በ OSD ላይ ማሳያ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1999"/>
+        <location filename="../basegui.cpp" line="2003"/>
         <source>Show &amp;info on OSD</source>
         <translation>ለ OSD &amp;መረጃ ማሳያ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2000"/>
+        <location filename="../basegui.cpp" line="2004"/>
         <source>Show playback time on OSD</source>
         <translation>መልሶ ማጫወቻ ጊዜ ማሳያ በ OSD</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2020"/>
+        <location filename="../basegui.cpp" line="2024"/>
         <source>Vie&amp;w</source>
         <translation>መመል&amp;ከቻ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2096"/>
+        <location filename="../basegui.cpp" line="2100"/>
         <source>De&amp;noise</source>
         <translation>De&amp;noise</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2099"/>
+        <location filename="../basegui.cpp" line="2103"/>
         <source>Blur/S&amp;harp</source>
         <translation>ማደብዘዣ/ማ&amp;ጥሪያ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2122"/>
+        <location filename="../basegui.cpp" line="2126"/>
         <source>&amp;Off</source>
         <comment>denoise menu</comment>
         <translation>&amp;ማጥፊያ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2123"/>
+        <location filename="../basegui.cpp" line="2127"/>
         <source>&amp;Normal</source>
         <comment>denoise menu</comment>
         <translation>&amp;መደበኛ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2124"/>
+        <location filename="../basegui.cpp" line="2128"/>
         <source>&amp;Soft</source>
         <comment>denoise menu</comment>
         <translation>&amp;ለስላሳ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2126"/>
+        <location filename="../basegui.cpp" line="2130"/>
         <source>&amp;None</source>
         <comment>unsharp menu</comment>
         <translation>&amp;ምንም</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2127"/>
+        <location filename="../basegui.cpp" line="2131"/>
         <source>&amp;Blur</source>
         <comment>unsharp menu</comment>
         <translation>&amp;ማደብዘዣ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2128"/>
+        <location filename="../basegui.cpp" line="2132"/>
         <source>&amp;Sharpen</source>
         <comment>unsharp menu</comment>
         <translation>&amp;ማጥሪያ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2135"/>
+        <location filename="../basegui.cpp" line="2139"/>
         <source>Rotate by 1&amp;80 degrees</source>
         <translation>ማዞሪያ በ 1&amp;80 ዲግሪዎች</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2149"/>
+        <location filename="../basegui.cpp" line="2153"/>
         <source>Select audio track</source>
         <translation>ይምረጡ የ ድምፅ ተረኛ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2164"/>
+        <location filename="../basegui.cpp" line="2168"/>
         <source>&amp;6.1 Surround</source>
         <translation>&amp;6.1 የተከበበ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2165"/>
+        <location filename="../basegui.cpp" line="2169"/>
         <source>&amp;7.1 Surround</source>
         <translation>&amp;7.1 የተከበበ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2170"/>
+        <location filename="../basegui.cpp" line="2174"/>
         <source>&amp;Mono</source>
         <translation>&amp;ሞኖ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2171"/>
+        <location filename="../basegui.cpp" line="2175"/>
         <source>Re&amp;verse</source>
         <translation>እንደ &amp;ነበር መመለሻ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2175"/>
+        <location filename="../basegui.cpp" line="2179"/>
         <source>Prim&amp;ary track</source>
         <translation>ቀዳ&amp;ሚ ተረኛ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2180"/>
+        <location filename="../basegui.cpp" line="2184"/>
         <source>Select subtitle track</source>
         <translation>ይምረጡ የ ንዑስ አርእስት ተረኛ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2183"/>
+        <location filename="../basegui.cpp" line="2187"/>
         <source>Secondary trac&amp;k</source>
         <translation>ሁለተኛ ተረ&amp;ኛ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2185"/>
+        <location filename="../basegui.cpp" line="2189"/>
         <source>Select secondary subtitle track</source>
         <translation>ይምረጡ ሁለተኛ የ ንዑስ አርእስት ተረኛ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2191"/>
+        <location filename="../basegui.cpp" line="2195"/>
         <source>F&amp;rames per second</source>
         <translation>ክ&amp;ፈፎች በ ሰከንድ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2205"/>
+        <location filename="../basegui.cpp" line="2209"/>
         <source>&amp;Bookmarks</source>
         <translation>&amp;ምልክት ማድረጊያ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2215"/>
+        <location filename="../basegui.cpp" line="2219"/>
         <source>&amp;Add new bookmark</source>
         <translation>&amp;መጨመሪያ አዲስ ምልክት ማድረጊያ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2216"/>
+        <location filename="../basegui.cpp" line="2220"/>
         <source>&amp;Edit bookmarks</source>
         <translation>&amp;ማረሚያ ምልክት ማድረጊያ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2217"/>
+        <location filename="../basegui.cpp" line="2221"/>
         <source>Previous bookmark</source>
         <translation>ያለፈው ምልክት ማድረጊያ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2218"/>
+        <location filename="../basegui.cpp" line="2222"/>
         <source>Next bookmark</source>
         <translation>የሚቀጥለው ምልክት ማድረጊያ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2247"/>
+        <location filename="../basegui.cpp" line="2251"/>
         <source>Quick access menu</source>
         <translation>በፍጥነት መደረሻ ዝርዝር</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="3065"/>
+        <location filename="../basegui.cpp" line="3069"/>
         <source>Logs</source>
         <translation>መግቢያ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="3370"/>
+        <location filename="../basegui.cpp" line="3374"/>
         <source>You need to restart SMPlayer in order to apply the new preferences.</source>
         <translation>የ SMPlayer እንደገና ማስጀምር ያስፈልጋል ምርጫዎቹን ለ መፈጸም</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="4647"/>
+        <location filename="../basegui.cpp" line="4655"/>
         <source>Support SMPlayer</source>
         <translation>ይደግፉ SMPlayer</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="4658"/>
+        <location filename="../basegui.cpp" line="4666"/>
         <source>SMPlayer needs you</source>
         <translation>SMPlayer እርስዎን ይፈልጋል</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="4659"/>
+        <location filename="../basegui.cpp" line="4667"/>
         <source>SMPlayer is free software. However the development requires a lot of time and a lot of work.</source>
         <translation>SMPlayer ነፃ ሶፍትዌር ነው: ነገር ግን ማበልጸጉ ብዙ ስራ እና ጊዜ ይወስዳል</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="4660"/>
+        <location filename="../basegui.cpp" line="4668"/>
         <source>In order to keep developing SMPlayer with new features we need your help.</source>
         <translation>የ SMPlayer ለማበልጸግ በ አዲስ ገጽታ እኛ የ እርስዎን እርዳታ እንፈልጋለን</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="4661"/>
+        <location filename="../basegui.cpp" line="4669"/>
         <source>Please consider to support the SMPlayer project by sending a donation.</source>
         <translation>እባክዎን ለ SMPlayer እቅድ የሚችሉትን ይለግሱ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="4662"/>
+        <location filename="../basegui.cpp" line="4670"/>
         <source>Even the smallest amount will help a lot.</source>
         <translation>በጣም ትንሹ እንኳን ብዙ ይረዳል</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="5183"/>
+        <location filename="../basegui.cpp" line="5195"/>
         <source>The youtube-dl process failed because of missing libraries.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="5184"/>
+        <location filename="../basegui.cpp" line="5196"/>
         <source>You&apos;ll probably need to install %1.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="5186"/>
+        <location filename="../basegui.cpp" line="5198"/>
         <source>the Microsoft Visual C++ 2010 Redistributable Package</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="6177"/>
-        <location filename="../basegui.cpp" line="6231"/>
+        <location filename="../basegui.cpp" line="6206"/>
+        <location filename="../basegui.cpp" line="6260"/>
         <source>More info in the log.</source>
         <translation>ተጨማሪ መረጃ በ መግቢያ ላይ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="6183"/>
-        <location filename="../basegui.cpp" line="6237"/>
+        <location filename="../basegui.cpp" line="6212"/>
+        <location filename="../basegui.cpp" line="6266"/>
         <source>%1 Error</source>
         <translation>%1 ስህተት</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="6177"/>
-        <location filename="../basegui.cpp" line="6184"/>
+        <location filename="../basegui.cpp" line="6206"/>
+        <location filename="../basegui.cpp" line="6213"/>
         <source>%1 has finished unexpectedly.</source>
         <translation>%1 ጨርሷል በ ድንገት</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="4666"/>
+        <location filename="../basegui.cpp" line="4674"/>
         <source>It&apos;s also possible to donate with cryptocurrencies.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="6209"/>
+        <location filename="../basegui.cpp" line="6238"/>
         <source>The component youtube-dl failed to run.</source>
         <translation>የ youtube-dl አካል ማስኬድ አልተቻለም</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="6210"/>
+        <location filename="../basegui.cpp" line="6239"/>
         <source>Installing the Microsoft Visual C++ 2010 Redistributable Package (x86) may fix the problem.</source>
         <translation>መግጠም የ Microsoft Visual C++ 2010 ስርጭት ጥቅል (x86) ችግሩን ያስወግደዋል</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="6212"/>
+        <location filename="../basegui.cpp" line="6241"/>
         <source>Click here to get it</source>
         <translation>ለማግኘት እዚህ ይጫኑ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="6231"/>
-        <location filename="../basegui.cpp" line="6239"/>
+        <location filename="../basegui.cpp" line="6260"/>
+        <location filename="../basegui.cpp" line="6268"/>
         <source>%1 failed to start.</source>
         <translation>%1 ማስጀመር አልተቻለም</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="6240"/>
+        <location filename="../basegui.cpp" line="6269"/>
         <source>Please check the %1 path in preferences.</source>
         <translation>እባክዎን ይመርምሩ %1 መንገዱን ከ ምርጫዎች ውስጥ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="6242"/>
+        <location filename="../basegui.cpp" line="6271"/>
         <source>%1 has crashed.</source>
         <translation>%1 ተጋጭቷል</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="6337"/>
+        <location filename="../basegui.cpp" line="6366"/>
         <source>The YouTube Browser is not installed.</source>
         <translation>የ ዩቲዩብ መቃኛ አልተገጠመም</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="6338"/>
-        <location filename="../basegui.cpp" line="6350"/>
+        <location filename="../basegui.cpp" line="6367"/>
+        <location filename="../basegui.cpp" line="6379"/>
         <source>Visit %1 to get it.</source>
         <translation>ይጎብኙ %1 ለማግኘት</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="6348"/>
+        <location filename="../basegui.cpp" line="6377"/>
         <source>The YouTube Browser failed to run.</source>
         <translation>የ ዩቲዩብ መቃኛ ማስኬድ አልተቻለም</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="6349"/>
+        <location filename="../basegui.cpp" line="6378"/>
         <source>Be sure it&apos;s installed correctly.</source>
         <translation>በ ትክክል መገጠሙን እርግጠኛ ይሁኑ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="6516"/>
+        <location filename="../basegui.cpp" line="6565"/>
         <source>The system has switched to tablet mode. Should SMPlayer change to tablet mode as well?</source>
         <translation>ስርአቱ ወደ ታብሌት ዘዴ ተቀይሯል: SMPlayer ወደ ታብሌት ዘዴ ይቀየር?</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="6518"/>
+        <location filename="../basegui.cpp" line="6567"/>
         <source>The system has exited tablet mode. Should SMPlayer turn off the tablet mode as well?</source>
         <translation>ስርአቱ ከ ታብሌት ዘዴ ወጥቷል: SMPlayer ከ ታብሌት ዘዴ ውስጥ ይውጣ?</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="6522"/>
+        <location filename="../basegui.cpp" line="6571"/>
         <source>Remember my decision and don&apos;t ask again</source>
         <translation>የ እኔን ውሳኔ አስታውስ እና እንደገና አትጠይቀኝ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2237"/>
+        <location filename="../basegui.cpp" line="2241"/>
         <source>S&amp;hare SMPlayer with your friends</source>
         <translation>የ SMPlayer ከ ጓደኞቹ ጋር ይ&amp;ካፈሉ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="3369"/>
-        <location filename="../basegui.cpp" line="4108"/>
+        <location filename="../basegui.cpp" line="3373"/>
+        <location filename="../basegui.cpp" line="4116"/>
         <source>Information</source>
         <translation>መረጃ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="3860"/>
+        <location filename="../basegui.cpp" line="3868"/>
         <source>Confirm deletion - SMPlayer</source>
         <translation>የ SMP ማጫወቻ - ማጥፊያ ያረጋግጡ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="3861"/>
+        <location filename="../basegui.cpp" line="3869"/>
         <source>Delete the list of recent files?</source>
         <translation>የ ቅርብ ጊዜ ፋይሎች ዝርዝር ላጥፋ?</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="4109"/>
+        <location filename="../basegui.cpp" line="4117"/>
         <source>The current values have been stored to be used as default.</source>
         <translation>የ አሁኑን ዋጋዎች እንደ ነባር ዋጋዎች ተቀምጠዋል</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1980"/>
+        <location filename="../basegui.cpp" line="1984"/>
         <source>Inc saturation</source>
         <translation>Inc saturation</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1982"/>
+        <location filename="../basegui.cpp" line="1986"/>
         <source>Inc gamma</source>
         <translation>ጋማ መጨመሪያ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1844"/>
+        <location filename="../basegui.cpp" line="1848"/>
         <source>&amp;Load external file...</source>
         <translation>&amp;መጫኛ የ ውጪ ፋይሎች...</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2120"/>
+        <location filename="../basegui.cpp" line="2124"/>
         <source>&amp;Kerndeint</source>
         <translation>&amp;Kerndeint</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2117"/>
+        <location filename="../basegui.cpp" line="2121"/>
         <source>&amp;Yadif (normal)</source>
         <translation>&amp;Yadif (normal)</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2118"/>
+        <location filename="../basegui.cpp" line="2122"/>
         <source>Y&amp;adif (double framerate)</source>
         <translation>Y&amp;adif (double framerate)</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1956"/>
+        <location filename="../basegui.cpp" line="1960"/>
         <source>&amp;Next</source>
         <translation>&amp;ይቀጥሉ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1957"/>
+        <location filename="../basegui.cpp" line="1961"/>
         <source>Pre&amp;vious</source>
         <translation>ያለ&amp;ፈው</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1850"/>
+        <location filename="../basegui.cpp" line="1854"/>
         <source>Volume &amp;normalization</source>
         <translation>መጠን &amp;መደበኛ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1730"/>
+        <location filename="../basegui.cpp" line="1734"/>
         <source>&amp;Audio CD</source>
         <translation>የ &amp;ድምፅ ሲዲ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1991"/>
+        <location filename="../basegui.cpp" line="1995"/>
         <source>&amp;Toggle double size</source>
         <translation>&amp;መቀያየሪያ ድርብ መጠን</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1863"/>
+        <location filename="../basegui.cpp" line="1867"/>
         <source>S&amp;ize -</source>
         <translation>መ&amp;ጠን -</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1864"/>
+        <location filename="../basegui.cpp" line="1868"/>
         <source>Si&amp;ze +</source>
         <translation>መጠ&amp;ን +</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1831"/>
+        <location filename="../basegui.cpp" line="1835"/>
         <source>Add &amp;black borders</source>
         <translation>&amp;ጥቁር ድንበር መጨመሪያ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1832"/>
+        <location filename="../basegui.cpp" line="1836"/>
         <source>Soft&amp;ware scaling</source>
         <translation>ሶፍት&amp;ዌር መመጠኛ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1919"/>
+        <location filename="../basegui.cpp" line="1923"/>
         <source>&amp;FAQ</source>
         <translation>&amp;ብዙ ጊዜ የሚጠየቁ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1920"/>
+        <location filename="../basegui.cpp" line="1924"/>
         <source>&amp;Command line options</source>
         <translation>የ &amp;ትእዛዝ መስመር ምርጫ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="4582"/>
+        <location filename="../basegui.cpp" line="4590"/>
         <source>SMPlayer command line options</source>
         <translation>የ SMP ማጫወቻ ትእዛዝ መስመር ምርጫ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1874"/>
+        <location filename="../basegui.cpp" line="1878"/>
         <source>&amp;Forced subtitles only</source>
         <translation>&amp;ማስገደጃ ንዑስ አርእስት ብቻ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1992"/>
+        <location filename="../basegui.cpp" line="1996"/>
         <source>Reset video equalizer</source>
         <translation>የ ቪዲዮ እኩል ማድረጊያ እንደ ነበር መመለሻ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="5213"/>
+        <location filename="../basegui.cpp" line="5225"/>
         <source>The server returned &apos;%1&apos;</source>
         <translation>ሰርቨሩ መልሷል &apos;%1&apos;</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="6185"/>
+        <location filename="../basegui.cpp" line="6214"/>
         <source>Exit code: %1</source>
         <translation>መውጫ ከ code: %1</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="6243"/>
+        <location filename="../basegui.cpp" line="6272"/>
         <source>See the log for more info.</source>
         <translation>ለ በለጠ መረጃ መግቢያውን ይመልከቱ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2085"/>
+        <location filename="../basegui.cpp" line="2089"/>
         <source>&amp;Rotate</source>
         <translation>&amp;ማዞሪያ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2130"/>
+        <location filename="../basegui.cpp" line="2134"/>
         <source>&amp;Off</source>
         <translation>&amp;ማጥፊያ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2131"/>
+        <location filename="../basegui.cpp" line="2135"/>
         <source>&amp;Rotate by 90 degrees clockwise and flip</source>
         <translation>&amp;ማዞሪያ በ 90 ዲግሪዎች ከ ግራ ወደ ቀኝ እና መገልበጫ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2132"/>
+        <location filename="../basegui.cpp" line="2136"/>
         <source>Rotate by 90 degrees &amp;clockwise</source>
         <translation>ማዞሪያ በ 90 ዲግሪዎች ከ &amp;ግራ ወደ ቀኝ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2133"/>
+        <location filename="../basegui.cpp" line="2137"/>
         <source>Rotate by 90 degrees counterclock&amp;wise</source>
         <translation>ማዞሪያ በ 90 ዲግሪዎች ከ ቀኝ ወደ ግራ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2134"/>
+        <location filename="../basegui.cpp" line="2138"/>
         <source>Rotate by 90 degrees counterclockwise and &amp;flip</source>
         <translation>ማዞሪያ በ 90 ዲግሪዎች ከ ቀኝ ወደ ግራ እና &amp;መገልበጫ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1782"/>
+        <location filename="../basegui.cpp" line="1786"/>
         <source>&amp;Jump to...</source>
         <translation>&amp;መዝለያ ወደ...</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1994"/>
+        <location filename="../basegui.cpp" line="1998"/>
         <source>Show context menu</source>
         <translation>የ አገባብ ዝርዝር ማሳያ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="4314"/>
+        <location filename="../basegui.cpp" line="4322"/>
         <source>Multimedia</source>
         <translation>በርካታ መገናኛ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1835"/>
+        <location filename="../basegui.cpp" line="1839"/>
         <source>E&amp;qualizer</source>
         <translation>እ&amp;ኩል ማድረጊያ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1993"/>
+        <location filename="../basegui.cpp" line="1997"/>
         <source>Reset audio equalizer</source>
         <translation>ድምፅ እኩል ማድረጊያ እንደ ነበር መመለሻ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2102"/>
+        <location filename="../basegui.cpp" line="2106"/>
         <source>&amp;Auto</source>
         <translation>&amp;ድምፅ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1790"/>
+        <location filename="../basegui.cpp" line="1794"/>
         <source>Speed -&amp;4%</source>
         <translation>ፍጥነት -&amp;4%</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1791"/>
+        <location filename="../basegui.cpp" line="1795"/>
         <source>&amp;Speed +4%</source>
         <translation>&amp;ፍጥነት +4%</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1792"/>
+        <location filename="../basegui.cpp" line="1796"/>
         <source>Speed -&amp;1%</source>
         <translation>ፍጥነት -&amp;1%</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1793"/>
+        <location filename="../basegui.cpp" line="1797"/>
         <source>S&amp;peed +1%</source>
         <translation>ፍ&amp;ጥነት +1%</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2092"/>
+        <location filename="../basegui.cpp" line="2096"/>
         <source>Scree&amp;n</source>
         <translation>መመልከ&amp;ቻ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2143"/>
-        <location filename="../basegui.cpp" line="2160"/>
+        <location filename="../basegui.cpp" line="2147"/>
+        <location filename="../basegui.cpp" line="2164"/>
         <source>&amp;Default</source>
         <translation>&amp;ነባር</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1810"/>
+        <location filename="../basegui.cpp" line="1814"/>
         <source>Mirr&amp;or image</source>
         <translation>የ ተንፀባ&amp;ረቀ ምስል</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1984"/>
+        <location filename="../basegui.cpp" line="1988"/>
         <source>Next video</source>
         <translation>የሚቀጥለው ቪዲዮ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2063"/>
+        <location filename="../basegui.cpp" line="2067"/>
         <source>&amp;Track</source>
         <comment>video</comment>
         <translation>&amp;ተረኛ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2147"/>
+        <location filename="../basegui.cpp" line="2151"/>
         <source>&amp;Track</source>
         <comment>audio</comment>
         <translation>&amp;ተረኛ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="5065"/>
+        <location filename="../basegui.cpp" line="5077"/>
         <source>Warning - Using old MPlayer</source>
         <translation>ማስጠንቀቂያ - አሮጌ SMP ማጫወቻ ስለ መጠቀም</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="5066"/>
+        <location filename="../basegui.cpp" line="5078"/>
         <source>The version of MPlayer (%1) installed on your system is obsolete. SMPlayer can&apos;t work well with it: some options won&apos;t work, subtitle selection may fail...</source>
         <translation>ይህ እትም የ MPlayer (%1) የ ተገጠመው በ እርስዎ ስርአት ውስጥ ጊዜው ያለፈበት ነው: የ SMPlayer በ ትክክል ላይሰራ ይችላል: እንዳንድ ምርጫዎች ላይሰሩ ይችላሉ: ንዑስ አርእስት ምርጫ ላይሰራ ይችላል...</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="5071"/>
+        <location filename="../basegui.cpp" line="5083"/>
         <source>Please, update your MPlayer.</source>
         <translation>እባክዎን የ SMP ማጫወቻ ያሻሽሉ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="5073"/>
+        <location filename="../basegui.cpp" line="5085"/>
         <source>(This warning won&apos;t be displayed anymore)</source>
         <translation>(ይህ ማስጠንቀቂያ ሁለተኛ አይታይም)</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1995"/>
+        <location filename="../basegui.cpp" line="1999"/>
         <source>Next aspect ratio</source>
         <translation> የሚቀጥለው የ ማነፃፀሪያ መጠን</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1816"/>
+        <location filename="../basegui.cpp" line="1820"/>
         <source>&amp;Auto zoom</source>
         <translation>&amp;በራሱ ማሳያ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1817"/>
+        <location filename="../basegui.cpp" line="1821"/>
         <source>Zoom for &amp;16:9</source>
         <translation>ማሳያ በ &amp;16:9</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1818"/>
+        <location filename="../basegui.cpp" line="1822"/>
         <source>Zoom for &amp;2.35:1</source>
         <translation>ማሳያ በ &amp;2.35:1</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2137"/>
+        <location filename="../basegui.cpp" line="2141"/>
         <source>&amp;Always</source>
         <translation>&amp;ሁልጊዜ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2138"/>
+        <location filename="../basegui.cpp" line="2142"/>
         <source>&amp;Never</source>
         <translation>&amp;በፍጹም</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2139"/>
+        <location filename="../basegui.cpp" line="2143"/>
         <source>While &amp;playing</source>
         <translation>በ &amp;ሚጫወት ጊዜ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2226"/>
+        <location filename="../basegui.cpp" line="2230"/>
         <source>DVD &amp;menu</source>
         <translation>ዲቪዲ &amp;ዝርዝር</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2228"/>
+        <location filename="../basegui.cpp" line="2232"/>
         <source>DVD &amp;previous menu</source>
         <translation>ዲቪዲ &amp;ያለፈው ዝርዝር</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2222"/>
+        <location filename="../basegui.cpp" line="2226"/>
         <source>DVD menu, move up</source>
         <translation>የ ዲቪዲ &amp;ዝርዝር ወደ ላይ ማንቀሳቀሻ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2223"/>
+        <location filename="../basegui.cpp" line="2227"/>
         <source>DVD menu, move down</source>
         <translation>የ ዲቪዲ &amp;ዝርዝር ወደ ታች ማንቀሳቀሻ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2224"/>
+        <location filename="../basegui.cpp" line="2228"/>
         <source>DVD menu, move left</source>
         <translation>የ ዲቪዲ &amp;ዝርዝር ወደ ግራ ማንቀሳቀሻ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2225"/>
+        <location filename="../basegui.cpp" line="2229"/>
         <source>DVD menu, move right</source>
         <translation>የ ዲቪዲ &amp;ዝርዝር ወደ ቀኝ ማንቀሳቀሻ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2227"/>
+        <location filename="../basegui.cpp" line="2231"/>
         <source>DVD menu, select option</source>
         <translation>የ ዲቪዲ &amp;ዝርዝር ምርጫ ይምረጡ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2229"/>
+        <location filename="../basegui.cpp" line="2233"/>
         <source>DVD menu, mouse click</source>
         <translation>የ ዲቪዲ &amp;ዝርዝር በ አይጥ ይጫኑ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1843"/>
+        <location filename="../basegui.cpp" line="1847"/>
         <source>Set dela&amp;y...</source>
         <translation>ማሰናጃ ማዘግ&amp;ያ...</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1860"/>
+        <location filename="../basegui.cpp" line="1864"/>
         <source>Se&amp;t delay...</source>
         <translation>ማሰና&amp;ጃ ማዘግያ...</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="4729"/>
-        <location filename="../basegui.cpp" line="4733"/>
+        <location filename="../basegui.cpp" line="4737"/>
+        <location filename="../basegui.cpp" line="4741"/>
         <source>SMPlayer - Audio delay</source>
         <translation>SMP ማጫወቻ - ድምፅ ማዘግያ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="4730"/>
-        <location filename="../basegui.cpp" line="4734"/>
+        <location filename="../basegui.cpp" line="4738"/>
+        <location filename="../basegui.cpp" line="4742"/>
         <source>Audio delay (in milliseconds):</source>
         <translation>ድምፅ ማዘግያ (በ ሚሊ ሰከንዶች):</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="4745"/>
-        <location filename="../basegui.cpp" line="4749"/>
+        <location filename="../basegui.cpp" line="4753"/>
+        <location filename="../basegui.cpp" line="4757"/>
         <source>SMPlayer - Subtitle delay</source>
         <translation>SMP ማጫወቻ - ንዑስ አርእስት ማዘግያ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="4746"/>
-        <location filename="../basegui.cpp" line="4750"/>
+        <location filename="../basegui.cpp" line="4754"/>
+        <location filename="../basegui.cpp" line="4758"/>
         <source>Subtitle delay (in milliseconds):</source>
         <translation>ንዑስ አርእስት ማዘግያ (በ ሚሊ ሰከንዶች):</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2140"/>
+        <location filename="../basegui.cpp" line="2144"/>
         <source>Toggle stay on top</source>
         <translation>መቀያየሪያ ከ ላይ ማድረጊያ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="5675"/>
-        <location filename="../basegui.cpp" line="6023"/>
+        <location filename="../basegui.cpp" line="5699"/>
+        <location filename="../basegui.cpp" line="6052"/>
         <source>Jump to %1</source>
         <translation>መዝለያ ወደ %1</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1802"/>
+        <location filename="../basegui.cpp" line="1806"/>
         <source>Start/stop takin&amp;g screenshots</source>
         <translation>የ መመልከቻ ፎት ማን&amp;ሻ ማስጀመሪያ/ማስቆሚያ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1876"/>
+        <location filename="../basegui.cpp" line="1880"/>
         <source>Subtitle &amp;visibility</source>
         <translation>ንዑስ አርእስት &amp;መመልከቻ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1996"/>
+        <location filename="../basegui.cpp" line="2000"/>
         <source>Next wheel function</source>
         <translation>የሚቀጥለው የ ጎማ ተግባር</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2210"/>
+        <location filename="../basegui.cpp" line="2214"/>
         <source>P&amp;rogram</source>
         <comment>program</comment>
         <translation>ፕ&amp;ሮግራም</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2048"/>
+        <location filename="../basegui.cpp" line="2052"/>
         <source>&amp;TV</source>
         <translation>&amp;ቲቪ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2051"/>
+        <location filename="../basegui.cpp" line="2055"/>
         <source>Radi&amp;o</source>
         <translation>ራዲ&amp;ዮ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2007"/>
+        <location filename="../basegui.cpp" line="2011"/>
         <source>Subtitles onl&amp;y</source>
         <translation>ንዑስ አርእስት ብ&amp;ቻ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2008"/>
+        <location filename="../basegui.cpp" line="2012"/>
         <source>Volume + &amp;Seek</source>
         <translation>መጠን + &amp;መፈለጊያ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2009"/>
+        <location filename="../basegui.cpp" line="2013"/>
         <source>Volume + Seek + &amp;Timer</source>
         <translation>መጠን + መፈለጊያ + ጊዜ መቆጣጠሪያ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2010"/>
+        <location filename="../basegui.cpp" line="2014"/>
         <source>Volume + Seek + Timer + T&amp;otal time</source>
         <translation>መጠን + መፈለጊያ + ጊዜ መቆጣጠሪያ + የ&amp;ቅላላ ጊዜ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1667"/>
+        <location filename="../basegui.cpp" line="1671"/>
         <source>Video filters are disabled when using vdpau</source>
         <translation>የ ቪዲዮ ማጣሪያ ይሰናከላል የ vdpau ሲጠቀሙ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1809"/>
+        <location filename="../basegui.cpp" line="1813"/>
         <source>Fli&amp;p image</source>
         <translation>ምስል መገ&amp;ልበጫ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2073"/>
+        <location filename="../basegui.cpp" line="2077"/>
         <source>Zoo&amp;m</source>
         <translation>ማሳ&amp;ያ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1777"/>
+        <location filename="../basegui.cpp" line="1781"/>
         <source>Set &amp;A marker</source>
         <translation>ማሰናጃ &amp;A ምልክት</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1778"/>
+        <location filename="../basegui.cpp" line="1782"/>
         <source>Set &amp;B marker</source>
         <translation>ማሰናጃ &amp;B ምልክት</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1779"/>
+        <location filename="../basegui.cpp" line="1783"/>
         <source>&amp;Clear A-B markers</source>
         <translation>ማሰናጃ A-B ምልክት</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2059"/>
+        <location filename="../basegui.cpp" line="2063"/>
         <source>&amp;A-B section</source>
         <translation>&amp;A-B ክፍል</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2002"/>
+        <location filename="../basegui.cpp" line="2006"/>
         <source>Toggle deinterlacing</source>
         <translation>መቀያየሪያ deinterlacing</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2188"/>
+        <location filename="../basegui.cpp" line="2192"/>
         <source>&amp;Closed captions</source>
         <translation>&amp;ንዑስ አርእስት</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2040"/>
+        <location filename="../basegui.cpp" line="2044"/>
         <source>&amp;Disc</source>
         <translation>&amp;ዲስክ</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="2044"/>
+        <location filename="../basegui.cpp" line="2048"/>
         <source>F&amp;avorites</source>
         <translation>የ&amp;ምወዳቸው</translation>
     </message>
     <message>
-        <location filename="../basegui.cpp" line="1921"/>
+        <location filename="../basegui.cpp" line="1925"/>
         <source>Check for &amp;updates</source>
         <translation>&amp;ማሻሻያ መፈለጊያ</translation>
     </message>
@@ -1999,172 +1999,172 @@ The configuration dialog will be shown now, so you can do it.</source>
 <context>
     <name>BaseGuiPlus</name>
     <message>
-        <location filename="../baseguiplus.cpp" line="371"/>
+        <location filename="../baseguiplus.cpp" line="373"/>
         <source>SMPlayer is still running here</source>
         <translation>SMPlayer እየሄደ ነው</translation>
     </message>
     <message>
-        <location filename="../baseguiplus.cpp" line="394"/>
+        <location filename="../baseguiplus.cpp" line="396"/>
         <source>S&amp;how icon in system tray</source>
         <translation>ምልክት በ ስርአት ትሪ ላይ &amp;ማሳያ</translation>
     </message>
     <message>
-        <location filename="../baseguiplus.cpp" line="403"/>
+        <location filename="../baseguiplus.cpp" line="405"/>
         <source>&amp;Cast to</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../baseguiplus.cpp" line="406"/>
+        <location filename="../baseguiplus.cpp" line="408"/>
         <source>&amp;Chromecast</source>
         <translation>&amp;Chromecast</translation>
     </message>
     <message>
-        <location filename="../baseguiplus.cpp" line="408"/>
+        <location filename="../baseguiplus.cpp" line="410"/>
         <source>&amp;Smartphone/tablet</source>
         <translation>&amp;ስማርት ስልክ/ታብሌት</translation>
     </message>
     <message>
-        <location filename="../baseguiplus.cpp" line="413"/>
+        <location filename="../baseguiplus.cpp" line="415"/>
         <source>Send &amp;video to screen</source>
         <translation>መላኪያ &amp;ቪዲዮ ወደ መመልከቻ</translation>
     </message>
     <message>
-        <location filename="../baseguiplus.cpp" line="415"/>
+        <location filename="../baseguiplus.cpp" line="417"/>
         <source>Information about connected &amp;screens</source>
         <translation>መረጃ ስለ ተገናኙ &amp;መመልከቻዎች</translation>
     </message>
     <message>
-        <location filename="../baseguiplus.cpp" line="418"/>
+        <location filename="../baseguiplus.cpp" line="420"/>
         <source>Video is sent to an external screen</source>
         <translation>ቪዲዮ ወደ መመልከቻ ተልኳል</translation>
     </message>
     <message>
-        <location filename="../baseguiplus.cpp" line="422"/>
+        <location filename="../baseguiplus.cpp" line="424"/>
         <source>Send &amp;audio to</source>
         <translation>መላኪያ &amp;ድምፅ ወደ</translation>
     </message>
     <message>
-        <location filename="../baseguiplus.cpp" line="460"/>
+        <location filename="../baseguiplus.cpp" line="462"/>
         <source>&amp;Hide</source>
         <translation>&amp;መደበቂያ</translation>
     </message>
     <message>
-        <location filename="../baseguiplus.cpp" line="462"/>
+        <location filename="../baseguiplus.cpp" line="464"/>
         <source>&amp;Restore</source>
         <translation>&amp;እንደ ነበር መመለሻ</translation>
     </message>
     <message>
-        <location filename="../baseguiplus.cpp" line="978"/>
+        <location filename="../baseguiplus.cpp" line="988"/>
         <source>Information about connected screens</source>
         <translation>መረጃ ስለ ተገናኙ  መመልከቻዎች</translation>
     </message>
     <message>
-        <location filename="../baseguiplus.cpp" line="981"/>
+        <location filename="../baseguiplus.cpp" line="991"/>
         <source>Connected screens</source>
         <translation>የ ተገናኘ መመልከቻ</translation>
     </message>
     <message>
-        <location filename="../baseguiplus.cpp" line="984"/>
-        <location filename="../baseguiplus.cpp" line="1026"/>
+        <location filename="../baseguiplus.cpp" line="994"/>
+        <location filename="../baseguiplus.cpp" line="1036"/>
         <source>Number of screens: %1</source>
         <translation>የ መመልከቻዎች ቁጥር: %1</translation>
     </message>
     <message>
-        <location filename="../baseguiplus.cpp" line="989"/>
-        <location filename="../baseguiplus.cpp" line="1027"/>
+        <location filename="../baseguiplus.cpp" line="999"/>
+        <location filename="../baseguiplus.cpp" line="1037"/>
         <source>Primary screen: %1</source>
         <translation>ቀዳሚ መመልከቻ: %1</translation>
     </message>
     <message>
-        <location filename="../baseguiplus.cpp" line="997"/>
-        <location filename="../baseguiplus.cpp" line="1031"/>
+        <location filename="../baseguiplus.cpp" line="1007"/>
+        <location filename="../baseguiplus.cpp" line="1041"/>
         <source>Information for screen %1</source>
         <translation>መረጃ ስለ መመልከቻ %1</translation>
     </message>
     <message>
-        <location filename="../baseguiplus.cpp" line="999"/>
-        <location filename="../baseguiplus.cpp" line="1033"/>
+        <location filename="../baseguiplus.cpp" line="1009"/>
+        <location filename="../baseguiplus.cpp" line="1043"/>
         <source>Available geometry: %1 %2 %3 x %4</source>
         <translation>ዝግጁ ጂኦሜትሪ: %1 %2 %3 x %4</translation>
     </message>
     <message>
-        <location filename="../baseguiplus.cpp" line="1001"/>
+        <location filename="../baseguiplus.cpp" line="1011"/>
         <source>Available size: %1 x %2</source>
         <translation>ዝግጁ መጠን: %1 x %2</translation>
     </message>
     <message>
-        <location filename="../baseguiplus.cpp" line="1002"/>
+        <location filename="../baseguiplus.cpp" line="1012"/>
         <source>Available virtual geometry: %1 %2 %3 x %4</source>
         <translation>ዝግጁ የሚታይ ጂኦሜትሪ: %1 %2 %3 x %4</translation>
     </message>
     <message>
-        <location filename="../baseguiplus.cpp" line="1006"/>
+        <location filename="../baseguiplus.cpp" line="1016"/>
         <source>Available virtual size: %1 x %2</source>
         <translation>ዝግጁ የሚታይ መጠን: %1 x %2</translation>
     </message>
     <message>
-        <location filename="../baseguiplus.cpp" line="1008"/>
+        <location filename="../baseguiplus.cpp" line="1018"/>
         <source>Depth: %1 bits</source>
         <translation>ጥልቀት: %1 ቢትስ</translation>
     </message>
     <message>
-        <location filename="../baseguiplus.cpp" line="1009"/>
-        <location filename="../baseguiplus.cpp" line="1035"/>
+        <location filename="../baseguiplus.cpp" line="1019"/>
+        <location filename="../baseguiplus.cpp" line="1045"/>
         <source>Geometry: %1 %2 %3 x %4</source>
         <translation>ጂኦሜትሪ: %1 %2 %3 x %4</translation>
     </message>
     <message>
-        <location filename="../baseguiplus.cpp" line="1011"/>
+        <location filename="../baseguiplus.cpp" line="1021"/>
         <source>Logical DPI: %1</source>
         <translation>Logical DPI: %1</translation>
     </message>
     <message>
-        <location filename="../baseguiplus.cpp" line="1013"/>
+        <location filename="../baseguiplus.cpp" line="1023"/>
         <source>Physical DPI: %1</source>
         <translation>Physical DPI: %1</translation>
     </message>
     <message>
-        <location filename="../baseguiplus.cpp" line="1014"/>
+        <location filename="../baseguiplus.cpp" line="1024"/>
         <source>Physical size: %1 x %2 mm</source>
         <translation>Physical መጠን: %1 x %2 ሚሚ</translation>
     </message>
     <message>
-        <location filename="../baseguiplus.cpp" line="1016"/>
+        <location filename="../baseguiplus.cpp" line="1026"/>
         <source>Refresh rate: %1 Hz</source>
         <translation>ማነቃቂያ ደረጃ: %1 Hz</translation>
     </message>
     <message>
-        <location filename="../baseguiplus.cpp" line="1017"/>
+        <location filename="../baseguiplus.cpp" line="1027"/>
         <source>Size: %1 x %2</source>
         <translation>መጠን: %1 x %2</translation>
     </message>
     <message>
-        <location filename="../baseguiplus.cpp" line="1018"/>
+        <location filename="../baseguiplus.cpp" line="1028"/>
         <source>Virtual geometry: %1 %2 %3 x %4</source>
         <translation>Virtual geometry: %1 %2 %3 x %4</translation>
     </message>
     <message>
-        <location filename="../baseguiplus.cpp" line="1020"/>
+        <location filename="../baseguiplus.cpp" line="1030"/>
         <source>Virtual size: %1 x %2</source>
         <translation>ዝግጁ የሚታይ መጠን: %1 x %2 </translation>
     </message>
     <message>
-        <location filename="../baseguiplus.cpp" line="1073"/>
+        <location filename="../baseguiplus.cpp" line="1083"/>
         <source>Primary screen</source>
         <translation>ቀዳሚ መመልከቻ</translation>
     </message>
     <message>
-        <location filename="../baseguiplus.cpp" line="1158"/>
+        <location filename="../baseguiplus.cpp" line="1168"/>
         <source>SMPlayer external screen output</source>
         <translation>የ SMPlayer የ ውጪ መመልከቻ ውጤት</translation>
     </message>
     <message>
-        <location filename="../baseguiplus.cpp" line="1207"/>
+        <location filename="../baseguiplus.cpp" line="1217"/>
         <source>&amp;Default audio device</source>
         <translation>&amp;ነባር የ ድምፅ አካል</translation>
     </message>
     <message>
-        <location filename="../baseguiplus.cpp" line="390"/>
+        <location filename="../baseguiplus.cpp" line="392"/>
         <source>&amp;Quit</source>
         <translation>&amp;ማጥፊያ</translation>
     </message>
@@ -2200,12 +2200,12 @@ The configuration dialog will be shown now, so you can do it.</source>
 <context>
     <name>Chromecast</name>
     <message>
-        <location filename="../chromecast.cpp" line="91"/>
+        <location filename="../chromecast.cpp" line="92"/>
         <source>The SMPlayer web server is running</source>
         <translation>የ SMPlayer ዌብ ሰርቨር እየሄደ ነው</translation>
     </message>
     <message>
-        <location filename="../chromecast.cpp" line="93"/>
+        <location filename="../chromecast.cpp" line="94"/>
         <source>&amp;Stop the SMPlayer web server</source>
         <translation>&amp;ማስቆሚያ የ SMPlayer ዌብ ሰርቨር</translation>
     </message>
@@ -2213,104 +2213,104 @@ The configuration dialog will be shown now, so you can do it.</source>
 <context>
     <name>CodeDownloader</name>
     <message>
-        <location filename="../youtube/codedownloader.cpp" line="50"/>
+        <location filename="../youtube/codedownloader.cpp" line="53"/>
         <source>Downloading...</source>
         <translation>በ ማውረድ ላይ...</translation>
     </message>
     <message>
-        <location filename="../youtube/codedownloader.cpp" line="77"/>
+        <location filename="../youtube/codedownloader.cpp" line="80"/>
         <source>Connecting to %1</source>
         <translation>በ መገናኘት ላይ ወደ %1</translation>
     </message>
     <message>
-        <location filename="../youtube/codedownloader.cpp" line="146"/>
+        <location filename="../youtube/codedownloader.cpp" line="149"/>
         <source>The YouTube code has been installed successfully.</source>
         <translation>የ ዩቲዩብ ኮድ ተሳክቶ ተገጥሟል</translation>
     </message>
     <message>
-        <location filename="../youtube/codedownloader.cpp" line="147"/>
+        <location filename="../youtube/codedownloader.cpp" line="150"/>
         <source>Installed version: %1</source>
         <translation>የ ተገጠመው እትም: %1</translation>
     </message>
     <message>
-        <location filename="../youtube/codedownloader.cpp" line="148"/>
+        <location filename="../youtube/codedownloader.cpp" line="151"/>
         <source>Success</source>
         <translation>ተሳክቷል</translation>
     </message>
     <message>
-        <location filename="../youtube/codedownloader.cpp" line="153"/>
-        <location filename="../youtube/codedownloader.cpp" line="158"/>
+        <location filename="../youtube/codedownloader.cpp" line="156"/>
+        <location filename="../youtube/codedownloader.cpp" line="161"/>
         <source>Error</source>
         <translation>ስህተት</translation>
     </message>
     <message>
-        <location filename="../youtube/codedownloader.cpp" line="153"/>
+        <location filename="../youtube/codedownloader.cpp" line="156"/>
         <source>It&apos;s not possible to save %1.</source>
         <translation>ይህን ማስቀመጥ አይቻልም %1.</translation>
     </message>
     <message>
-        <location filename="../youtube/codedownloader.cpp" line="158"/>
+        <location filename="../youtube/codedownloader.cpp" line="161"/>
         <source>An error happened while downloading the file:&lt;br&gt;%1</source>
         <translation>ፋይል በ ማውረድ ላይ እንዳለ ስህተት ተፈጥሯል:&lt;br&gt;%1</translation>
     </message>
     <message>
-        <location filename="../youtube/codedownloader.cpp" line="170"/>
+        <location filename="../youtube/codedownloader.cpp" line="173"/>
         <source>It wasn&apos;t possible to find the URL for this video.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../youtube/codedownloader.cpp" line="166"/>
+        <location filename="../youtube/codedownloader.cpp" line="169"/>
         <source>%1 failed to communicate with the external YouTube application. Either it&apos;s not installed or it doesn&apos;t work correctly.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../youtube/codedownloader.cpp" line="171"/>
+        <location filename="../youtube/codedownloader.cpp" line="174"/>
         <source>Maybe you need to update the YouTube code.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../youtube/codedownloader.cpp" line="176"/>
+        <location filename="../youtube/codedownloader.cpp" line="179"/>
         <source>In order to play YouTube videos, %1 needs an external application called youtube-dl.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../youtube/codedownloader.cpp" line="177"/>
+        <location filename="../youtube/codedownloader.cpp" line="180"/>
         <source>This component needs to be updated frequently.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../youtube/codedownloader.cpp" line="178"/>
+        <location filename="../youtube/codedownloader.cpp" line="181"/>
         <source>You can update it just by reinstalling SMPlayer. The installer will download and install the very latest version.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../youtube/codedownloader.cpp" line="180"/>
+        <location filename="../youtube/codedownloader.cpp" line="183"/>
         <source>Install / Update YouTube support</source>
         <translation>መግጠሚያ / ማሻሻያ የ ዩቲዩብ ድጋፍ:</translation>
     </message>
     <message>
-        <location filename="../youtube/codedownloader.cpp" line="246"/>
+        <location filename="../youtube/codedownloader.cpp" line="249"/>
         <source>In order to play YouTube videos, %1 needs the help of an external application.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../youtube/codedownloader.cpp" line="247"/>
+        <location filename="../youtube/codedownloader.cpp" line="250"/>
         <source>%1 can download and install this application for you.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../youtube/codedownloader.cpp" line="248"/>
+        <location filename="../youtube/codedownloader.cpp" line="251"/>
         <source>It will be downloaded from the official website and installed as %1.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../youtube/codedownloader.cpp" line="249"/>
+        <location filename="../youtube/codedownloader.cpp" line="252"/>
         <source>Would you like to proceed?</source>
         <translation>እርስዎ መቀጠል ይፈልጋሉ?</translation>
     </message>
     <message>
-        <location filename="../youtube/codedownloader.cpp" line="253"/>
         <location filename="../youtube/codedownloader.cpp" line="256"/>
+        <location filename="../youtube/codedownloader.cpp" line="259"/>
         <source>Install YouTube support?</source>
         <translation>የ ዩቲዩብ ድጋፍ መግጠም ይፈልጋሉ?</translation>
     </message>
@@ -2318,143 +2318,143 @@ The configuration dialog will be shown now, so you can do it.</source>
 <context>
     <name>Core</name>
     <message>
-        <location filename="../core.cpp" line="3267"/>
+        <location filename="../core.cpp" line="3275"/>
         <source>Brightness: %1</source>
         <translation>ብርሁነት: %1</translation>
     </message>
     <message>
-        <location filename="../core.cpp" line="3283"/>
+        <location filename="../core.cpp" line="3291"/>
         <source>Contrast: %1</source>
         <translation>ማነፃፀሪያ: %1</translation>
     </message>
     <message>
-        <location filename="../core.cpp" line="3298"/>
+        <location filename="../core.cpp" line="3306"/>
         <source>Gamma: %1</source>
         <translation>ጋማ: %1</translation>
     </message>
     <message>
-        <location filename="../core.cpp" line="3313"/>
+        <location filename="../core.cpp" line="3321"/>
         <source>Hue: %1</source>
         <translation>Hue: %1</translation>
     </message>
     <message>
-        <location filename="../core.cpp" line="3328"/>
+        <location filename="../core.cpp" line="3336"/>
         <source>Saturation: %1</source>
         <translation>Saturation: %1</translation>
     </message>
     <message>
-        <location filename="../core.cpp" line="3483"/>
+        <location filename="../core.cpp" line="3491"/>
         <source>Volume: %1</source>
         <translation>መጠን: %1</translation>
     </message>
     <message>
-        <location filename="../core.cpp" line="4477"/>
+        <location filename="../core.cpp" line="4485"/>
         <source>Zoom: %1</source>
         <translation>ማሳያ: %1</translation>
     </message>
     <message>
-        <location filename="../core.cpp" line="3615"/>
-        <location filename="../core.cpp" line="3626"/>
+        <location filename="../core.cpp" line="3623"/>
+        <location filename="../core.cpp" line="3634"/>
         <source>Font scale: %1</source>
         <translation>የ ፊደል መጠን: %1</translation>
     </message>
     <message>
-        <location filename="../core.cpp" line="4306"/>
+        <location filename="../core.cpp" line="4314"/>
         <source>Aspect ratio: %1</source>
         <translation>የ መጠን አንጻር: %1</translation>
     </message>
     <message>
-        <location filename="../core.cpp" line="4715"/>
+        <location filename="../core.cpp" line="4723"/>
         <source>Updating the font cache. This may take some seconds...</source>
         <translation>የ ፊደል ማጠራቀሚያ በ ማሻሻል ላይ: ይህ ትንሽ ጊዜ ይወስዳል...</translation>
     </message>
     <message>
-        <location filename="../core.cpp" line="3540"/>
+        <location filename="../core.cpp" line="3548"/>
         <source>Subtitle delay: %1 ms</source>
         <translation>ንዑስ አርእስት ማዘግያ %1 ሚሰ</translation>
     </message>
     <message>
-        <location filename="../core.cpp" line="3558"/>
+        <location filename="../core.cpp" line="3566"/>
         <source>Audio delay: %1 ms</source>
         <translation>ድምፅ ማዘግያ %1 ሚሰ</translation>
     </message>
     <message>
-        <location filename="../core.cpp" line="3386"/>
+        <location filename="../core.cpp" line="3394"/>
         <source>Speed: %1</source>
         <translation>ፍጥነት: %1</translation>
     </message>
     <message>
-        <location filename="../core.cpp" line="585"/>
+        <location filename="../core.cpp" line="586"/>
         <source>Unable to locate the URL of the video</source>
         <translation>ለዚህ ቪዲዮ URL ማግኘት አልተቻለም</translation>
     </message>
     <message>
-        <location filename="../core.cpp" line="3714"/>
+        <location filename="../core.cpp" line="3722"/>
         <source>Subtitles on</source>
         <translation>ንዑስ አርእስት በርቷል</translation>
     </message>
     <message>
-        <location filename="../core.cpp" line="3716"/>
+        <location filename="../core.cpp" line="3724"/>
         <source>Subtitles off</source>
         <translation>ንዑስ አርእስት ጠፍቷል</translation>
     </message>
     <message>
-        <location filename="../core.cpp" line="4354"/>
+        <location filename="../core.cpp" line="4362"/>
         <source>Mouse wheel seeks now</source>
         <translation>በ አይጥ ቁልፍ አሁን መፈለጊያ</translation>
     </message>
     <message>
-        <location filename="../core.cpp" line="4357"/>
+        <location filename="../core.cpp" line="4365"/>
         <source>Mouse wheel changes volume now</source>
         <translation>የ አይጥ ቁልፍ አሁን መጠን ይቀይራል</translation>
     </message>
     <message>
-        <location filename="../core.cpp" line="4360"/>
+        <location filename="../core.cpp" line="4368"/>
         <source>Mouse wheel changes zoom level now</source>
         <translation>የ አይጥ ቁልፍ የ ማሳያ መጠን ይቀይራል</translation>
     </message>
     <message>
-        <location filename="../core.cpp" line="4363"/>
+        <location filename="../core.cpp" line="4371"/>
         <source>Mouse wheel changes speed now</source>
         <translation>የ አይጥ ቁልፍ አሁን ፍጥነት ይቀይራል</translation>
     </message>
     <message>
-        <location filename="../core.cpp" line="4691"/>
+        <location filename="../core.cpp" line="4699"/>
         <source>Screenshot saved as %1</source>
         <translation>የ መመልከቻ ፎቶ ተቀምጧል እንደ %1</translation>
     </message>
     <message>
-        <location filename="../core.cpp" line="4726"/>
+        <location filename="../core.cpp" line="4734"/>
         <source>Starting...</source>
         <translation>በ ማስጀመር ላይ...</translation>
     </message>
     <message>
-        <location filename="../core.cpp" line="1427"/>
+        <location filename="../core.cpp" line="1428"/>
         <source>Screenshot NOT taken, folder not configured</source>
         <translation>መመልከቻው ፎቶ አልተነሳም: ፎልደሩ አልተሰናዳም</translation>
     </message>
     <message>
-        <location filename="../core.cpp" line="1440"/>
+        <location filename="../core.cpp" line="1441"/>
         <source>Screenshots NOT taken, folder not configured</source>
         <translation>መመልከቻው ፎቶ አልተነሳም: ፎልደሩ አልተሰናዳም</translation>
     </message>
     <message>
-        <location filename="../core.cpp" line="2869"/>
+        <location filename="../core.cpp" line="2877"/>
         <source>&quot;A&quot; marker set to %1</source>
         <translation>&quot;A&quot; ምልክት ማሰናጃ ወደ %1</translation>
     </message>
     <message>
-        <location filename="../core.cpp" line="2894"/>
+        <location filename="../core.cpp" line="2902"/>
         <source>&quot;B&quot; marker set to %1</source>
         <translation>&quot;B&quot; ምልክት ማሰናጃ ወደ %1</translation>
     </message>
     <message>
-        <location filename="../core.cpp" line="2917"/>
+        <location filename="../core.cpp" line="2925"/>
         <source>A-B markers cleared</source>
         <translation>A-B ምልክት ጸድቷል</translation>
     </message>
     <message>
-        <location filename="../core.cpp" line="581"/>
+        <location filename="../core.cpp" line="582"/>
         <source>Connecting to %1</source>
         <translation>በ መገናኘት ላይ ወደ %1</translation>
     </message>
@@ -2462,118 +2462,118 @@ The configuration dialog will be shown now, so you can do it.</source>
 <context>
     <name>DefaultGui</name>
     <message>
-        <location filename="../defaultgui.cpp" line="711"/>
+        <location filename="../defaultgui.cpp" line="714"/>
         <source>Audio</source>
         <translation>ድምፅ</translation>
     </message>
     <message>
-        <location filename="../defaultgui.cpp" line="712"/>
+        <location filename="../defaultgui.cpp" line="715"/>
         <source>Subtitle</source>
         <translation>ንዑስ አርእስት</translation>
     </message>
     <message>
-        <location filename="../defaultgui.cpp" line="704"/>
+        <location filename="../defaultgui.cpp" line="707"/>
         <source>&amp;Main toolbar</source>
         <translation>&amp;ዋናው እቃ መደርደሪያ</translation>
     </message>
     <message>
-        <location filename="../defaultgui.cpp" line="708"/>
+        <location filename="../defaultgui.cpp" line="711"/>
         <source>&amp;Language toolbar</source>
         <translation>የ &amp;ቋንቋ እቃ መደርደሪያ</translation>
     </message>
     <message>
-        <location filename="../defaultgui.cpp" line="698"/>
+        <location filename="../defaultgui.cpp" line="701"/>
         <source>&amp;Toolbars</source>
         <translation>&amp;እቃ መደርደሪያ</translation>
     </message>
     <message>
-        <location filename="../defaultgui.cpp" line="677"/>
+        <location filename="../defaultgui.cpp" line="680"/>
         <source>Ready</source>
         <translation>ዝግጁ</translation>
     </message>
     <message>
-        <location filename="../defaultgui.cpp" line="717"/>
+        <location filename="../defaultgui.cpp" line="720"/>
         <source>F&amp;ormat info</source>
         <translation>የ አ&amp;ቀራረብ መረጃ</translation>
     </message>
     <message>
-        <location filename="../defaultgui.cpp" line="760"/>
+        <location filename="../defaultgui.cpp" line="763"/>
         <source>A:%1</source>
         <translation>A:%1</translation>
     </message>
     <message>
-        <location filename="../defaultgui.cpp" line="764"/>
+        <location filename="../defaultgui.cpp" line="767"/>
         <source>B:%1</source>
         <translation>B:%1</translation>
     </message>
     <message>
-        <location filename="../defaultgui.cpp" line="701"/>
+        <location filename="../defaultgui.cpp" line="704"/>
         <source>Status&amp;bar</source>
         <translation>የ ሁኔታውች &amp;መደርደሪያ</translation>
     </message>
     <message>
-        <location filename="../defaultgui.cpp" line="264"/>
+        <location filename="../defaultgui.cpp" line="267"/>
         <source>Time format</source>
         <translation>የ ሰአት አቀራረብ</translation>
     </message>
     <message>
-        <location filename="../defaultgui.cpp" line="715"/>
+        <location filename="../defaultgui.cpp" line="718"/>
         <source>&amp;Video info</source>
         <translation>የ ቪዲዮ መረጃ</translation>
     </message>
     <message>
-        <location filename="../defaultgui.cpp" line="716"/>
+        <location filename="../defaultgui.cpp" line="719"/>
         <source>&amp;Frame counter</source>
         <translation>የ &amp;ክፈፍ መቁጠሪያ</translation>
     </message>
     <message>
-        <location filename="../defaultgui.cpp" line="718"/>
+        <location filename="../defaultgui.cpp" line="721"/>
         <source>&amp;Bitrate info</source>
         <translation>&amp;Bitrate መረጃ</translation>
     </message>
     <message>
-        <location filename="../defaultgui.cpp" line="719"/>
+        <location filename="../defaultgui.cpp" line="722"/>
         <source>&amp;Show the current time with milliseconds</source>
         <translation>የ አሁኑን ጊዜ ከ ሚሊ ሰከንዶች ጋር &amp;ማሳያ</translation>
     </message>
     <message>
-        <location filename="../defaultgui.cpp" line="721"/>
+        <location filename="../defaultgui.cpp" line="724"/>
         <source>Display &amp;total time</source>
         <translation>ማሳያ &amp;ጠቅላላ ጊዜ</translation>
     </message>
     <message>
-        <location filename="../defaultgui.cpp" line="722"/>
+        <location filename="../defaultgui.cpp" line="725"/>
         <source>Display &amp;remaining time</source>
         <translation>ማሳያ &amp;ቀሪውን ጊዜ</translation>
     </message>
     <message>
-        <location filename="../defaultgui.cpp" line="725"/>
+        <location filename="../defaultgui.cpp" line="728"/>
         <source>Edit main &amp;toolbar</source>
         <translation>ዋናው &amp;እቃ መደርደሪያ ማረሚያ</translation>
     </message>
     <message>
-        <location filename="../defaultgui.cpp" line="726"/>
+        <location filename="../defaultgui.cpp" line="729"/>
         <source>Edit &amp;control bar</source>
         <translation>ዋናው &amp;መቆጣጠሪያ ማረሚያ</translation>
     </message>
     <message>
-        <location filename="../defaultgui.cpp" line="727"/>
+        <location filename="../defaultgui.cpp" line="730"/>
         <source>Edit m&amp;ini control bar</source>
         <translation>ዋናው አነ&amp;ስተኛ መቆጣጠሪያ ማረሚያ</translation>
     </message>
     <message>
-        <location filename="../defaultgui.cpp" line="728"/>
+        <location filename="../defaultgui.cpp" line="731"/>
         <source>Edit &amp;floating control</source>
         <translation>ማረሚያ &amp;ተንሳፋፊ መቆጣጠሪያ</translation>
     </message>
     <message>
-        <location filename="../defaultgui.cpp" line="774"/>
+        <location filename="../defaultgui.cpp" line="777"/>
         <source>%1x%2 %3 fps</source>
         <comment>width + height + fps</comment>
         <translation>%1x%2 %3 fps</translation>
     </message>
     <message>
-        <location filename="../defaultgui.cpp" line="786"/>
+        <location filename="../defaultgui.cpp" line="789"/>
         <source>V: %1 kbps A: %2 kbps</source>
         <translation>V: %1 ኪቢበሰ A: %2 ኪቢበሰ</translation>
     </message>
@@ -2709,39 +2709,39 @@ The configuration dialog will be shown now, so you can do it.</source>
 <context>
     <name>Favorites</name>
     <message>
-        <location filename="../favorites.cpp" line="374"/>
-        <location filename="../favorites.cpp" line="378"/>
+        <location filename="../favorites.cpp" line="385"/>
+        <location filename="../favorites.cpp" line="389"/>
         <source>Jump to item</source>
         <translation>መዝለያ ወደ እቃ</translation>
     </message>
     <message>
-        <location filename="../favorites.cpp" line="375"/>
-        <location filename="../favorites.cpp" line="379"/>
+        <location filename="../favorites.cpp" line="386"/>
+        <location filename="../favorites.cpp" line="390"/>
         <source>Enter the number of the item in the list to jump:</source>
         <translation>የ እቃውን ቁጥር ያስገቡ ከ ዝርዝር ውስጥ ለ መዝለል:</translation>
     </message>
     <message>
-        <location filename="../favorites.cpp" line="89"/>
+        <location filename="../favorites.cpp" line="92"/>
         <source>&amp;Edit...</source>
         <translation>&amp;ማረሚያ</translation>
     </message>
     <message>
-        <location filename="../favorites.cpp" line="90"/>
+        <location filename="../favorites.cpp" line="93"/>
         <source>&amp;Jump...</source>
         <translation>&amp;መዝለያ...</translation>
     </message>
     <message>
-        <location filename="../favorites.cpp" line="91"/>
+        <location filename="../favorites.cpp" line="94"/>
         <source>&amp;Next</source>
         <translation>&amp;ይቀጥሉ</translation>
     </message>
     <message>
-        <location filename="../favorites.cpp" line="92"/>
+        <location filename="../favorites.cpp" line="95"/>
         <source>&amp;Previous</source>
         <translation>&amp;ያለፈው</translation>
     </message>
     <message>
-        <location filename="../favorites.cpp" line="93"/>
+        <location filename="../favorites.cpp" line="96"/>
         <source>&amp;Add current media</source>
         <translation>&amp;መጨመሪያ የ አሁኑን መገናኛ</translation>
     </message>
@@ -3071,44 +3071,44 @@ Example: extrastereo,karaoke</source>
         <translation>ንዑስ አርእስት የሚቀርበው በ %1</translation>
     </message>
     <message>
-        <location filename="../findsubtitles/findsubtitleswindow.cpp" line="393"/>
+        <location filename="../findsubtitles/findsubtitleswindow.cpp" line="397"/>
         <source>Connecting...</source>
         <translation>በ መገናኘት ላይ ወደ...</translation>
     </message>
     <message>
-        <location filename="../findsubtitles/findsubtitleswindow.cpp" line="403"/>
+        <location filename="../findsubtitles/findsubtitleswindow.cpp" line="407"/>
         <source>Login to opensubtitles.org has failed</source>
         <translation>መግቢያ ወደ opensubtitles.org ወድቋል</translation>
     </message>
     <message>
-        <location filename="../findsubtitles/findsubtitleswindow.cpp" line="407"/>
+        <location filename="../findsubtitles/findsubtitleswindow.cpp" line="411"/>
         <source>Search has failed</source>
         <translation>መፈለግ አልተቻለም</translation>
     </message>
     <message>
-        <location filename="../findsubtitles/findsubtitleswindow.cpp" line="411"/>
+        <location filename="../findsubtitles/findsubtitleswindow.cpp" line="415"/>
         <source>File URL not found</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../findsubtitles/findsubtitleswindow.cpp" line="417"/>
+        <location filename="../findsubtitles/findsubtitleswindow.cpp" line="421"/>
         <source>Error: daily quota exceeded</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../findsubtitles/findsubtitleswindow.cpp" line="519"/>
-        <location filename="../findsubtitles/findsubtitleswindow.cpp" line="546"/>
+        <location filename="../findsubtitles/findsubtitleswindow.cpp" line="523"/>
+        <location filename="../findsubtitles/findsubtitleswindow.cpp" line="550"/>
         <source>Remaining downloads: %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../findsubtitles/findsubtitleswindow.cpp" line="608"/>
-        <location filename="../findsubtitles/findsubtitleswindow.cpp" line="610"/>
+        <location filename="../findsubtitles/findsubtitleswindow.cpp" line="612"/>
+        <location filename="../findsubtitles/findsubtitleswindow.cpp" line="614"/>
         <source>Save File</source>
         <translation>ፋይል ማስቀመጫ</translation>
     </message>
     <message>
-        <location filename="../findsubtitles/findsubtitleswindow.cpp" line="695"/>
+        <location filename="../findsubtitles/findsubtitleswindow.cpp" line="699"/>
         <source>Error fixing the subtitle lines</source>
         <translation>የ ንዑስ አርእስት መስመር መጠገን አልተቻለም</translation>
     </message>
@@ -3124,32 +3124,32 @@ Example: extrastereo,karaoke</source>
         <translation>አገናኝ ወደ ቁራጭ ሰሌዳ &amp;ኮፒ ማድረጊያ</translation>
     </message>
     <message>
-        <location filename="../findsubtitles/findsubtitleswindow.cpp" line="387"/>
+        <location filename="../findsubtitles/findsubtitleswindow.cpp" line="391"/>
         <source>Error</source>
         <translation>ስህተት</translation>
     </message>
     <message>
-        <location filename="../findsubtitles/findsubtitleswindow.cpp" line="388"/>
+        <location filename="../findsubtitles/findsubtitleswindow.cpp" line="392"/>
         <source>Download failed: %1.</source>
         <translation>ማውረድ አልተቻለም: %1.</translation>
     </message>
     <message>
-        <location filename="../findsubtitles/findsubtitleswindow.cpp" line="424"/>
+        <location filename="../findsubtitles/findsubtitleswindow.cpp" line="428"/>
         <source>Downloading...</source>
         <translation>በ ማውረድ ላይ...</translation>
     </message>
     <message>
-        <location filename="../findsubtitles/findsubtitleswindow.cpp" line="432"/>
+        <location filename="../findsubtitles/findsubtitleswindow.cpp" line="436"/>
         <source>Done.</source>
         <translation>ጨርሷል</translation>
     </message>
     <message>
-        <location filename="../findsubtitles/findsubtitleswindow.cpp" line="478"/>
+        <location filename="../findsubtitles/findsubtitleswindow.cpp" line="482"/>
         <source>%1 files available</source>
         <translation>%1 ፋይሎች ዝግጁ ናቸው</translation>
     </message>
     <message>
-        <location filename="../findsubtitles/findsubtitleswindow.cpp" line="487"/>
+        <location filename="../findsubtitles/findsubtitleswindow.cpp" line="491"/>
         <source>Failed to parse the received data.</source>
         <translation>የ ተቀበለውን ዳታ መተንተን አልተቻለም</translation>
     </message>
@@ -3189,17 +3189,17 @@ Example: extrastereo,karaoke</source>
         <translation>&amp;ማነቃቂያ</translation>
     </message>
     <message>
-        <location filename="../findsubtitles/findsubtitleswindow.cpp" line="631"/>
+        <location filename="../findsubtitles/findsubtitleswindow.cpp" line="635"/>
         <source>Subtitle saved as %1</source>
         <translation>የ ንዑስ አርእስት ተቀምጧል እንደ %1</translation>
     </message>
     <message>
-        <location filename="../findsubtitles/findsubtitleswindow.cpp" line="626"/>
+        <location filename="../findsubtitles/findsubtitleswindow.cpp" line="630"/>
         <source>Error saving file</source>
         <translation>ፋይሎች በ ማስቀመት ላይ ስህተት ተፈጥሯል</translation>
     </message>
     <message>
-        <location filename="../findsubtitles/findsubtitleswindow.cpp" line="627"/>
+        <location filename="../findsubtitles/findsubtitleswindow.cpp" line="631"/>
         <source>It wasn&apos;t possible to save the downloaded
 file in folder %1
 Please check the permissions of that folder.</source>
@@ -3207,8 +3207,8 @@ Please check the permissions of that folder.</source>
 እባክዎን ይመርምሩ የ ፎልደሩን ፍቃድ</translation>
     </message>
     <message>
-        <location filename="../findsubtitles/findsubtitleswindow.cpp" line="385"/>
-        <location filename="../findsubtitles/findsubtitleswindow.cpp" line="577"/>
+        <location filename="../findsubtitles/findsubtitleswindow.cpp" line="389"/>
+        <location filename="../findsubtitles/findsubtitleswindow.cpp" line="581"/>
         <source>Download failed</source>
         <translation>ማውረድ አልተቻለም</translation>
     </message>
@@ -5167,330 +5167,330 @@ Do you want to overwrite?</source>
 <context>
     <name>Playlist</name>
     <message>
-        <location filename="../playlist.cpp" line="768"/>
+        <location filename="../playlist.cpp" line="775"/>
         <source>Name</source>
         <translation>ስም</translation>
     </message>
     <message>
-        <location filename="../playlist.cpp" line="768"/>
+        <location filename="../playlist.cpp" line="775"/>
         <source>Length</source>
         <translation>እርዝመት</translation>
     </message>
     <message>
-        <location filename="../playlist.cpp" line="778"/>
+        <location filename="../playlist.cpp" line="785"/>
         <source>&amp;Play</source>
         <translation>&amp;ማጫወቻ</translation>
     </message>
     <message>
-        <location filename="../playlist.cpp" line="827"/>
+        <location filename="../playlist.cpp" line="834"/>
         <source>&amp;Edit</source>
         <translation>&amp;ማረሚያ</translation>
     </message>
     <message>
-        <location filename="../playlist.cpp" line="1461"/>
-        <location filename="../playlist.cpp" line="1508"/>
+        <location filename="../playlist.cpp" line="1504"/>
+        <location filename="../playlist.cpp" line="1551"/>
         <source>Playlists</source>
         <translation>የ ማጫወቻ ዝርዝር</translation>
     </message>
     <message>
-        <location filename="../playlist.cpp" line="1459"/>
+        <location filename="../playlist.cpp" line="1502"/>
         <source>Choose a file</source>
         <translation>ፋይል ይምረጡ</translation>
     </message>
     <message>
-        <location filename="../playlist.cpp" line="1506"/>
+        <location filename="../playlist.cpp" line="1549"/>
         <source>Choose a filename</source>
         <translation>የ ፋይል ስም ይምረጡ</translation>
     </message>
     <message>
-        <location filename="../playlist.cpp" line="1518"/>
+        <location filename="../playlist.cpp" line="1561"/>
         <source>Confirm overwrite?</source>
         <translation>በላዩ ላይ ደርቦ መጻፉን ያረጋግጡ</translation>
     </message>
     <message>
-        <location filename="../playlist.cpp" line="1519"/>
+        <location filename="../playlist.cpp" line="1562"/>
         <source>The file %1 already exists.
 Do you want to overwrite?</source>
         <translation>ፋይሉ %1 ቀደም ብሎ ነበር
 በ ላዩ ላይ ደርበው መጻፍ ይፈልጋሉ?</translation>
     </message>
     <message>
-        <location filename="../playlist.cpp" line="1461"/>
-        <location filename="../playlist.cpp" line="1508"/>
-        <location filename="../playlist.cpp" line="1821"/>
+        <location filename="../playlist.cpp" line="1504"/>
+        <location filename="../playlist.cpp" line="1551"/>
+        <location filename="../playlist.cpp" line="1864"/>
         <source>All files</source>
         <translation>ሁሉንም ፋይሎች</translation>
     </message>
     <message>
-        <location filename="../playlist.cpp" line="427"/>
+        <location filename="../playlist.cpp" line="434"/>
         <source>Untitled playlist</source>
         <translation>ያልተሰየመ የ ማጫወቻ ዝርዝር</translation>
     </message>
     <message>
-        <location filename="../playlist.cpp" line="770"/>
+        <location filename="../playlist.cpp" line="777"/>
         <source>&amp;Load...</source>
         <translation>&amp;መጫኛ...</translation>
     </message>
     <message>
-        <location filename="../playlist.cpp" line="772"/>
+        <location filename="../playlist.cpp" line="779"/>
         <source>Load playlist from &amp;URL...</source>
         <translation>መጫኛ የ ማጫወቻ ዝርዝር ከ URL...</translation>
     </message>
     <message>
-        <location filename="../playlist.cpp" line="813"/>
+        <location filename="../playlist.cpp" line="820"/>
         <source>Play on Chromec&amp;ast</source>
         <translation>ማጫወቻ በ Chromec&amp;ast</translation>
     </message>
     <message>
-        <location filename="../playlist.cpp" line="815"/>
+        <location filename="../playlist.cpp" line="822"/>
         <source>Open stream in &amp;a web browser</source>
         <translation>መክፈቻ በ &amp;ዌብ ማጠራቀሚያ</translation>
     </message>
     <message>
-        <location filename="../playlist.cpp" line="831"/>
+        <location filename="../playlist.cpp" line="838"/>
         <source>Load/Save</source>
         <translation>መጫኛ/ማስቀመጫ</translation>
     </message>
     <message>
-        <location filename="../playlist.cpp" line="1818"/>
+        <location filename="../playlist.cpp" line="1861"/>
         <source>Select one or more files to open</source>
         <translation>ለ መክፈት አንድ ወይንም ከዚያ በላይ ፋይሎች ይምረጡ</translation>
     </message>
     <message>
-        <location filename="../playlist.cpp" line="1894"/>
+        <location filename="../playlist.cpp" line="1937"/>
         <source>Choose a directory</source>
         <translation>ዳይሬክቶሪ ይምረጡ</translation>
     </message>
     <message>
-        <location filename="../playlist.cpp" line="2101"/>
+        <location filename="../playlist.cpp" line="2144"/>
         <source>Edit name</source>
         <translation>ስም ማረሚያ</translation>
     </message>
     <message>
-        <location filename="../playlist.cpp" line="2102"/>
+        <location filename="../playlist.cpp" line="2145"/>
         <source>Type the name that will be displayed in the playlist for this file:</source>
         <translation>ለዚህ ፋይል የሚታየውን ስም ይጻፉ በ ማጫወቻ ዝርዝር ውስጥ</translation>
     </message>
     <message>
-        <location filename="../playlist.cpp" line="768"/>
+        <location filename="../playlist.cpp" line="775"/>
         <source>Filename / URL</source>
         <translation>የ ፋይል ስም / URL</translation>
     </message>
     <message>
-        <location filename="../playlist.cpp" line="768"/>
+        <location filename="../playlist.cpp" line="775"/>
         <source>Shuffle order</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../playlist.cpp" line="773"/>
+        <location filename="../playlist.cpp" line="780"/>
         <source>Download playlist from URL</source>
         <translation>የ ማጫወቻ ዝርዝር ከ URL ማውረጃ</translation>
     </message>
     <message>
-        <location filename="../playlist.cpp" line="775"/>
+        <location filename="../playlist.cpp" line="782"/>
         <source>&amp;Save</source>
         <translation>&amp;ማስቀመጫ</translation>
     </message>
     <message>
-        <location filename="../playlist.cpp" line="776"/>
+        <location filename="../playlist.cpp" line="783"/>
         <source>Save &amp;as...</source>
         <translation>ማስቀመጫ &amp;እንደ...</translation>
     </message>
     <message>
-        <location filename="../playlist.cpp" line="779"/>
+        <location filename="../playlist.cpp" line="786"/>
         <source>Pau&amp;se</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../playlist.cpp" line="781"/>
+        <location filename="../playlist.cpp" line="788"/>
         <source>&amp;Next</source>
         <translation>&amp;ይቀጥሉ</translation>
     </message>
     <message>
-        <location filename="../playlist.cpp" line="782"/>
+        <location filename="../playlist.cpp" line="789"/>
         <source>Pre&amp;vious</source>
         <translation>ያለ&amp;ፈው</translation>
     </message>
     <message>
-        <location filename="../playlist.cpp" line="789"/>
+        <location filename="../playlist.cpp" line="796"/>
         <source>Move &amp;up</source>
         <translation>ወደ &amp;ላይ ማንቀሳቀሻ</translation>
     </message>
     <message>
-        <location filename="../playlist.cpp" line="790"/>
+        <location filename="../playlist.cpp" line="797"/>
         <source>Move &amp;down</source>
         <translation>ወደ &amp;ታች ማንቀሳቀሻ</translation>
     </message>
     <message>
-        <location filename="../playlist.cpp" line="792"/>
+        <location filename="../playlist.cpp" line="799"/>
         <source>&amp;Repeat</source>
         <translation>&amp;መድገሚያ</translation>
     </message>
     <message>
-        <location filename="../playlist.cpp" line="793"/>
+        <location filename="../playlist.cpp" line="800"/>
         <source>S&amp;huffle</source>
         <translation>መ&amp;በወዣ</translation>
     </message>
     <message>
-        <location filename="../playlist.cpp" line="796"/>
+        <location filename="../playlist.cpp" line="803"/>
         <source>Add &amp;current file</source>
         <translation>የ &amp;አሁኑን ፋይል መጨመሪያ</translation>
     </message>
     <message>
-        <location filename="../playlist.cpp" line="797"/>
+        <location filename="../playlist.cpp" line="804"/>
         <source>Add &amp;file(s)</source>
         <translation>&amp;ፋይል(ሎች) መጨመሪያ</translation>
     </message>
     <message>
-        <location filename="../playlist.cpp" line="798"/>
+        <location filename="../playlist.cpp" line="805"/>
         <source>Add &amp;directory</source>
         <translation>&amp;ዳይሬክቶሪ መጨመሪያ</translation>
     </message>
     <message>
-        <location filename="../playlist.cpp" line="799"/>
+        <location filename="../playlist.cpp" line="806"/>
         <source>Add &amp;URL(s)</source>
         <translation>&amp;URL(s) መጨመሪያ</translation>
     </message>
     <message>
-        <location filename="../playlist.cpp" line="802"/>
+        <location filename="../playlist.cpp" line="809"/>
         <source>Remove &amp;selected</source>
         <translation>የተመረጠውን &amp;ማስወገጃ</translation>
     </message>
     <message>
-        <location filename="../playlist.cpp" line="803"/>
+        <location filename="../playlist.cpp" line="810"/>
         <source>Remove &amp;all</source>
         <translation>&amp;ሁሉንም ማስወገጃ</translation>
     </message>
     <message>
-        <location filename="../playlist.cpp" line="806"/>
+        <location filename="../playlist.cpp" line="813"/>
         <source>&amp;Delete file from disk</source>
         <translation>ከ ዲስክ ላይ ፋይሎች &amp;ማጥፊያ</translation>
     </message>
     <message>
-        <location filename="../playlist.cpp" line="809"/>
-        <location filename="../playlist.cpp" line="1616"/>
+        <location filename="../playlist.cpp" line="816"/>
+        <location filename="../playlist.cpp" line="1659"/>
         <source>&amp;Copy file path to clipboard</source>
         <translation>&amp;ካፒ ማድረጊያ የ ፋይል መንገድ ወደ ቁራጭ ሰሌዳ</translation>
     </message>
     <message>
-        <location filename="../playlist.cpp" line="810"/>
+        <location filename="../playlist.cpp" line="817"/>
         <source>&amp;Open source folder</source>
         <translation>&amp;መክፈቻ የ ምንጭ ፎልደር </translation>
     </message>
     <message>
-        <location filename="../playlist.cpp" line="818"/>
-        <location filename="../playlist.cpp" line="839"/>
+        <location filename="../playlist.cpp" line="825"/>
+        <location filename="../playlist.cpp" line="846"/>
         <source>Search</source>
         <translation>መፌለጊያ</translation>
     </message>
     <message>
-        <location filename="../playlist.cpp" line="820"/>
+        <location filename="../playlist.cpp" line="827"/>
         <source>Show position column</source>
         <translation>የ አምድ ቦታ ማሳያ</translation>
     </message>
     <message>
-        <location filename="../playlist.cpp" line="821"/>
+        <location filename="../playlist.cpp" line="828"/>
         <source>Show name column</source>
         <translation>የ አምድ ስም ማሳያ</translation>
     </message>
     <message>
-        <location filename="../playlist.cpp" line="822"/>
+        <location filename="../playlist.cpp" line="829"/>
         <source>Show length column</source>
         <translation>የ አምድ እርዝመት ማሳያ</translation>
     </message>
     <message>
-        <location filename="../playlist.cpp" line="823"/>
+        <location filename="../playlist.cpp" line="830"/>
         <source>Show filename column</source>
         <translation>የ ፋይል ስም አምድ ማሳያ</translation>
     </message>
     <message>
-        <location filename="../playlist.cpp" line="824"/>
+        <location filename="../playlist.cpp" line="831"/>
         <source>Show shuffle column</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../playlist.cpp" line="1479"/>
+        <location filename="../playlist.cpp" line="1522"/>
         <source>Wrong playlist</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../playlist.cpp" line="1480"/>
+        <location filename="../playlist.cpp" line="1523"/>
         <source>It wasn&apos;t possible to load &apos;%1&apos;.
 Playlist file name must end with a specific suffix which is pls, xspf or m3u. &apos;%2&apos; is not supported. Please, choose once again!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../playlist.cpp" line="1621"/>
+        <location filename="../playlist.cpp" line="1664"/>
         <source>&amp;Copy URL to clipboard</source>
         <translation>&amp;ኮፒ ያድርጉ URL ወደ ቁራጭ ሰሌዳ</translation>
     </message>
     <message>
-        <location filename="../playlist.cpp" line="2139"/>
+        <location filename="../playlist.cpp" line="2182"/>
         <source>Confirm deletion</source>
         <translation>ማጥፋቱን ያረጋግጡ</translation>
     </message>
     <message>
-        <location filename="../playlist.cpp" line="2140"/>
+        <location filename="../playlist.cpp" line="2183"/>
         <source>You&apos;re about to DELETE the file &apos;%1&apos; from your drive.</source>
         <translation>እርስዎ አሁን ፋይል ሊያጠፉ ነው &apos;%1&apos; ከ እርስዎ አካል ውስጥ</translation>
     </message>
     <message>
-        <location filename="../playlist.cpp" line="2141"/>
+        <location filename="../playlist.cpp" line="2184"/>
         <source>This action cannot be undone. Are you sure you want to proceed?</source>
         <translation>ይህን ተግባር መተው አይቻልም: እርስዎ በ እርግጥ መቀጠል ይፈልጋሉ?</translation>
     </message>
     <message>
-        <location filename="../playlist.cpp" line="2162"/>
+        <location filename="../playlist.cpp" line="2205"/>
         <source>Deletion failed</source>
         <translation>ማጥፋት አልተቻለም</translation>
     </message>
     <message>
-        <location filename="../playlist.cpp" line="2163"/>
+        <location filename="../playlist.cpp" line="2206"/>
         <source>It wasn&apos;t possible to delete &apos;%1&apos;</source>
         <translation>ማጥፋት አልተቻለም &apos;%1&apos;</translation>
     </message>
     <message>
-        <location filename="../playlist.cpp" line="2168"/>
+        <location filename="../playlist.cpp" line="2211"/>
         <source>Error deleting the file</source>
         <translation>ስህተት ፋይሉን በማጥፋት ላይ</translation>
     </message>
     <message>
-        <location filename="../playlist.cpp" line="2169"/>
+        <location filename="../playlist.cpp" line="2212"/>
         <source>It&apos;s not possible to delete &apos;%1&apos; from the filesystem.</source>
         <translation>ይህን ማጥፋት አይቻልም &apos;%1&apos; ከ ፋይል ስርአት ውስጥ</translation>
     </message>
     <message>
-        <location filename="../playlist.cpp" line="2666"/>
+        <location filename="../playlist.cpp" line="2709"/>
         <source>It&apos;s not possible to load this playlist</source>
         <translation>ይህን ማጫወቻ ዝርዝር መጫን አይቻልም</translation>
     </message>
     <message>
-        <location filename="../playlist.cpp" line="2666"/>
+        <location filename="../playlist.cpp" line="2709"/>
         <source>Unrecognized format.</source>
         <translation>የማይታወቅ አቀራረብ</translation>
     </message>
     <message>
-        <location filename="../playlist.cpp" line="833"/>
+        <location filename="../playlist.cpp" line="840"/>
         <source>Add...</source>
         <translation>መጨመሪያ...</translation>
     </message>
     <message>
-        <location filename="../playlist.cpp" line="835"/>
+        <location filename="../playlist.cpp" line="842"/>
         <source>Remove...</source>
         <translation>ማስወግገጃ...</translation>
     </message>
     <message>
-        <location filename="../playlist.cpp" line="1551"/>
+        <location filename="../playlist.cpp" line="1594"/>
         <source>Playlist modified</source>
         <translation>የ ማጫወቻ ዝርዝር ማሻሻያ</translation>
     </message>
     <message>
-        <location filename="../playlist.cpp" line="1552"/>
+        <location filename="../playlist.cpp" line="1595"/>
         <source>There are unsaved changes, do you want to save the playlist?</source>
         <translation>ያልተቀመጠ ለውጥ አለ: እርስዎ ማስቀመጥ ይፈልጋሉ የ ማጫወቻ ዝርዝሩን?</translation>
     </message>
     <message>
-        <location filename="../playlist.cpp" line="1820"/>
+        <location filename="../playlist.cpp" line="1863"/>
         <source>Multimedia</source>
         <translation>በርካታ መገናኛ</translation>
     </message>
@@ -5498,13 +5498,13 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
 <context>
     <name>PrefAdvanced</name>
     <message>
-        <location filename="../prefadvanced.cpp" line="83"/>
-        <location filename="../prefadvanced.cpp" line="467"/>
+        <location filename="../prefadvanced.cpp" line="85"/>
+        <location filename="../prefadvanced.cpp" line="469"/>
         <source>Advanced</source>
         <translation>የ ረቀቀ</translation>
     </message>
     <message>
-        <location filename="../prefadvanced.cpp" line="96"/>
+        <location filename="../prefadvanced.cpp" line="98"/>
         <source>Auto</source>
         <translation>በራሱ</translation>
     </message>
@@ -5514,7 +5514,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
         <translation>የ &amp;ረቀቀ</translation>
     </message>
     <message>
-        <location filename="../prefadvanced.cpp" line="580"/>
+        <location filename="../prefadvanced.cpp" line="582"/>
         <source>Log SMPlayer output</source>
         <translation>መግቢያ ወደ SMPlayer ውጤት</translation>
     </message>
@@ -5524,7 +5524,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
         <translation>ይህ ምርጫ የ ተሰናዳው በ ተለይ የ መተግበሪያ ችግሮችን ፈልጎ ግሮቹን ለ መፍታት ነው</translation>
     </message>
     <message>
-        <location filename="../prefadvanced.cpp" line="611"/>
+        <location filename="../prefadvanced.cpp" line="613"/>
         <source>Filter for SMPlayer logs</source>
         <translation>ማጣሪያ ለ SMPlayer መግቢያ</translation>
     </message>
@@ -5589,67 +5589,67 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
         <translation>መ&amp;ቀየሪያ...</translation>
     </message>
     <message>
-        <location filename="../prefadvanced.cpp" line="577"/>
+        <location filename="../prefadvanced.cpp" line="579"/>
         <source>Logs</source>
         <translation>መግቢያ</translation>
     </message>
     <message>
-        <location filename="../prefadvanced.cpp" line="469"/>
+        <location filename="../prefadvanced.cpp" line="471"/>
         <source>Monitor aspect</source>
         <translation>መመልከቻ ማነፃፀሪያ</translation>
     </message>
     <message>
-        <location filename="../prefadvanced.cpp" line="470"/>
+        <location filename="../prefadvanced.cpp" line="472"/>
         <source>Select the aspect ratio of your monitor.</source>
         <translation>ይምረጡ የ ማነፃፀሪያ መጠን ለ እርስዎ መመልከቻ</translation>
     </message>
     <message>
-        <location filename="../prefadvanced.cpp" line="479"/>
+        <location filename="../prefadvanced.cpp" line="481"/>
         <source>Use the lavf demuxer by default</source>
         <translation>ይጠቀሙ የ lavf demuxer በ ነባር</translation>
     </message>
     <message>
-        <location filename="../prefadvanced.cpp" line="480"/>
+        <location filename="../prefadvanced.cpp" line="482"/>
         <source>If this option is checked, the lavf demuxer will be used for all formats.</source>
         <translation>ይህ ምርጫ ከ ተመረጠ: የ avf demuxer አቀራረብ ይጠቀማል</translation>
     </message>
     <message>
-        <location filename="../prefadvanced.cpp" line="557"/>
+        <location filename="../prefadvanced.cpp" line="559"/>
         <source>This option may be needed to play playlist files (m3u, pls...). However it can involve a security risk when playing internet sources because the way MPlayer parses and uses playlist files is not safe against maliciously constructed files.</source>
         <translation>ይህ ምርጫ ያስፈልጋል ለ ማጫወት የ ማጫወቻ ዝርዝር ፋይሎች  (m3u, pls...). ነገር ግን የ ድህንነት አደጋ ሊያመጣ ይችላል ከ ኢንተርኔት ምንጮች:ምክንያቱም የ MPlayer የሚተነትነው እና የሚጠቀመው የ ማጫወቻ ዝርዝር ፋይሎች ለ ደህንነት አስተማማኝ አይደለም </translation>
     </message>
     <message>
-        <location filename="../prefadvanced.cpp" line="508"/>
+        <location filename="../prefadvanced.cpp" line="510"/>
         <source>Limitation: the actions are run only when a file is opened and not when the %1 process is restarted (e.g. you select an audio or video filter).</source>
         <translation>መጠን: ይህ ተግባር የሚፈጸመው ፋይሉ ሲመረጥ እና ሲከፈት ብቻ ነው: እና %1 ሂደቱ እንደገና ሲጀምር አይደለም: (ለምሳሌ: እርስዎ ደምፅ ወይንም ቪዲዮ ማጣሪያ በሚመርጡ ጊዜ).</translation>
     </message>
     <message>
-        <location filename="../prefadvanced.cpp" line="520"/>
+        <location filename="../prefadvanced.cpp" line="522"/>
         <source>Colorkey</source>
         <translation>የ ቀለም ቁልፍ</translation>
     </message>
     <message>
-        <location filename="../prefadvanced.cpp" line="521"/>
+        <location filename="../prefadvanced.cpp" line="523"/>
         <source>If you see parts of the video over any other window, you can change the colorkey to fix it. Try to select a color close to black.</source>
         <translation>ለ እርስዎ የ ቪዲዮው አካል የሚታይ ከሆነ በሌላ መስኮት ውስጥ: እርስዎ መቀየር ይችላሉ የ ቀለም ቁልፍ ለ መጠገን: እርስዎ ይምረጡ ለ ጥቁር ቀለም የሚቀርበውን</translation>
     </message>
     <message>
-        <location filename="../prefadvanced.cpp" line="529"/>
+        <location filename="../prefadvanced.cpp" line="531"/>
         <source>Options</source>
         <translation>ምርጫዎች</translation>
     </message>
     <message>
-        <location filename="../prefadvanced.cpp" line="533"/>
+        <location filename="../prefadvanced.cpp" line="535"/>
         <source>Video filters</source>
         <translation>ቪዲዮ ማጣሪያዎች</translation>
     </message>
     <message>
-        <location filename="../prefadvanced.cpp" line="537"/>
+        <location filename="../prefadvanced.cpp" line="539"/>
         <source>Audio filters</source>
         <translation>ድምፅ ማጣሪያዎች</translation>
     </message>
     <message>
-        <location filename="../prefadvanced.cpp" line="484"/>
+        <location filename="../prefadvanced.cpp" line="486"/>
         <source>Repaint the background of the video window</source>
         <translation>የ ቪዲዮ መስኮት መደብ ቀለም መቀቢያ</translation>
     </message>
@@ -5659,22 +5659,22 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
         <translation>የ ቪዲዮ መስኮት መደብ ቀለም እንደገና መቀቢያ</translation>
     </message>
     <message>
-        <location filename="../prefadvanced.cpp" line="571"/>
+        <location filename="../prefadvanced.cpp" line="573"/>
         <source>IPv4</source>
         <translation>IPv4</translation>
     </message>
     <message>
-        <location filename="../prefadvanced.cpp" line="572"/>
+        <location filename="../prefadvanced.cpp" line="574"/>
         <source>Use IPv4 on network connections. Falls back on IPv6 automatically.</source>
         <translation>የ IPv4 ኔትዎርክ ግንኙነት: ወደ ኋላ መውደቂያ በ IPv6 ራሱ በራሱ</translation>
     </message>
     <message>
-        <location filename="../prefadvanced.cpp" line="574"/>
+        <location filename="../prefadvanced.cpp" line="576"/>
         <source>IPv6</source>
         <translation>IPv6</translation>
     </message>
     <message>
-        <location filename="../prefadvanced.cpp" line="575"/>
+        <location filename="../prefadvanced.cpp" line="577"/>
         <source>Use IPv6 on network connections. Falls back on IPv4 automatically.</source>
         <translation>የ IPv4 ኔትዎርክ ግንኙነት: ወደ ኋላ መውደቂያ በ IPv6 ራሱ በራሱ</translation>
     </message>
@@ -5699,7 +5699,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
         <translation>መግ&amp;ቢያ</translation>
     </message>
     <message>
-        <location filename="../prefadvanced.cpp" line="472"/>
+        <location filename="../prefadvanced.cpp" line="474"/>
         <source>Rebuild index if needed</source>
         <translation>አስፈላጊ ከሆነ ማውጫ እንደገና ይገንቡ</translation>
     </message>
@@ -5709,193 +5709,193 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
         <translation>አስፈላጊ ከሆነ ማውጫ እንደገና ይገንቡ</translation>
     </message>
     <message>
-        <location filename="../prefadvanced.cpp" line="581"/>
+        <location filename="../prefadvanced.cpp" line="583"/>
         <source>If this option is checked, SMPlayer will store the debugging messages that SMPlayer outputs (you can see the log in &lt;b&gt;Options -&gt; View logs -&gt; SMPlayer&lt;/b&gt;). This information can be very useful for the developer in case you find a bug.</source>
         <translation>ይህ ምርጫ ምልክት ከ ተደረገበት: የ SMPlayer ያጠራቅማል መልእክቶችን: የ SMPlayer ውጤቶችን: (እርስዎ መመልከት ይችላሉ መግቢያውን በ &lt;b&gt;ምርጫዎች -&gt; መግቢያ መመልከቻ -&gt; SMPlayer&lt;/b&gt;). ይህ መረጃ በጣም ጠቃሚ ነው ለ አበልጻጊዎች እርስዎ ችግር ካገጠምዎ </translation>
     </message>
     <message>
-        <location filename="../prefadvanced.cpp" line="593"/>
+        <location filename="../prefadvanced.cpp" line="595"/>
         <source>Log %1 output</source>
         <translation>የ መግቢያ %1 ውጤት</translation>
     </message>
     <message>
-        <location filename="../prefadvanced.cpp" line="594"/>
+        <location filename="../prefadvanced.cpp" line="596"/>
         <source>If checked, SMPlayer will store the output of %1 (you can see it in &lt;b&gt;Options -&gt; View logs -&gt; %1&lt;/b&gt;). In case of problems this log can contain important information, so it&apos;s recommended to keep this option checked.</source>
         <translation>ይህ ምርጫ ምልክት ከ ተደረገበት የ SMPlayer ውጠቱን ያጠራቅማል በ %1 (እርስዎ መመለከት ይችላሉ በ &lt;b&gt;ምርጫዎች -&gt; መግቢያ መመልከቻ -&gt; %1&lt;/b&gt;). ችግር በሚፈጠር ጊዜ: መግቢያ አስፈላጊ መረጃዎችን ይይዛል: ስለዚህ ይህን ምርጫ ምልክት እንዲያደርጉ እንመክራለ</translation>
     </message>
     <message>
-        <location filename="../prefadvanced.cpp" line="599"/>
+        <location filename="../prefadvanced.cpp" line="601"/>
         <source>Autosave %1 log</source>
         <translation>በራሱ ማስቀመጫ %1 መግቢያ </translation>
     </message>
     <message>
-        <location filename="../prefadvanced.cpp" line="600"/>
+        <location filename="../prefadvanced.cpp" line="602"/>
         <source>If this option is checked, the %1 log will be saved to the specified file every time a new file starts to play. It&apos;s intended for external applications, so they can get info about the file you&apos;re playing.</source>
         <translation>በዚህ ምርጫ ላይ ምልክት ከ ተደረገበት: የ %1 መግቢያ በ ተወሰነ ቦታ ይቀመጣል: ሁል ጊዜ አዲስ ፋይል በሚጀምር ጊዜ: ይህ የ ተሰናዳው ለ ውስጥ መተግበሪያዎች ነው: ስለዚህ መረጃ ያገኛሉ: እርስዎ ስለሚያጫውቱት ፋይል</translation>
     </message>
     <message>
-        <location filename="../prefadvanced.cpp" line="605"/>
+        <location filename="../prefadvanced.cpp" line="607"/>
         <source>Autosave %1 log filename</source>
         <translation>በራሱ ማስቀመጫ %1 የ መግቢያ ፋይል ስም</translation>
     </message>
     <message>
-        <location filename="../prefadvanced.cpp" line="606"/>
+        <location filename="../prefadvanced.cpp" line="608"/>
         <source>Enter here the path and filename that will be used to save the %1 log.</source>
         <translation>ለ ፋይል ስም መንገድ እዚህ ያስገቡ ለ ማስቀመጥ የሚጠቀሙበት %1 መግቢያ</translation>
     </message>
     <message>
-        <location filename="../prefadvanced.cpp" line="612"/>
+        <location filename="../prefadvanced.cpp" line="614"/>
         <source>This option allows to filter the SMPlayer messages that will be stored in the log. Here you can write any regular expression.&lt;br&gt;For instance: &lt;i&gt;^Core::.*&lt;/i&gt; will display only the lines starting with &lt;i&gt;Core::&lt;/i&gt;</source>
         <translation>ይህ ምርጫ እርስዎን ማጣራት ነው የሚያስችለው የ SMPlayer መልእክቶች የሚቀመጡትን በ መግቢያ ውስጥ: እዚህ እርስዎ መጻፍ ይችላሉ ማንኛውንም መደበኛ መግለጫ &lt;br&gt;ለ ሁኔታዎ: &lt;i&gt;^Core::.*&lt;/i&gt; የሚያሳየው መስመር ብቻ ነው የሚጀምር በ  &lt;i&gt;Core::&lt;/i&gt;</translation>
     </message>
     <message>
-        <location filename="../prefadvanced.cpp" line="490"/>
+        <location filename="../prefadvanced.cpp" line="492"/>
         <source>Correct pts</source>
         <translation>ትክክለኛ ነጥብ</translation>
     </message>
     <message>
-        <location filename="../prefadvanced.cpp" line="98"/>
+        <location filename="../prefadvanced.cpp" line="100"/>
         <source>&amp;Run %1 in its own window</source>
         <translation>&amp;ማስኬጃ %1 በራሱ መስኮት ውስጥ</translation>
     </message>
     <message>
-        <location filename="../prefadvanced.cpp" line="99"/>
+        <location filename="../prefadvanced.cpp" line="101"/>
         <source>&amp;Pass short filenames (8+3) to %1</source>
         <translation>&amp;ማለፊያ አጭር የ ፋይል ስሞች (8+3) ወደ %1</translation>
     </message>
     <message>
-        <location filename="../prefadvanced.cpp" line="531"/>
+        <location filename="../prefadvanced.cpp" line="533"/>
         <source>Write them separated by spaces.</source>
         <translation>ይጻፉ በ ክፍተት ለያይተው</translation>
     </message>
     <message>
-        <location filename="../prefadvanced.cpp" line="105"/>
+        <location filename="../prefadvanced.cpp" line="107"/>
         <source>Log %1 &amp;output</source>
         <translation>የ መግቢያ %1 &amp;ውጤት</translation>
     </message>
     <message>
-        <location filename="../prefadvanced.cpp" line="100"/>
+        <location filename="../prefadvanced.cpp" line="102"/>
         <source>Notify %1 crash&amp;es</source>
         <translation>አስታውቀኝ %1 ሲጋ&amp;ጭ</translation>
     </message>
     <message>
-        <location filename="../prefadvanced.cpp" line="103"/>
+        <location filename="../prefadvanced.cpp" line="105"/>
         <source>Here you can pass options and filters to %1.</source>
         <translation>እርስዎ እዚህ ተጨማሪ ምርጫዎች ማሳለፍ ይችላሉ ወደ %1.</translation>
     </message>
     <message>
-        <location filename="../prefadvanced.cpp" line="106"/>
+        <location filename="../prefadvanced.cpp" line="108"/>
         <source>A&amp;utosave %1 log to file</source>
         <translation>በራሱ ማስቀመጫ %1 የ መግቢያ ፋይል</translation>
     </message>
     <message>
-        <location filename="../prefadvanced.cpp" line="108"/>
+        <location filename="../prefadvanced.cpp" line="110"/>
         <source>Pa&amp;ss the %1 option to MPlayer (security risk)</source>
         <translation>ማለ&amp;ፊያ ለ %1 ምርጫ ለ MPlayer (ለ ደህንነት አስተማማኝ አይደለም)</translation>
     </message>
     <message>
-        <location filename="../prefadvanced.cpp" line="485"/>
+        <location filename="../prefadvanced.cpp" line="487"/>
         <source>Unchecking this option may reduce flickering, but it can also produce strange artifacts under certain circumstances.</source>
         <translation>ይህን ምርጫ ምልክቱን ማጥፋት ብልጭ ድርግም የሚለውን ይቀንሰዋል: ነገር ግን ሌላ ሁኔታ ሊፈጥር ይችላል በ ተወሰነ ሁኔታ ውስጥ</translation>
     </message>
     <message>
-        <location filename="../prefadvanced.cpp" line="512"/>
+        <location filename="../prefadvanced.cpp" line="514"/>
         <source>OSD bar position</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../prefadvanced.cpp" line="513"/>
+        <location filename="../prefadvanced.cpp" line="515"/>
         <source>Set the position of the screen where the OSD bar is displayed. 0 is top, 100 bottom.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../prefadvanced.cpp" line="515"/>
+        <location filename="../prefadvanced.cpp" line="517"/>
         <source>Display the name of the media in the window title</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../prefadvanced.cpp" line="516"/>
+        <location filename="../prefadvanced.cpp" line="518"/>
         <source>If this option is enabled the media title from information tags will be displayed in the window title instead of the filename.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../prefadvanced.cpp" line="541"/>
+        <location filename="../prefadvanced.cpp" line="543"/>
         <source>Run %1 in its own window</source>
         <translation>ማስኬጃ %1 በራሱ መስኮት ውስጥ</translation>
     </message>
     <message>
-        <location filename="../prefadvanced.cpp" line="542"/>
+        <location filename="../prefadvanced.cpp" line="544"/>
         <source>If you check this option, the %1 video window won&apos;t be embedded in SMPlayer&apos;s main window but instead it will use its own window. Note that mouse and keyboard events will be handled directly by %1, that means key shortcuts and mouse clicks probably won&apos;t work as expected when the %1 window has the focus.</source>
         <translation>እዚህ ምርጫ ላይ ምልክት ካደረጉ የ %1 ቪዲዮ መስኮት አይጣበቅም በ  SMPlayer&apos;s ዋና መስኮት ላይ ነገር ግን የ ራሱን መስኮት ይጠቀማል: ማስታወሻ: የ አይጥ መጠቆሚያ እና የ ፊደል ገበታ ሁኔታዎች የሚያዙት በ  %1, ይህ ማለት አቋራጭ ቁልፎች እና በ አይጥ ሲጫኑ በ ትክክል ላይሰሩ ይችላሉ: ይህ  %1 መስኮት ትኩረት ሲኖረው:</translation>
     </message>
     <message>
-        <location filename="../prefadvanced.cpp" line="550"/>
+        <location filename="../prefadvanced.cpp" line="552"/>
         <source>Notify %1 crashes</source>
         <translation>አስታውቀኝ %1 ሲጋጭ</translation>
     </message>
     <message>
-        <location filename="../prefadvanced.cpp" line="551"/>
+        <location filename="../prefadvanced.cpp" line="553"/>
         <source>If this option is checked, a popup window will be displayed to inform about %1 crashes. Otherwise those failures will be silently ignored.</source>
         <translation>ምርጫው ምልክት ከ ተደረገበት: ብቅ ባይ መስኮት ይታያል ለማሳወቅ ስለ:  %1 ግጭቱ: ያለ በለዚያ እነዚህን ግጭቶች በ ዝምታ ያልፋቸዋል </translation>
     </message>
     <message>
-        <location filename="../prefadvanced.cpp" line="564"/>
+        <location filename="../prefadvanced.cpp" line="566"/>
         <source>Pass short filenames (8+3) to %1</source>
         <translation>ማለፊያ አጭር የ ፋይል ስሞች (8+3) ወደ %1</translation>
     </message>
     <message>
-        <location filename="../prefadvanced.cpp" line="565"/>
+        <location filename="../prefadvanced.cpp" line="567"/>
         <source>If this option is checked, SMPlayer will pass to %1 the short version of the filenames.</source>
         <translation>ይህ ምርጫ ከ ተመረጠ: SMPlayer ያልፋል የ %1 አጭር እትም የ ፋይል ስሞች</translation>
     </message>
     <message>
-        <location filename="../prefadvanced.cpp" line="556"/>
+        <location filename="../prefadvanced.cpp" line="558"/>
         <source>Pass the %1 option to MPlayer (security risk)</source>
         <translation>ማለፊያ ለ %1 ምርጫ ለ MPlayer (ለ ደህንነት አስተማማኝ አይደለም)</translation>
     </message>
     <message>
-        <location filename="../prefadvanced.cpp" line="491"/>
+        <location filename="../prefadvanced.cpp" line="493"/>
         <source>Switches %1 to an experimental mode where timestamps for video frames are calculated differently and video filters which add new frames or modify timestamps of existing ones are supported. The more accurate timestamps can be visible for example when playing subtitles timed to scene changes with the SSA/ASS library enabled. Without correct pts the subtitle timing will typically be off by some frames. This option does not work correctly with some demuxers and codecs.</source>
         <translation>መቀየሪያ %1 ወደ መሞከሪያ ዘዴ የ ሰአት ማህተም ለ ቪዲዮ ክፈፎች የሚሰሉበት እና ቪዲዮ ማጣሪያ የሚጨመርበት ወደ አዲስ ክፈፎች ወይንም የ ሰአት ማህተም የሚሻሻልበት: ለ ነበረው እና ለሚደገፈው: ተጨማሪ የ ሰአት ማህተም ይታያል ለምሳሌ: እርስዎ ንዑስ አርእስት በሚያጫውቱ ጊዜ: ጊዜ የ ተሰጠውን በሚያዩ ጊዜ: በ SSA/ASS መጽሀፍት ቤት አስችለው: ያለ ትክክለኛ ነጥብ የ ንዑስ አርእስት ጊዜ ከ መስመር ውጪ ይሆናል: በ አንዳንድ ክፈፎች ውስጥ: ይህ ምርጫ በ ትክክል አይሰራም በ አንዳንድ demuxers and codecs. ውስጥ</translation>
     </message>
     <message>
-        <location filename="../prefadvanced.cpp" line="500"/>
+        <location filename="../prefadvanced.cpp" line="502"/>
         <source>Actions list</source>
         <translation>የ ተግባር ዝርዝር</translation>
     </message>
     <message>
-        <location filename="../prefadvanced.cpp" line="501"/>
+        <location filename="../prefadvanced.cpp" line="503"/>
         <source>Here you can specify a list of &lt;i&gt;actions&lt;/i&gt; which will be run every time a file is opened. You&apos;ll find all available actions in the key shortcut editor in the &lt;b&gt;Keyboard and mouse&lt;/b&gt; section. The actions must be separated by spaces. Checkable actions can be followed by &lt;i&gt;true&lt;/i&gt; or &lt;i&gt;false&lt;/i&gt; to enable or disable the action.</source>
         <translation>እርስዎ እዚህ መግለጽ ይችላሉ የ &lt;i&gt;ተግባሮች&lt;/i&gt; ሁል ጊዜ የሚሄድ ፋይል በሚከፈት ጊዜ: እርስዎ ሁሉንም ዝግጁ ተግባሮች ያገኛሉ በ አቋራጭ ቁልፎች ማረሚያ ውስጥ በ &lt;b&gt;ፊደል ገበታ እና አይጥ&lt;/b&gt; ክፍል ውስጥ: ተግባሩ መለየት አለበት በ ክፍተት: ሊመረመር የሚችል ተግባር አስከትለው በ &lt;i&gt;እውነት&lt;/i&gt; ወይንም &lt;i&gt;ሀሰት&lt;/i&gt; ተግባር ለ ማስቻል እና ዐ ማሰናከል</translation>
     </message>
     <message>
-        <location filename="../prefadvanced.cpp" line="102"/>
+        <location filename="../prefadvanced.cpp" line="104"/>
         <source>Options for %1</source>
         <translation>ምርጫ ለ %1</translation>
     </message>
     <message>
-        <location filename="../prefadvanced.cpp" line="530"/>
+        <location filename="../prefadvanced.cpp" line="532"/>
         <source>Here you can type options for %1.</source>
         <translation>እርስዎ እዚህ ምርጫዎች መጻፍ ይችላሉ ወደ %1.</translation>
     </message>
     <message>
-        <location filename="../prefadvanced.cpp" line="534"/>
+        <location filename="../prefadvanced.cpp" line="536"/>
         <source>Here you can add video filters for %1.</source>
         <translation>እርስዎ እዚህ የ ቪዲዮ ማጣሪያዎች መጨመር ይችላሉ ወደ %1.</translation>
     </message>
     <message>
-        <location filename="../prefadvanced.cpp" line="535"/>
-        <location filename="../prefadvanced.cpp" line="539"/>
+        <location filename="../prefadvanced.cpp" line="537"/>
+        <location filename="../prefadvanced.cpp" line="541"/>
         <source>Write them separated by commas. Don&apos;t use spaces!</source>
         <translation>ይጻፉ በ ኮማ ለያይተው: ክፍተት አይጠቀሙ!</translation>
     </message>
     <message>
-        <location filename="../prefadvanced.cpp" line="538"/>
+        <location filename="../prefadvanced.cpp" line="540"/>
         <source>Here you can add audio filters for %1.</source>
         <translation>እርስዎ እዚህ ድምፅ ማጣሪያዎች መጨመር ይችላሉ ወደ %1.</translation>
     </message>
     <message>
-        <location filename="../prefadvanced.cpp" line="569"/>
+        <location filename="../prefadvanced.cpp" line="571"/>
         <source>Network</source>
         <translation>ኔትዎርክ</translation>
     </message>
@@ -5915,15 +5915,15 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
         <translation>&amp;ኔትዎርክ</translation>
     </message>
     <message>
-        <location filename="../prefadvanced.cpp" line="507"/>
-        <location filename="../prefadvanced.cpp" line="531"/>
-        <location filename="../prefadvanced.cpp" line="535"/>
-        <location filename="../prefadvanced.cpp" line="539"/>
+        <location filename="../prefadvanced.cpp" line="509"/>
+        <location filename="../prefadvanced.cpp" line="533"/>
+        <location filename="../prefadvanced.cpp" line="537"/>
+        <location filename="../prefadvanced.cpp" line="541"/>
         <source>Example:</source>
         <translation>ለምሳሌ:</translation>
     </message>
     <message>
-        <location filename="../prefadvanced.cpp" line="473"/>
+        <location filename="../prefadvanced.cpp" line="475"/>
         <source>Rebuilds index of files if no index was found, allowing seeking. Useful with broken/incomplete downloads, or badly created files. This option only works if the underlying media supports seeking (i.e. not with stdin, pipe, etc).&lt;br&gt; &lt;b&gt;Note:&lt;/b&gt; the creation of the index may take some time.</source>
         <translation>የ ፋይሎች ማውጫ እንደገና መገንቢያ ምንም ማውጫ ካልተገኘ: ፈልጎ ማግኛ ማስቻያ ጠቃሚ ነው ለ ተሰበረ/ላልተሟላ ማውረጃ: ወይንም ለ ጥሩ ላልሆኑ ፋይሎች: ይህ ምርጫ የሚሰራው ከ ስሩ የ ተሰመረበት መገናኛ የሚደግፍ ከሆነ ነው መፈለጊያ (ይህ ማለት: ለ stdin, pipe, etc).&lt;br&gt; &lt;b&gt;ማስታወሻ:&lt;/b&gt; ማውጫ መፍጠር ትንሽ ጊዜ ይወስዳል</translation>
     </message>
@@ -5938,12 +5938,12 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
         <translation>&amp;Verbose</translation>
     </message>
     <message>
-        <location filename="../prefadvanced.cpp" line="587"/>
+        <location filename="../prefadvanced.cpp" line="589"/>
         <source>Save SMPlayer log to file</source>
         <translation>ማስቀመጫ SMPlayer የ መግቢያ ፋይል</translation>
     </message>
     <message>
-        <location filename="../prefadvanced.cpp" line="588"/>
+        <location filename="../prefadvanced.cpp" line="590"/>
         <source>If this option is checked, the SMPlayer log wil be recorded to %1</source>
         <translation>ይህ ምርጫ ከ ተመረጠ: SMPlayer መግቢያ ይቀረጻል ወደ %1</translation>
     </message>
@@ -5956,47 +5956,47 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
 <context>
     <name>PrefAssociations</name>
     <message>
-        <location filename="../prefassociations.cpp" line="204"/>
+        <location filename="../prefassociations.cpp" line="215"/>
         <source>Warning</source>
         <translation>ማስጠንቀቂያ</translation>
     </message>
     <message>
-        <location filename="../prefassociations.cpp" line="205"/>
+        <location filename="../prefassociations.cpp" line="216"/>
         <source>Not all files could be associated. Please check your security permissions and retry.</source>
         <translation>ሁሉንም ፋይሎች ማዛመድ አይቻልም: እባክዎን የ እርስዎን ደህንነት ፍቃድ ይመርምሩ እና እንደገና ይሚክሩ</translation>
     </message>
     <message>
-        <location filename="../prefassociations.cpp" line="215"/>
+        <location filename="../prefassociations.cpp" line="226"/>
         <source>File Types</source>
         <translation>የ ፋይል አይነቶች</translation>
     </message>
     <message>
-        <location filename="../prefassociations.cpp" line="232"/>
+        <location filename="../prefassociations.cpp" line="243"/>
         <source>Select all</source>
         <translation>ሁሉንም መምረጫ</translation>
     </message>
     <message>
-        <location filename="../prefassociations.cpp" line="233"/>
+        <location filename="../prefassociations.cpp" line="244"/>
         <source>Check all file types in the list</source>
         <translation>ሁሉንም የ ፋይል አይነቶች ከ ዝርዝር ውስጥ መመርመሪያ</translation>
     </message>
     <message>
-        <location filename="../prefassociations.cpp" line="236"/>
+        <location filename="../prefassociations.cpp" line="247"/>
         <source>Uncheck all file types in the list</source>
         <translation>ሁሉንም የ ፋይል አይነቶች ከ ዝርዝር ውስጥ ምልክቱን ማጥፊያ</translation>
     </message>
     <message>
-        <location filename="../prefassociations.cpp" line="238"/>
+        <location filename="../prefassociations.cpp" line="249"/>
         <source>List of file types</source>
         <translation>የ ፋይል አይነቶች ዝርዝር </translation>
     </message>
     <message>
-        <location filename="../prefassociations.cpp" line="242"/>
+        <location filename="../prefassociations.cpp" line="253"/>
         <source>Note:</source>
         <translation>ማስታወሻ:</translation>
     </message>
     <message>
-        <location filename="../prefassociations.cpp" line="243"/>
+        <location filename="../prefassociations.cpp" line="254"/>
         <source>Restoration doesn&apos;t work on Windows Vista.</source>
         <translation>በ Windows Vista. እንደ ነበር መመለስ አይቻልም</translation>
     </message>
@@ -6021,12 +6021,12 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
         <translation>ምንም አትምረጥ</translation>
     </message>
     <message>
-        <location filename="../prefassociations.cpp" line="239"/>
+        <location filename="../prefassociations.cpp" line="250"/>
         <source>Check the media file extensions you would like SMPlayer to handle. When you click Apply, the checked files will be associated with SMPlayer. If you uncheck a media type, the file association will be restored.</source>
         <translation>የ መገናኛ ፋይል ተጨማሪዎችን ይመርምሩ እርስዎ የሚፈልጉትን እንደ SMPlayer የሚይዛቸውን: እርስዎ በሚጫኑ ጊዜ መፈጸሚያ: የ ተመረጡት ፋይሎች ይዛመዳሉ ከ SMPlayer. ጋር: እርስዎ ምልክቱን ካጠፉ የ መገናኛውን አይነውት: የ ፋይል ማዛመጃው እንደ ነበር ይመለሳል</translation>
     </message>
     <message>
-        <location filename="../prefassociations.cpp" line="235"/>
+        <location filename="../prefassociations.cpp" line="246"/>
         <source>Select none</source>
         <translation>ምንም አትምረጥ</translation>
     </message>
@@ -7676,14 +7676,14 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
 <context>
     <name>PrefInterface</name>
     <message>
-        <location filename="../prefinterface.cpp" line="158"/>
-        <location filename="../prefinterface.cpp" line="744"/>
+        <location filename="../prefinterface.cpp" line="165"/>
+        <location filename="../prefinterface.cpp" line="751"/>
         <source>Interface</source>
         <translation>ገጽታ</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="228"/>
-        <location filename="../prefinterface.cpp" line="232"/>
+        <location filename="../prefinterface.cpp" line="235"/>
+        <location filename="../prefinterface.cpp" line="239"/>
         <source>Default</source>
         <translation>ነባር</translation>
     </message>
@@ -7714,42 +7714,42 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     </message>
     <message>
         <location filename="../prefinterface.ui" line="897"/>
-        <location filename="../prefinterface.cpp" line="888"/>
+        <location filename="../prefinterface.cpp" line="895"/>
         <source>Recent files</source>
         <translation>የ ቅርብ ጊዜ ፋይሎች</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="764"/>
+        <location filename="../prefinterface.cpp" line="771"/>
         <source>Language</source>
         <translation>ቋንቋ</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="765"/>
+        <location filename="../prefinterface.cpp" line="772"/>
         <source>Here you can change the language of the application.</source>
         <translation>እርስዎ እዚህ ቋንቋ መቀየር ይችላሉ</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="202"/>
+        <location filename="../prefinterface.cpp" line="209"/>
         <source>&amp;Short jump</source>
         <translation>በ &amp;አጭር መዝለያ</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="173"/>
+        <location filename="../prefinterface.cpp" line="180"/>
         <source>System language</source>
         <translation>የ ስርአት ቋንቋ</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="203"/>
+        <location filename="../prefinterface.cpp" line="210"/>
         <source>&amp;Medium jump</source>
         <translation>በ &amp;መካከለኛ መዝለያ</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="204"/>
+        <location filename="../prefinterface.cpp" line="211"/>
         <source>&amp;Long jump</source>
         <translation>በ &amp;ረጅም መዝለያ</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="205"/>
+        <location filename="../prefinterface.cpp" line="212"/>
         <source>Mouse &amp;wheel jump</source>
         <translation>በ አይጥ &amp;ጎማ መዝለያ</translation>
     </message>
@@ -7934,330 +7934,330 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
         <translation>ሁኔ&amp;ታዎች</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="746"/>
+        <location filename="../prefinterface.cpp" line="753"/>
         <source>Autoresize</source>
         <translation>በራሱ እንደገና መመጠኛ</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="747"/>
+        <location filename="../prefinterface.cpp" line="754"/>
         <source>The main window can be resized automatically. Select the option you prefer.</source>
         <translation>ዋናው መስኮት ራሱ በራሱ እንደገና ይመጠናል: እርስዎ የሚፈልጉትን ምርጫ ይምረጡ</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="757"/>
+        <location filename="../prefinterface.cpp" line="764"/>
         <source>Remember position and size</source>
         <translation>ቦታ እና መጠን ያስታውሳል</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="758"/>
+        <location filename="../prefinterface.cpp" line="765"/>
         <source>If you check this option, the position and size of the main window will be saved and restored when you run SMPlayer again.</source>
         <translation>እርስዎ ይህን ምርጫ ከ መረጡ: ቦታ እና መጠን የ ዋናው መስኮት ይቀመጣል: እና እንደ ነበር ይመለሳል እርስዎ SMPlayer እንደገና ሲያስኬዱ</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="768"/>
+        <location filename="../prefinterface.cpp" line="775"/>
         <source>Select the graphic interface you prefer for the application.</source>
         <translation>ለ መተግበሪያው እርስዎ የሚፈልጉትን ገጽታ ይምረጡ</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="769"/>
+        <location filename="../prefinterface.cpp" line="776"/>
         <source>The &lt;b&gt;Basic GUI&lt;/b&gt; provides the traditional interface, with the toolbar and control bar.</source>
         <translation>የ &lt;b&gt;መሰረታዊ GUI&lt;/b&gt; የሚያቀርበው የ ተለመደ ገጽታ ነው: ከ እቃ መደርደሪያ እና መቆጣጠሪያ መደርደሪያ ጋር</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="771"/>
+        <location filename="../prefinterface.cpp" line="778"/>
         <source>The &lt;b&gt;Mini GUI&lt;/b&gt; provides a more simple interface, without toolbar and a control bar with few buttons.</source>
         <translation>የ &lt;b&gt;አነስተኛ GUI&lt;/b&gt; የሚያቀርበው ቀላል ገጽታ ነው: ያለ እቃ መደርደሪያ እና መቆጣጠሪያ ከ ጥቂት ቁልፎች ጋር</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="779"/>
+        <location filename="../prefinterface.cpp" line="786"/>
         <source>The &lt;b&gt;Skinnable GUI&lt;/b&gt; provides an interface where several skins are available.</source>
         <translation>የ &lt;b&gt;መልክ መቀየሪያ GUI&lt;/b&gt; የሚያቀርበው ዝግጁ የሆኑ የ መልክ መቀየሪያዎች ነው</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="775"/>
+        <location filename="../prefinterface.cpp" line="782"/>
         <source>The &lt;b&gt;Mpc GUI&lt;/b&gt; looks like the interface in Media Player Classic.</source>
         <translation>የ &lt;b&gt;Mpc GUI&lt;/b&gt; ዘመናዊ የ መገናኛ ማጫወቻ ይመስላል</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="886"/>
+        <location filename="../prefinterface.cpp" line="893"/>
         <source>Privacy</source>
         <translation> የ ግላዊነት መመሪያ </translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="889"/>
+        <location filename="../prefinterface.cpp" line="896"/>
         <source>Select the maximum number of items that will be shown in the &lt;b&gt;Open-&gt;Recent files&lt;/b&gt; submenu. If you set it to 0 that menu won&apos;t be shown at all.</source>
         <translation>ከፍተኛውን ቁጥር ይምረጡ ለ እቃው የሚታየውን በ &lt;b&gt;መክፈቻ-&gt;የ ቅርብ ጊዜ ፋይሎች&lt;/b&gt; ንዑስ ዝርዝር: እርስዎ ካሰናዱ ወደ 0 ይህ ዝርዝር በፍጹም አይታይም</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="784"/>
+        <location filename="../prefinterface.cpp" line="791"/>
         <source>Icon set</source>
         <translation>ምልክት ማሰናጃ</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="226"/>
+        <location filename="../prefinterface.cpp" line="233"/>
         <source>Classic</source>
         <translation>ዘመናዊ</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="238"/>
+        <location filename="../prefinterface.cpp" line="245"/>
         <source>Basic GUI</source>
         <translation>መሰረታዊ GUI</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="247"/>
+        <location filename="../prefinterface.cpp" line="254"/>
         <source>Skinnable GUI</source>
         <translation>የ GUI መልክ</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="260"/>
+        <location filename="../prefinterface.cpp" line="267"/>
         <source>Scale fact&amp;or:</source>
         <translation>ጉዳ&amp;ይ መመጠኛ:</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="263"/>
+        <location filename="../prefinterface.cpp" line="270"/>
         <source>Pixel rati&amp;o:</source>
         <translation>የ ፒክስል መጠ&amp;ን:</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="750"/>
+        <location filename="../prefinterface.cpp" line="757"/>
         <source>Prevent window to get outside of screen</source>
         <translation>መስኮቱ ከ መመልከቻው ውጪ እንዳይሆን መከልከያ</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="751"/>
+        <location filename="../prefinterface.cpp" line="758"/>
         <source>If after an autoresize the main window gets outside of the screen this option will center the window to prevent it.</source>
         <translation>ከ በራሱ ሜምጠኛ በኋላ ዋናው መስኮት ወደ ውጪ ሊሆን ይችላል በ መመልከቻው ውስጥ: ይህ ምርጫመስኮቱን መሀከል እንዲሆን ያደርገዋል</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="754"/>
+        <location filename="../prefinterface.cpp" line="761"/>
         <source>Center window</source>
         <translation>መሀከል መስኮት</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="755"/>
+        <location filename="../prefinterface.cpp" line="762"/>
         <source>When this option is enabled, the main window will be centered on the desktop.</source>
         <translation>ይህን ምርጫ ካስቻሉ: ዋናው መስኮት መሀከል ላይ ይሆናል በ ዴስክቶፕ ውስጥ</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="785"/>
+        <location filename="../prefinterface.cpp" line="792"/>
         <source>Select the icon set you prefer for the application.</source>
         <translation>እርስዎ የሚፈልጉትን ምልክት ይምረጡ ለ መተግበሪያው</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="788"/>
+        <location filename="../prefinterface.cpp" line="795"/>
         <source>Skin</source>
         <translation>ቆዳ</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="789"/>
+        <location filename="../prefinterface.cpp" line="796"/>
         <source>Select the skin you prefer for the application. Only available with the skinnable GUI.</source>
         <translation>እርስዎ የሚፈልጉትን መልክ ይምረጡ ለ መተግበሪያው: ዝግጁ የሆነውን ለሚቀየረው መልክ GUI.</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="792"/>
+        <location filename="../prefinterface.cpp" line="799"/>
         <source>Style</source>
         <translation>ዘዴ</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="793"/>
+        <location filename="../prefinterface.cpp" line="800"/>
         <source>Select the style you prefer for the application.</source>
         <translation>እርስዎ የሚፈልጉትን ዘዴ ይምረጡ ለ መተግበሪያው</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="796"/>
+        <location filename="../prefinterface.cpp" line="803"/>
         <source>Default font</source>
         <translation>ነባር ፊደል</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="797"/>
+        <location filename="../prefinterface.cpp" line="804"/>
         <source>You can change here the application&apos;s font.</source>
         <translation>እርስዎ እዚህ ቋንቋ መቀየር ይችላሉ የ መተግባሪያውን ፊደል</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="799"/>
+        <location filename="../prefinterface.cpp" line="806"/>
         <source>Use the system native file dialog</source>
         <translation>የ ስርአት ቀዳሚ ፋይል ንግግር ይጠቀሙ</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="800"/>
+        <location filename="../prefinterface.cpp" line="807"/>
         <source>When this option is enabled, SMPlayer will try to use the system native file dialog. Otherwise it will use the internal one.</source>
         <translation>ይህን ምርጫ ካስቻሉ SMPlayer የ ስርአት ቀዳሚ ፋይል ንግግር ይጠቀማል:   ያለ በለዚያ የ ውስጡን ይጠቀማል</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="802"/>
+        <location filename="../prefinterface.cpp" line="809"/>
         <source>Seeking</source>
         <translation>በ መፈለግ ላይ</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="804"/>
+        <location filename="../prefinterface.cpp" line="811"/>
         <source>Short jump</source>
         <translation>በ አጭር መዝለያ</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="805"/>
-        <location filename="../prefinterface.cpp" line="809"/>
-        <location filename="../prefinterface.cpp" line="813"/>
+        <location filename="../prefinterface.cpp" line="812"/>
+        <location filename="../prefinterface.cpp" line="816"/>
+        <location filename="../prefinterface.cpp" line="820"/>
         <source>Select the time that should be go forward or backward when you choose the %1 action.</source>
         <translation>ይምረጡ ሰአት እርስዎ መሄድ የሚፈልጉበትን ወደ ፊት ወይንም ወደ ኋላ እርስዎ በሚመርጡ ጊዜ የ %1 ተግባር ይፈጸማል.</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="806"/>
+        <location filename="../prefinterface.cpp" line="813"/>
         <source>short jump</source>
         <translation>በ አጭር መዝለያ</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="808"/>
+        <location filename="../prefinterface.cpp" line="815"/>
         <source>Medium jump</source>
         <translation>በ መካከለኛ መዝለያ</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="810"/>
+        <location filename="../prefinterface.cpp" line="817"/>
         <source>medium jump</source>
         <translation>በ መካከለኛ መዝለያ</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="812"/>
+        <location filename="../prefinterface.cpp" line="819"/>
         <source>Long jump</source>
         <translation>በ ረጅም መዝለያ</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="814"/>
+        <location filename="../prefinterface.cpp" line="821"/>
         <source>long jump</source>
         <translation>በ ረጅም መዝለያ</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="816"/>
+        <location filename="../prefinterface.cpp" line="823"/>
         <source>Mouse wheel jump</source>
         <translation>በ አይጥ ጎማ መዝለያ</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="817"/>
+        <location filename="../prefinterface.cpp" line="824"/>
         <source>Select the time that should be go forward or backward when you move the mouse wheel.</source>
         <translation>ይምረጡ ሰአት እርስዎ መሄድ የሚፈልጉበትን ወደ ፊት ወይንም ወደ ኋላ እርስዎ የ አይጥ ቁልፍ በሚያንቀሳቅሱ ጊዜ</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="820"/>
+        <location filename="../prefinterface.cpp" line="827"/>
         <source>Behaviour of time slider</source>
         <translation>የ ሰአት ተንሸራታች ባህሪ</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="821"/>
+        <location filename="../prefinterface.cpp" line="828"/>
         <source>Select what to do when dragging the time slider.</source>
         <translation>ይምረጡ የ ሰአት ተንሸራታች በሚጎተት ጊዜ ምን እንደሚሆን</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="833"/>
+        <location filename="../prefinterface.cpp" line="840"/>
         <source>Note: this option only works when using mpv as multimedia engine.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="835"/>
+        <location filename="../prefinterface.cpp" line="842"/>
         <source>Show thumbnail preview on hover</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="836"/>
+        <location filename="../prefinterface.cpp" line="843"/>
         <source>Shows a thumbnail of the video when hovering the mouse over the seek bar. Only available for local files, not for streams.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="840"/>
+        <location filename="../prefinterface.cpp" line="847"/>
         <source>Pressing the stop button once resets the time position</source>
         <translation>የ ማስቆሚያ ቁልፍ መጫ&amp;ን አንድ ጊዜ የ ጊዜ ቦታን እንደ ነበር ይመልሳል</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="871"/>
+        <location filename="../prefinterface.cpp" line="878"/>
         <source>Show only when moving the mouse to the bottom of the screen</source>
         <translation>የ አይጥ መጠቆሚያውን በ መመልከቻው በ ታች ሲንቀሳቀስ ብቻ ማሳያ</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="872"/>
+        <location filename="../prefinterface.cpp" line="879"/>
         <source>If this option is checked, the floating control will only be displayed when the mouse is moved to the bottom of the screen. Otherwise the control will appear whenever the mouse is moved, no matter its position.</source>
         <translation>ይህ ምርጫ ምልክት ከ ተደረገበት: የ ተንሳፋፊ መቆጣጠሪያ የሚታየው የ አይጥ ቁልፍ ሲንቀሳቀስ ብቻ ነው በ መመልከቻው በ ታች በኩል: ያለ በለዚያ መቆጣጠሪያው ይታያል የ አይጥ ቁልፍ በሚንቀሳቀስ ጊዜ: በማንኛውም ቦታ</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="877"/>
+        <location filename="../prefinterface.cpp" line="884"/>
         <source>If this option is enabled, the floating control will appear in compact mode too.</source>
         <translation>ይህ ምርጫ ከ ተመረጠ: የሚቀጥለው መቆጣጠሪያ ይታያል በ አነስተኛ ዘዴ ውስጥ</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="879"/>
+        <location filename="../prefinterface.cpp" line="886"/>
         <source>This option only works with the basic GUI.</source>
         <translation>ምርጫው የሚሰራው ለ መሰረታዊ GUI ነው</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="880"/>
+        <location filename="../prefinterface.cpp" line="887"/>
         <source>&lt;b&gt;Warning:&lt;/b&gt; the floating control has not been designed for compact mode and it might not work properly.</source>
         <translation>&lt;b&gt;ማስጠንቀቂያ:&lt;/b&gt; ተንሳፋፊ መቆጣጠሪያ አልተፈጠረም ለ አነስተኛ ዘዴ እና በ ትክክል ላይሰራ ይችላል</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="883"/>
+        <location filename="../prefinterface.cpp" line="890"/>
         <source>Time to hide the control</source>
         <translation>መቆጣጠሪያው የሚደበቅበት ጊዜ</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="884"/>
+        <location filename="../prefinterface.cpp" line="891"/>
         <source>Sets the time (in milliseconds) to hide the control after the mouse went away from the control.</source>
         <translation>ጊዜ ማሰናጃ (በ ሚሊ ሰከንዶች) መቆጣጠሪያውን ለ መደበቅ የ አይጥ መጠቆሚያ ከ መቆጣጠሪያው ላይ ከሄደ በኋላ</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="893"/>
+        <location filename="../prefinterface.cpp" line="900"/>
         <source>Max. URLs</source>
         <translation>ከፍተኛው URLs</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="894"/>
+        <location filename="../prefinterface.cpp" line="901"/>
         <source>Select the maximum number of items that the &lt;b&gt;Open-&gt;URL&lt;/b&gt; dialog will remember. Set it to 0 if you don&apos;t want any URL to be stored.</source>
         <translation>ይምረጡ ከፍተኛ ቁጥር እቃዎች ለ &lt;b&gt;መክፈቻ-&gt;URL&lt;/b&gt; ንግግር ያስታውሳል: ወደ 0 ያሰናዱ እርስዎ ካልፈለጉ ማንኛውንም URL እንዲቀመጥ</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="898"/>
+        <location filename="../prefinterface.cpp" line="905"/>
         <source>Remember last directory</source>
         <translation>የ መጨረሻውን ዳይሬክቶሪ ያስታውሳል</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="899"/>
+        <location filename="../prefinterface.cpp" line="906"/>
         <source>If this option is checked, SMPlayer will remember the last folder you use to open a file.</source>
         <translation>ይህ ምርጫ ከ ተመረጠ: SMPlayer ያስታውሳል የ መጨረሻ ፎልደር እርስዎ የ ተጠቀሙትን ፋይል ለ መክፈት</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="551"/>
-        <location filename="../prefinterface.cpp" line="824"/>
+        <location filename="../prefinterface.cpp" line="831"/>
         <source>Seeking method</source>
         <translation>ዘዴ በ መፈለግ ላይ</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="825"/>
+        <location filename="../prefinterface.cpp" line="832"/>
         <source>Sets the method to be used when seeking with the slider. Absolute seeking may be a little bit more accurate, while relative seeking may work better with files with a wrong length.</source>
         <translation>የሚጠቀሙበትን ዘዴ ማሰናጃ በ ተንሸራታች በሚፈልጉ ጊዜ: ፍጹም መፈለጊያ በጣም ትክክለኛ ነው: አንፃራዊ መፈለጊያ መፈለጊያ ግን የተሻለ ይሰራል የ ተሳሳተ የ ፋይል እርዝመት ላላቸው</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="841"/>
+        <location filename="../prefinterface.cpp" line="848"/>
         <source>By default when the stop button is pressed the time position is remembered so if you press play button the media will resume at the same point. You need to press the stop button twice to reset the time position, but if this option is checked the time position will be set to 0 with only one press of the stop button.</source>
         <translation>በ ነባር የ ማስቆሚያ ቁልፍ ሲጫኑ የ ሰአት ቦታን ያስታውሳል: ስለዚህ እርስዎ ማጫወቻ ቁልፍን ሲጫኑ ከ ነበረበት ቦታ ጀምሮ ይጫወታል: እርስዎ ሁለት ጊዜ መጫን አለብዎት ማስቆሚያውን ሰአቱን እንደገና ለማስጀመር: ነገር ግን እዚህ ምርጫ ላይ ምልክት ከ ተደረገ የ ሰአት ቦታ ይሰናዳል ወደ 0 አንድ ጊዜ የማስቆሚያ ቁልፍ ሲጫኑ</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="848"/>
+        <location filename="../prefinterface.cpp" line="855"/>
         <source>Instances</source>
         <translation>ሁኔታው</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="851"/>
+        <location filename="../prefinterface.cpp" line="858"/>
         <source>Use only one running instance of SMPlayer</source>
         <translation>አንድ ብቻ የሚሄድ ሁኔታ ይጠቀሙ ለ SMPlayer</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="852"/>
+        <location filename="../prefinterface.cpp" line="859"/>
         <source>Check this option if you want to use an already running instance of SMPlayer when opening other files.</source>
         <translation>ይህን ምርጫ ይምረጡ: እርስዎ ከ ፈለጉ መጠቀም ሁሉንም የሚሄዱ ሁኔታዎች በ SMPlayer ሌሎች ፋይሎች በሚከፈቱ ጊዜ</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="241"/>
+        <location filename="../prefinterface.cpp" line="248"/>
         <source>Mini GUI</source>
         <translation>አነስተኛ GUI</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="767"/>
+        <location filename="../prefinterface.cpp" line="774"/>
         <source>GUI</source>
         <translation>GUI</translation>
     </message>
@@ -8267,42 +8267,42 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
         <translation>&amp;GUI</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="856"/>
+        <location filename="../prefinterface.cpp" line="863"/>
         <source>Floating control</source>
         <translation>ተንሳፋፊ መቆጣጠሪያ</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="858"/>
+        <location filename="../prefinterface.cpp" line="865"/>
         <source>Animated</source>
         <translation>እንቅስቃሴ</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="859"/>
+        <location filename="../prefinterface.cpp" line="866"/>
         <source>If this option is enabled, the floating control will appear with an animation.</source>
         <translation>ይህ ምርጫ ከ ተመረጠ: የሚቀጥለው መቆጣጠሪያ ይታያል በ እንቅስቃሴ ውስጥ</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="862"/>
+        <location filename="../prefinterface.cpp" line="869"/>
         <source>Width</source>
         <translation>ስፋት</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="863"/>
+        <location filename="../prefinterface.cpp" line="870"/>
         <source>Specifies the width of the control (as a percentage).</source>
         <translation>የ መቆጣጠሪያ ስፋት መወሰኛ (እንደ ፐርሰንት).</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="865"/>
+        <location filename="../prefinterface.cpp" line="872"/>
         <source>Margin</source>
         <translation>መስመር</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="866"/>
+        <location filename="../prefinterface.cpp" line="873"/>
         <source>This option sets the number of pixels that the floating control will be away from the bottom of the screen. Useful when the screen is a TV, as the overscan might prevent the control to be visible.</source>
         <translation>ይህ ምርጫ የሚያሰናዳው የ ተንሳፋፊ መቆጣጠሪያ ፒክስል ቁጥር ከ መመልከቻው በ ታች በኩል በምን ያህል እንደሚሆን ነው:  ጠቃሚነቱ ለ ቲቪ መመልከቻ ነው: በሚያስስ ጊዜ መቆጣጠሪያው እንዲታይ</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="876"/>
+        <location filename="../prefinterface.cpp" line="883"/>
         <source>Display in compact mode too</source>
         <translation>በ አነስተኛ ዘዴ ውስጥ ማሳያ</translation>
     </message>
@@ -8339,17 +8339,17 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
         <translation>በ አነስተኛ ዘዴ ውስጥ ማሳያ</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="244"/>
+        <location filename="../prefinterface.cpp" line="251"/>
         <source>Mpc GUI</source>
         <translation>Mpc GUI</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="761"/>
+        <location filename="../prefinterface.cpp" line="768"/>
         <source>Hide video window when playing audio files</source>
         <translation>የ ቪዲዮ መስኮት መደበቂያ የ ድምፅ ፋይሎች በሚጫወት ጊዜ</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="762"/>
+        <location filename="../prefinterface.cpp" line="769"/>
         <source>If this option is enabled the video window will be hidden when playing audio files.</source>
         <translation>ይህን ምርጫ ካስቻሉ የ ቪዲዮ መስኮት ይደበቃል የ ድምፅ ፋይል በሚጫወት ጊዜ</translation>
     </message>
@@ -8359,12 +8359,12 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
         <translation>የ ቪዲዮ መስኮት &amp;መደበቂያ የ ድምፅ ፋይሎች በሚጫወት ጊዜ</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="830"/>
+        <location filename="../prefinterface.cpp" line="837"/>
         <source>Precise seeking</source>
         <translation>በ ትክክል መፈለጊያ</translation>
     </message>
     <message>
-        <location filename="../prefinterface.cpp" line="831"/>
+        <location filename="../prefinterface.cpp" line="838"/>
         <source>If this option is enabled, seeks are more accurate but they can be a little bit slower. May not work with some video formats.</source>
         <translation>ይህን ምርጫ ካስቻሉ: መፈለጊያ በጣም ትክክል ይሆናል ነገር ግን ትንሽ ዝግተኛ ይሆናል: ከ አንዳንድ የ ቪዲዮ አቀራረቦች ጋር ላይሰራ ይችላል</translation>
     </message>
@@ -8834,8 +8834,8 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
 <context>
     <name>PrefPerformance</name>
     <message>
-        <location filename="../prefperformance.cpp" line="95"/>
-        <location filename="../prefperformance.cpp" line="312"/>
+        <location filename="../prefperformance.cpp" line="102"/>
+        <location filename="../prefperformance.cpp" line="319"/>
         <source>Performance</source>
         <translation>አፈጻጸም</translation>
     </message>
@@ -8846,7 +8846,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     </message>
     <message>
         <location filename="../prefperformance.ui" line="33"/>
-        <location filename="../prefperformance.cpp" line="316"/>
+        <location filename="../prefperformance.cpp" line="323"/>
         <source>Priority</source>
         <translation>ቅድሚያ</translation>
     </message>
@@ -8911,22 +8911,22 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
         <translation>በ ዝግተኛ መገናኛዎች ውስጥ ማጠራቀሚያውን ማሰናዳት አፈጻጸሙን ያሻሽለዋል</translation>
     </message>
     <message>
-        <location filename="../prefperformance.cpp" line="322"/>
+        <location filename="../prefperformance.cpp" line="329"/>
         <source>Allow frame drop</source>
         <translation>ክፈፍ መጣያ ማስቻያ</translation>
     </message>
     <message>
-        <location filename="../prefperformance.cpp" line="323"/>
+        <location filename="../prefperformance.cpp" line="330"/>
         <source>Skip displaying some frames to maintain A/V sync on slow systems.</source>
         <translation>አንዳንድ ክፈፎችን ለ መጠገን የሚታየውን የ A/V ማስማሚያ በ ዝግተኛ ስርአቶች ላይ መዝለያ</translation>
     </message>
     <message>
-        <location filename="../prefperformance.cpp" line="325"/>
+        <location filename="../prefperformance.cpp" line="332"/>
         <source>Allow hard frame drop</source>
         <translation>ጠንካራ ክፈፍ መጣያ ማስቻያ</translation>
     </message>
     <message>
-        <location filename="../prefperformance.cpp" line="326"/>
+        <location filename="../prefperformance.cpp" line="333"/>
         <source>More intense frame dropping (breaks decoding). Leads to image distortion!</source>
         <translation>ተጨማሪ ክፈፍ መጣል (decoding ይሰብራል) እና የ ምስል መጣመም ያስከትላል</translation>
     </message>
@@ -8956,22 +8956,22 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
         <translation>በፍጥነት በ ዲቪዲ ውስጥ ምእራፍ &amp;መፈለጊያ</translation>
     </message>
     <message>
-        <location filename="../prefperformance.cpp" line="376"/>
+        <location filename="../prefperformance.cpp" line="383"/>
         <source>Fast audio track switching</source>
         <translation>በፍጥነት የ ድምፅ ተረኛ መቀየሪያ</translation>
     </message>
     <message>
-        <location filename="../prefperformance.cpp" line="387"/>
+        <location filename="../prefperformance.cpp" line="394"/>
         <source>Fast seek to chapters in dvds</source>
         <translation>በፍጥነት በ ዲቪዲ ውስጥ ምእራፍ መፈለጊያ</translation>
     </message>
     <message>
-        <location filename="../prefperformance.cpp" line="388"/>
+        <location filename="../prefperformance.cpp" line="395"/>
         <source>If checked, it will try the fastest method to seek to chapters but it might not work with some discs.</source>
         <translation>ምልክት ከ ተደረገበት: ምእራፎችን በፍጥነት ለማግኘት ይሞክራል ነገር ግን በ አንዳንድ ዲስኮች በ ትክክል ላይሰሩ ይችላሉ</translation>
     </message>
     <message>
-        <location filename="../prefperformance.cpp" line="354"/>
+        <location filename="../prefperformance.cpp" line="361"/>
         <source>Skip loop filter</source>
         <translation>የ ዙር ማጣሪያ መዝለያ</translation>
     </message>
@@ -8981,37 +8981,37 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
         <translation>H.264</translation>
     </message>
     <message>
-        <location filename="../prefperformance.cpp" line="377"/>
+        <location filename="../prefperformance.cpp" line="384"/>
         <source>Possible values:&lt;br&gt; &lt;b&gt;Yes&lt;/b&gt;: it will try the fastest method to switch the audio track (it might not work with some formats).&lt;br&gt; &lt;b&gt;No&lt;/b&gt;: the MPlayer process will be restarted whenever you change the audio track.&lt;br&gt; &lt;b&gt;Auto&lt;/b&gt;: SMPlayer will decide what to do according to the MPlayer version.</source>
         <translation>የሚቻሉ ዋጋዎች:&lt;br&gt; &lt;b&gt;አዎ&lt;/b&gt;:ፈጣኑን ዘዴ ይሞክራል ለ መቀየር የ ድምፅ ተረኛ (ለ አንዳንድ አቀራረቦች ላይሰራ ይችላል).&lt;br&gt; &lt;b&gt;አይ&lt;/b&gt;: የ MPlayer ሂደት እንደገና ይጀምራል እርስዎ የ ድምፅ ተረኛ ሲቀይሩ &lt;br&gt; &lt;b&gt;በራሱ&lt;/b&gt;: SMPlayer ራሱ ይወስናል እንደ የ  MPlayer እትም አይነት</translation>
     </message>
     <message>
-        <location filename="../prefperformance.cpp" line="397"/>
+        <location filename="../prefperformance.cpp" line="404"/>
         <source>Cache for files</source>
         <translation>የ ፋይሎች ማጠራቀሚያ</translation>
     </message>
     <message>
-        <location filename="../prefperformance.cpp" line="398"/>
+        <location filename="../prefperformance.cpp" line="405"/>
         <source>This option specifies how much memory (in kBytes) to use when precaching a file.</source>
         <translation>ይህ ምርጫ የሚወስነው ምን ያህል ማስታወሻ እንደሚጠቀም ነው (በ ኪባይት) ፋይል በሚያወርድ ጊዜ</translation>
     </message>
     <message>
-        <location filename="../prefperformance.cpp" line="401"/>
+        <location filename="../prefperformance.cpp" line="408"/>
         <source>Cache for streams</source>
         <translation>የ ማስተላለፊያ ማጠራቀሚያ:</translation>
     </message>
     <message>
-        <location filename="../prefperformance.cpp" line="402"/>
+        <location filename="../prefperformance.cpp" line="409"/>
         <source>This option specifies how much memory (in kBytes) to use when precaching a URL.</source>
         <translation>ይህ ምርጫ የሚወስነው ምን ያህል ማስታወሻ (በ ኪባይት) እንደሚጠቀም ነው ዳታ በሚያወርድ ጊዜ ከ URL.</translation>
     </message>
     <message>
-        <location filename="../prefperformance.cpp" line="405"/>
+        <location filename="../prefperformance.cpp" line="412"/>
         <source>Cache for DVDs</source>
         <translation>የ ዲቪዲ ማጠራቀሚያ:</translation>
     </message>
     <message>
-        <location filename="../prefperformance.cpp" line="406"/>
+        <location filename="../prefperformance.cpp" line="413"/>
         <source>This option specifies how much memory (in kBytes) to use when precaching a DVD.&lt;br&gt;&lt;b&gt;Warning:&lt;/b&gt; Seeking might not work properly (including chapter switching) when using a cache for DVDs.</source>
         <translation>ይህ ምርጫ የሚወስነው ምን ያህል ማስታወሻ (በ ኪባይት) እንደሚጠቀም ነው ዳታ በሚያወርድ ጊዜ ለ ዲቪዲ &lt;br&gt;&lt;b&gt;ማስጠንቀቂያ:&lt;/b&gt; መፈለግ በ ትክክል ላይሰራ ይችላል:  (ምእራፍ መቀየሪያ) በሚጠቀሙ ጊዜ የ ዲቪዲ ማጠራቀሚያ</translation>
     </message>
@@ -9041,17 +9041,17 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
         <translation>የ &amp;ማስተላለፊያ ማጠራቀሚያ:</translation>
     </message>
     <message>
-        <location filename="../prefperformance.cpp" line="110"/>
+        <location filename="../prefperformance.cpp" line="117"/>
         <source>Enabled</source>
         <translation>አስችለዋል</translation>
     </message>
     <message>
-        <location filename="../prefperformance.cpp" line="111"/>
+        <location filename="../prefperformance.cpp" line="118"/>
         <source>Skip (always)</source>
         <translation>መዝለያ (ሁል ጊዜ)</translation>
     </message>
     <message>
-        <location filename="../prefperformance.cpp" line="112"/>
+        <location filename="../prefperformance.cpp" line="119"/>
         <source>Skip only on HD videos</source>
         <translation>የ HD ቪዲዮዎች ብቻ መዝለያ</translation>
     </message>
@@ -9061,128 +9061,128 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
         <translation>የ ዙር &amp;ማጣሪያ</translation>
     </message>
     <message>
-        <location filename="../prefperformance.cpp" line="355"/>
+        <location filename="../prefperformance.cpp" line="362"/>
         <source>This option allows to skips the loop filter (AKA deblocking) during H.264 decoding. Since the filtered frame is supposed to be used as reference for decoding dependent frames this has a worse effect on quality than not doing deblocking on e.g. MPEG-2 video. But at least for high bitrate HDTV this provides a big speedup with no visible quality loss.</source>
         <translation>ይህ ምርጫ የሚያስችለው የ ዙር ማጣሪያ መዝለል ነው (deblocking የሚባለውን) በ H.264 decoding. ጊዜ: የ ማጣሪያ ክፈፍ መጠቀም ስላለበት እንደ ማመሳከሪያ ለ decoding ጥገኛ ለሆኑ ክፈፎች ይህ መጥፎ ተፅእኖ አለው በ ጥራት ላይ ከ deblocking ይልቅ በ ለምሳሌ: MPEG-2 ቪዲቶ: ነገር ግን ቢያንስ ከፍተኛ bitrate HDTV አለው አለዚህ በጣም ፈጣን ነው: ምንም የ ቪዲዮ ጥራት ሳይጎድል</translation>
     </message>
     <message>
-        <location filename="../prefperformance.cpp" line="33"/>
+        <location filename="../prefperformance.cpp" line="36"/>
         <source>None</source>
         <translation>ምንም</translation>
     </message>
     <message>
-        <location filename="../prefperformance.cpp" line="34"/>
+        <location filename="../prefperformance.cpp" line="37"/>
         <source>Auto (safe)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../prefperformance.cpp" line="35"/>
-        <location filename="../prefperformance.cpp" line="394"/>
+        <location filename="../prefperformance.cpp" line="38"/>
+        <location filename="../prefperformance.cpp" line="401"/>
         <source>Auto</source>
         <translation>በራሱ</translation>
     </message>
     <message>
-        <location filename="../prefperformance.cpp" line="317"/>
+        <location filename="../prefperformance.cpp" line="324"/>
         <source>Set process priority for %1 according to the predefined priorities available under Windows.&lt;br&gt;&lt;b&gt;Warning:&lt;/b&gt; Using realtime priority can cause system lockup.</source>
         <translation>ቅድሚያ ማሰናጃ ለ ሂደቶች ለ %1 በ ቅድሚያ ለ ተገለጸው ቅድሚያ ዝግጁ ለ ሆነው በ መስኮት ውስጥ: &lt;br&gt;&lt;b&gt;ማስጠንቀቂያ:&lt;/b&gt; በ ቀጥታ የሚተላለፍ ቅድሚያን መጠቀም ስርአቱን ሊያደነዝዘው ይችላል</translation>
     </message>
     <message>
-        <location filename="../prefperformance.cpp" line="333"/>
+        <location filename="../prefperformance.cpp" line="340"/>
         <source>Hardware decoding</source>
         <translation>ጠንካራ አካል decoding</translation>
     </message>
     <message>
-        <location filename="../prefperformance.cpp" line="334"/>
+        <location filename="../prefperformance.cpp" line="341"/>
         <source>Sets the hardware video decoding API. If hardware decoding is not possible, software decoding will be used instead.</source>
         <translation>የ ጠንካራ አካል ቪዲዮ decoding API.ማሰናጃ: የ ጠንካራ አካል decoding የማይቻል ከሆነ የ ሶፍትዌር decoding በምትኩ ይጠቀማል</translation>
     </message>
     <message>
-        <location filename="../prefperformance.cpp" line="336"/>
+        <location filename="../prefperformance.cpp" line="343"/>
         <source>Available options:</source>
         <translation>ዝግጁ ምርጫዎች:</translation>
     </message>
     <message>
-        <location filename="../prefperformance.cpp" line="338"/>
+        <location filename="../prefperformance.cpp" line="345"/>
         <source>None: only software decoding will be used.</source>
         <translation>ምንም: የ ሶፍትዌር decoding ብቻ ይጠቀማል</translation>
     </message>
     <message>
-        <location filename="../prefperformance.cpp" line="339"/>
+        <location filename="../prefperformance.cpp" line="346"/>
         <source>Auto: it tries to automatically enable hardware decoding using the first available method.</source>
         <translation>በራሱ: ራሱ በራሱ ለ ማስቻል ይሞክራል የ ጠንካራ አክል decoding ዝግጁ የሆነውን የ መጀመሪያውን በ መጠቀም</translation>
     </message>
     <message>
-        <location filename="../prefperformance.cpp" line="341"/>
+        <location filename="../prefperformance.cpp" line="348"/>
         <source>vdpau: for the vdpau and opengl video outputs.</source>
         <translation>vdpau: for the vdpau and opengl video outputs.</translation>
     </message>
     <message>
-        <location filename="../prefperformance.cpp" line="342"/>
+        <location filename="../prefperformance.cpp" line="349"/>
         <source>vaapi: for the opengl and vaapi video outputs. For Intel GPUs only.</source>
         <translation>vaapi: for the opengl and vaapi video outputs. For Intel GPUs only.</translation>
     </message>
     <message>
-        <location filename="../prefperformance.cpp" line="343"/>
+        <location filename="../prefperformance.cpp" line="350"/>
         <source>vaapi-copy: it copies video back into system RAM. For Intel GPUs only.</source>
         <translation>vaapi-copy: it copies video back into system RAM. For Intel GPUs only.</translation>
     </message>
     <message>
-        <location filename="../prefperformance.cpp" line="346"/>
+        <location filename="../prefperformance.cpp" line="353"/>
         <source>dxva2-copy: it copies video back to system RAM. Experimental.</source>
         <translation>dxva2-copy: iመልሶ ቪዲዮ ኮፒ ያደርጋል ወደ RAM. ለሙከራ</translation>
     </message>
     <message>
-        <location filename="../prefperformance.cpp" line="350"/>
+        <location filename="../prefperformance.cpp" line="357"/>
         <source>This option only works with mpv.</source>
         <translation>ምርጫው የሚሰራው ለ mpv. ብቻ ነው</translation>
     </message>
     <message>
-        <location filename="../prefperformance.cpp" line="362"/>
+        <location filename="../prefperformance.cpp" line="369"/>
         <source>Possible values:</source>
         <translation>የሚቻሉ ዋጋዎች:</translation>
     </message>
     <message>
-        <location filename="../prefperformance.cpp" line="363"/>
+        <location filename="../prefperformance.cpp" line="370"/>
         <source>&lt;b&gt;Enabled&lt;/b&gt;: the loop filter is not skipped</source>
         <translation>&lt;b&gt;ያስቻሉት&lt;/b&gt;: የ ዙር ማጣሪያ መዝለል አልቻለም</translation>
     </message>
     <message>
-        <location filename="../prefperformance.cpp" line="364"/>
+        <location filename="../prefperformance.cpp" line="371"/>
         <source>&lt;b&gt;Skip (always)&lt;/b&gt;: the loop filter is skipped no matter the resolution of the video</source>
         <translation>&lt;b&gt;መዝለያ (always)&lt;/b&gt;: የ ዙር ማጣሪያ መዝለያ ምንም ቢሆን  የ ቪዲዮው ሪዞሊሽን</translation>
     </message>
     <message>
-        <location filename="../prefperformance.cpp" line="366"/>
+        <location filename="../prefperformance.cpp" line="373"/>
         <source>&lt;b&gt;Skip only on HD videos&lt;/b&gt;: the loop filter will be skipped only on videos which height is %1 or greater.</source>
         <translation>&lt;b&gt;መዝለያ የ HD ቪዲዮ ብቻ&lt;/b&gt;: የ ዙር ማጣሪያ ይዘለላል በ ቪዲዮ ላይ ብቻ እርዝመቱ %1 ወይንም የሚበልጥ ከሆነ</translation>
     </message>
     <message>
-        <location filename="../prefperformance.cpp" line="371"/>
+        <location filename="../prefperformance.cpp" line="378"/>
         <source>Try to use the non-free CoreAVC codec when no other codec is specified and a non-VDPAU video output is selected.</source>
         <translation>ለ መጠቀም ይሞክሩ ምንም-ነፃ ያልሆነ CoreAVC codec ሌላ ምንም codec ካልተገለጸ እና የ non-VDPAU ቪዲዮ ውጤት ከ ተመረጠ</translation>
     </message>
     <message>
-        <location filename="../prefperformance.cpp" line="373"/>
+        <location filename="../prefperformance.cpp" line="380"/>
         <source>Requires a %1 build with CoreAVC support.</source>
         <translation>ይፈልጋል %1 የ ተገነባ በ CoreAVC ድጋፍ.</translation>
     </message>
     <message>
-        <location filename="../prefperformance.cpp" line="392"/>
+        <location filename="../prefperformance.cpp" line="399"/>
         <source>Cache</source>
         <translation>ማጠራቀሚያ</translation>
     </message>
     <message>
-        <location filename="../prefperformance.cpp" line="395"/>
+        <location filename="../prefperformance.cpp" line="402"/>
         <source>Usually this option will enable the cache when it&apos;s necessary.</source>
         <translation>ብዙ ጊዜ ይህ ምርጫ የሚያስችለው ማጠራቀም ነው በሚያስፈልግ ጊዜ</translation>
     </message>
     <message>
-        <location filename="../prefperformance.cpp" line="410"/>
+        <location filename="../prefperformance.cpp" line="417"/>
         <source>Cache for audio CDs</source>
         <translation>ለ ድምፅ ሲዲ ማጠራቀሚያ:</translation>
     </message>
     <message>
-        <location filename="../prefperformance.cpp" line="411"/>
+        <location filename="../prefperformance.cpp" line="418"/>
         <source>This option specifies how much memory (in kBytes) to use when precaching an audio CD.</source>
         <translation>ይህ ምርጫ የሚወስነው ምን ያህል ማስታወሻ እንደሚጠቀሙ ነው (በ ኪባይት) የ ድምፅ ሲዲ በሚያወርዱ ጊዜ</translation>
     </message>
@@ -9192,12 +9192,12 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
         <translation>ለ ድምፅ ሲዲ ማጠራቀሚያ:</translation>
     </message>
     <message>
-        <location filename="../prefperformance.cpp" line="414"/>
+        <location filename="../prefperformance.cpp" line="421"/>
         <source>Cache for VCDs</source>
         <translation>ለ VCDs ማጠራቀሚያ:</translation>
     </message>
     <message>
-        <location filename="../prefperformance.cpp" line="415"/>
+        <location filename="../prefperformance.cpp" line="422"/>
         <source>This option specifies how much memory (in kBytes) to use when precaching a VCD.</source>
         <translation>ይህ ምርጫ የሚወስነው ምን ያህል ማስታወሻ እንደሚጠቀሙ ነው (በ ኪባይት) የ VCD በሚያወርዱ ጊዜ</translation>
     </message>
@@ -9207,12 +9207,12 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
         <translation>ለ &amp;VCDs ማጠራቀሚያ:</translation>
     </message>
     <message>
-        <location filename="../prefperformance.cpp" line="329"/>
+        <location filename="../prefperformance.cpp" line="336"/>
         <source>Threads for decoding</source>
         <translation>Threads for decoding</translation>
     </message>
     <message>
-        <location filename="../prefperformance.cpp" line="330"/>
+        <location filename="../prefperformance.cpp" line="337"/>
         <source>Sets the number of threads to use for decoding. Only for MPEG-1/2 and H.264</source>
         <translation>ለ decoding የሚጠቀሙትን ቁጥር ማሰናጃ: ይህ ብቻ ነው ለ MPEG-1/2 እና H.264</translation>
     </message>
@@ -9222,7 +9222,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
         <translation>&amp;Threads for decoding (MPEG-1/2 and H.264 only):</translation>
     </message>
     <message>
-        <location filename="../prefperformance.cpp" line="370"/>
+        <location filename="../prefperformance.cpp" line="377"/>
         <source>Use CoreAVC if no other codec specified</source>
         <translation>Use CoreAVC if no other codec specified</translation>
     </message>
@@ -9533,8 +9533,8 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
 <context>
     <name>PrefSubtitles</name>
     <message>
-        <location filename="../prefsubtitles.cpp" line="61"/>
-        <location filename="../prefsubtitles.cpp" line="400"/>
+        <location filename="../prefsubtitles.cpp" line="63"/>
+        <location filename="../prefsubtitles.cpp" line="402"/>
         <source>Subtitles</source>
         <translation>ንዑስ አርእስት</translation>
     </message>
@@ -9545,7 +9545,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     </message>
     <message>
         <location filename="../prefsubtitles.ui" line="39"/>
-        <location filename="../prefsubtitles.cpp" line="402"/>
+        <location filename="../prefsubtitles.cpp" line="404"/>
         <source>Autoload</source>
         <translation>በራሱ መጫኛ</translation>
     </message>
@@ -9566,13 +9566,13 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     </message>
     <message>
         <location filename="../prefsubtitles.ui" line="368"/>
-        <location filename="../prefsubtitles.cpp" line="450"/>
-        <location filename="../prefsubtitles.cpp" line="469"/>
+        <location filename="../prefsubtitles.cpp" line="452"/>
+        <location filename="../prefsubtitles.cpp" line="471"/>
         <source>Font</source>
         <translation>ፋደል</translation>
     </message>
     <message>
-        <location filename="../prefsubtitles.cpp" line="472"/>
+        <location filename="../prefsubtitles.cpp" line="474"/>
         <source>Size</source>
         <translation>መጠን</translation>
     </message>
@@ -9607,67 +9607,67 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
         <translation>ንዑስ አርእስት በ መመልከቻው ፎቶ ላይ &amp;ማካተቻ</translation>
     </message>
     <message>
-        <location filename="../prefsubtitles.cpp" line="405"/>
+        <location filename="../prefsubtitles.cpp" line="407"/>
         <source>Select first available subtitle</source>
         <translation>ይምረጡ ዝግጁ የ መጀመሪያውን ንዑስ አርእስት</translation>
     </message>
     <message>
-        <location filename="../prefsubtitles.cpp" line="411"/>
+        <location filename="../prefsubtitles.cpp" line="413"/>
         <source>Default subtitle encoding</source>
         <translation>ነባር ንዑስ አርእስት encoding:</translation>
     </message>
     <message>
-        <location filename="../prefsubtitles.cpp" line="427"/>
+        <location filename="../prefsubtitles.cpp" line="429"/>
         <source>Include subtitles on screenshots</source>
         <translation>የ ንዑስ አርእስቶች ያካትታል በ መመልከቻ ፎቶ ማንሻ ላይ</translation>
     </message>
     <message>
-        <location filename="../prefsubtitles.cpp" line="481"/>
+        <location filename="../prefsubtitles.cpp" line="483"/>
         <source>Text color</source>
         <translation>የ ጽሁፍ ቀለም</translation>
     </message>
     <message>
-        <location filename="../prefsubtitles.cpp" line="482"/>
+        <location filename="../prefsubtitles.cpp" line="484"/>
         <source>Select the color for the text of the subtitles.</source>
         <translation>ይምረጡ ቀለም ለ ንዑስ አርእስቶች ጽሁፍ</translation>
     </message>
     <message>
-        <location filename="../prefsubtitles.cpp" line="484"/>
+        <location filename="../prefsubtitles.cpp" line="486"/>
         <source>Border color</source>
         <translation>የ ድንበር ቀለም</translation>
     </message>
     <message>
-        <location filename="../prefsubtitles.cpp" line="485"/>
+        <location filename="../prefsubtitles.cpp" line="487"/>
         <source>Select the color for the border of the subtitles.</source>
         <translation>ይምረጡ ቀለም ለ ንዑስ አርእስቶች ድንበር</translation>
     </message>
     <message>
-        <location filename="../prefsubtitles.cpp" line="403"/>
+        <location filename="../prefsubtitles.cpp" line="405"/>
         <source>Select the subtitle autoload method.</source>
         <translation>ይምረጡ የ ንዑስ አርእስት በራሱ መጫኛ ዘዴ</translation>
     </message>
     <message>
-        <location filename="../prefsubtitles.cpp" line="406"/>
+        <location filename="../prefsubtitles.cpp" line="408"/>
         <source>If there are one or more subtitle tracks available, one of them will be automatically selected, usually the first one, although if one of them matches the user&apos;s preferred language that one will be used instead.</source>
         <translation>አንድ ወይንም ተጨማሪ የ ንዑስ አርእስት ዝግጁ ከሆኑ: ራሱ በራሱ አንዱን መርጦ ያጫውታል: ብዙ ጊዜ የሚመረጠው የ መጀመሪያው ነው: ነገር ግን አንዱ ተጠቃሚው የመረጠውን ቋንቋ ከሆነ ይህን  ንዑስ አርእስት ይጠቀማል</translation>
     </message>
     <message>
-        <location filename="../prefsubtitles.cpp" line="412"/>
+        <location filename="../prefsubtitles.cpp" line="414"/>
         <source>Select the encoding which will be used for subtitle files by default.</source>
         <translation>ይምረጡ encoding የ ንዑስ አርእስት ፋይሎች የሚጠቀሙትን በ ነባር</translation>
     </message>
     <message>
-        <location filename="../prefsubtitles.cpp" line="415"/>
+        <location filename="../prefsubtitles.cpp" line="417"/>
         <source>Try to autodetect for this language</source>
         <translation>ይህን ቋንቋ በራሱ ፈልጎ ማግኛ</translation>
     </message>
     <message>
-        <location filename="../prefsubtitles.cpp" line="422"/>
+        <location filename="../prefsubtitles.cpp" line="424"/>
         <source>Subtitle language</source>
         <translation>የ ንዑስ አርእስት ቋንቋዎች</translation>
     </message>
     <message>
-        <location filename="../prefsubtitles.cpp" line="423"/>
+        <location filename="../prefsubtitles.cpp" line="425"/>
         <source>Select the language for which you want the encoding to be guessed automatically.</source>
         <translation>ይምረጡ ቋንቋ የ encoding ራሱ በራሱ የሚገምተውን </translation>
     </message>
@@ -9682,134 +9682,134 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
         <translation>ራ&amp;ሱ በራሱ ቋንቋ መፈለጊያ መሞከሪያ</translation>
     </message>
     <message>
-        <location filename="../prefsubtitles.cpp" line="511"/>
+        <location filename="../prefsubtitles.cpp" line="513"/>
         <source>Outline</source>
         <translation>ረቂቅ</translation>
     </message>
     <message>
-        <location filename="../prefsubtitles.cpp" line="470"/>
+        <location filename="../prefsubtitles.cpp" line="472"/>
         <source>Select the font for the subtitles.</source>
         <translation>ለ ንዑስ አርእስት ፊደል ይምረጡ</translation>
     </message>
     <message>
-        <location filename="../prefsubtitles.cpp" line="431"/>
+        <location filename="../prefsubtitles.cpp" line="433"/>
         <source>Use the ASS library</source>
         <translation>ይጠቀሙ የ ASS library</translation>
     </message>
     <message>
-        <location filename="../prefsubtitles.cpp" line="432"/>
+        <location filename="../prefsubtitles.cpp" line="434"/>
         <source>This option enables the ASS library, which allows to display subtitles with multiple colors, fonts...</source>
         <translation>ይህ ምርጫ የሚያስችለው የ ASS library, ለማሳየት የሚጠቀመውን ለ ንዑስ አርእስት በርካታ ቀለሞች እና ፊደሎች</translation>
     </message>
     <message>
-        <location filename="../prefsubtitles.cpp" line="442"/>
+        <location filename="../prefsubtitles.cpp" line="444"/>
         <source>Enable Windows fonts</source>
         <translation>
 
 </translation>
     </message>
     <message>
-        <location filename="../prefsubtitles.cpp" line="443"/>
+        <location filename="../prefsubtitles.cpp" line="445"/>
         <source>If this option is enabled the Windows system fonts will be available for subtitles. There&apos;s an inconvenience: a font cache have to be created which can take some time.</source>
         <translation>ይህን ምርጫ ካስቻሉ የ መስኮት ስርአት ፊደል ይጠቀማል ለ ንዑስ አርእስት: ነገር ግን የ ፊደል ማጠራቀሚያ መፈጠር አለበት: ይህ ትንሽ ጊዜ ይወስዳል</translation>
     </message>
     <message>
-        <location filename="../prefsubtitles.cpp" line="446"/>
+        <location filename="../prefsubtitles.cpp" line="448"/>
         <source>If this option is not checked then only a few fonts bundled with SMPlayer can be used, but this is faster.</source>
         <translation>ይህ ምርጫ ካልተመረጠ ጥቂት የ ፊደሎች ጥቅል ብቻ SMPlayer ይጠቀማል ነገር ግን ፋጣን ነው</translation>
     </message>
     <message>
-        <location filename="../prefsubtitles.cpp" line="473"/>
+        <location filename="../prefsubtitles.cpp" line="475"/>
         <source>The size in pixels.</source>
         <translation>መጠኑ በ ፒክስል</translation>
     </message>
     <message>
-        <location filename="../prefsubtitles.cpp" line="475"/>
+        <location filename="../prefsubtitles.cpp" line="477"/>
         <source>Bold</source>
         <translation>ማድመቂያ</translation>
     </message>
     <message>
-        <location filename="../prefsubtitles.cpp" line="476"/>
+        <location filename="../prefsubtitles.cpp" line="478"/>
         <source>If checked, the text will be displayed in &lt;b&gt;bold&lt;/b&gt;.</source>
         <translation>ምልክት ከ ተደረገበት ጽሁፉ የሚታየው &lt;b&gt;ደምቆ&lt;/b&gt;. ነው</translation>
     </message>
     <message>
-        <location filename="../prefsubtitles.cpp" line="478"/>
+        <location filename="../prefsubtitles.cpp" line="480"/>
         <source>Italic</source>
         <translation>ማዝመሚያ</translation>
     </message>
     <message>
-        <location filename="../prefsubtitles.cpp" line="479"/>
+        <location filename="../prefsubtitles.cpp" line="481"/>
         <source>If checked, the text will be displayed in &lt;i&gt;italic&lt;/i&gt;.</source>
         <translation>ምልክት ከ ተደረገበት ጽሁፉ የሚታየው በ &lt;b&gt;ማዝመሚያ&lt;/b&gt;. ነው</translation>
     </message>
     <message>
-        <location filename="../prefsubtitles.cpp" line="490"/>
+        <location filename="../prefsubtitles.cpp" line="492"/>
         <source>Left margin</source>
         <translation>የ ግራ መስመር</translation>
     </message>
     <message>
-        <location filename="../prefsubtitles.cpp" line="491"/>
+        <location filename="../prefsubtitles.cpp" line="493"/>
         <source>Specifies the left margin in pixels.</source>
         <translation>የ ግራ መስመር በ ፒክስል መወሰኛ</translation>
     </message>
     <message>
-        <location filename="../prefsubtitles.cpp" line="493"/>
+        <location filename="../prefsubtitles.cpp" line="495"/>
         <source>Right margin</source>
         <translation>የ ቀኝ መስመር</translation>
     </message>
     <message>
-        <location filename="../prefsubtitles.cpp" line="494"/>
+        <location filename="../prefsubtitles.cpp" line="496"/>
         <source>Specifies the right margin in pixels.</source>
         <translation>የ ቀኝ መስመር በ ፒክስል መወሰኛ</translation>
     </message>
     <message>
-        <location filename="../prefsubtitles.cpp" line="496"/>
+        <location filename="../prefsubtitles.cpp" line="498"/>
         <source>Vertical margin</source>
         <translation>የ ቁመት መስመር</translation>
     </message>
     <message>
-        <location filename="../prefsubtitles.cpp" line="497"/>
+        <location filename="../prefsubtitles.cpp" line="499"/>
         <source>Specifies the vertical margin in pixels.</source>
         <translation>የ ቁመት መስመር በ ፒክስል መወሰኛ</translation>
     </message>
     <message>
-        <location filename="../prefsubtitles.cpp" line="499"/>
+        <location filename="../prefsubtitles.cpp" line="501"/>
         <source>Horizontal alignment</source>
         <translation>የ አግድም መስመር</translation>
     </message>
     <message>
-        <location filename="../prefsubtitles.cpp" line="500"/>
+        <location filename="../prefsubtitles.cpp" line="502"/>
         <source>Specifies the horizontal alignment. Possible values are left, centered and right.</source>
         <translation>የ አግድም ማሰለፊያ መወሰኛ: የ ሚቻሉት ዋጋዎች በ ግራ: መሀከል: እና በ ቀኝ ነው</translation>
     </message>
     <message>
-        <location filename="../prefsubtitles.cpp" line="503"/>
+        <location filename="../prefsubtitles.cpp" line="505"/>
         <source>Vertical alignment</source>
         <translation>በ ቁመት ማሰለፊያ</translation>
     </message>
     <message>
-        <location filename="../prefsubtitles.cpp" line="504"/>
+        <location filename="../prefsubtitles.cpp" line="506"/>
         <source>Specifies the vertical alignment. Possible values: bottom, middle and top.</source>
         <translation>የ ቁመት ማሰለፊያ መወሰኛ: የሚቻሉ ዋጋዎች: መሀከል ላይ ከ ታች በኩል እና ከ ላይ በኩል</translation>
     </message>
     <message>
-        <location filename="../prefsubtitles.cpp" line="507"/>
+        <location filename="../prefsubtitles.cpp" line="509"/>
         <source>Border style</source>
         <translation>የ ድንበር ዘዴ</translation>
     </message>
     <message>
-        <location filename="../prefsubtitles.cpp" line="508"/>
+        <location filename="../prefsubtitles.cpp" line="510"/>
         <source>Specifies the border style. Possible values: outline and opaque box.</source>
         <translation>የ ድንበር ዘዴ መወሰኛ: የሚቻሉ ዋጋዎች: ረቂቅ እና በ ውስጡ የማያሳልፍ ሳጥን</translation>
     </message>
     <message>
-        <location filename="../prefsubtitles.cpp" line="515"/>
+        <location filename="../prefsubtitles.cpp" line="517"/>
         <source>Shadow</source>
         <translation>ጥላ</translation>
     </message>
     <message>
-        <location filename="../prefsubtitles.cpp" line="519"/>
+        <location filename="../prefsubtitles.cpp" line="521"/>
         <source>Apply style to ASS files too</source>
         <translation>መፈጸሚያ ዘዴ ለ ASS ፋይል </translation>
     </message>
@@ -9909,100 +9909,100 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
         <translation>ዘዴ ማስተካከ&amp;ያ ይጠቀሙ</translation>
     </message>
     <message>
-        <location filename="../prefsubtitles.cpp" line="466"/>
+        <location filename="../prefsubtitles.cpp" line="468"/>
         <source>The following options allows you to define the style to be used for non-styled subtitles (srt, sub...).</source>
         <translation>የሚቀጥሉት ምርጫዎች እርስዎን መግለጽ ያስችላል የሚጠቀሙትን ዘዴ ለ ምንም-ዘዴ ለሌላቸው ንዑስ አርእስት (srt, sub...).</translation>
     </message>
     <message>
-        <location filename="../prefsubtitles.cpp" line="106"/>
+        <location filename="../prefsubtitles.cpp" line="108"/>
         <source>Left</source>
         <comment>horizontal alignment</comment>
         <translation>በ ግራ</translation>
     </message>
     <message>
-        <location filename="../prefsubtitles.cpp" line="107"/>
+        <location filename="../prefsubtitles.cpp" line="109"/>
         <source>Centered</source>
         <comment>horizontal alignment</comment>
         <translation>መሀከል</translation>
     </message>
     <message>
-        <location filename="../prefsubtitles.cpp" line="108"/>
+        <location filename="../prefsubtitles.cpp" line="110"/>
         <source>Right</source>
         <comment>horizontal alignment</comment>
         <translation>በ ቀኝ</translation>
     </message>
     <message>
-        <location filename="../prefsubtitles.cpp" line="113"/>
+        <location filename="../prefsubtitles.cpp" line="115"/>
         <source>Bottom</source>
         <comment>vertical alignment</comment>
         <translation>ከ ታች</translation>
     </message>
     <message>
-        <location filename="../prefsubtitles.cpp" line="114"/>
+        <location filename="../prefsubtitles.cpp" line="116"/>
         <source>Middle</source>
         <comment>vertical alignment</comment>
         <translation>መሀከል</translation>
     </message>
     <message>
-        <location filename="../prefsubtitles.cpp" line="115"/>
+        <location filename="../prefsubtitles.cpp" line="117"/>
         <source>Top</source>
         <comment>vertical alignment</comment>
         <translation>ከ ላይ</translation>
     </message>
     <message>
-        <location filename="../prefsubtitles.cpp" line="120"/>
+        <location filename="../prefsubtitles.cpp" line="122"/>
         <source>Outline</source>
         <comment>border style</comment>
         <translation>ረቂቅ</translation>
     </message>
     <message>
-        <location filename="../prefsubtitles.cpp" line="121"/>
+        <location filename="../prefsubtitles.cpp" line="123"/>
         <source>Opaque box</source>
         <comment>border style</comment>
         <translation>በ ውስጡ ብርሀን ያማያሳልፍ ሳጥን</translation>
     </message>
     <message>
-        <location filename="../prefsubtitles.cpp" line="416"/>
+        <location filename="../prefsubtitles.cpp" line="418"/>
         <source>When this option is on, the encoding of the subtitles will be tried to be autodetected for the given language. It will fall back to the default encoding if the autodetection fails. This option requires a %1 with ENCA support.</source>
         <translation>ይህ ምርጫ በሚበራ ጊዜ የ encoding ለ ንዑስ አርእስት ራሱ በራሱ ለማግኘት ይሞክራል: ለ ተሰጠው ቋንቋ: ካልተሳካ ወደ ነበረበት ይመለሳል ወደ ነባር encoding. ይህ ምርጫ የ %1 with ENCA ድጋፍ ይፈልጋል</translation>
     </message>
     <message>
-        <location filename="../prefsubtitles.cpp" line="436"/>
+        <location filename="../prefsubtitles.cpp" line="438"/>
         <source>You should normally not disable this option. Do it only if your %1 is compiled without freetype support. &lt;b&gt;Disabling this option could make subtitles not to work at all!&lt;/b&gt;</source>
         <translation>እርስዎ ይህን ምርጫ ማሰናከል የለብዎትም: እርስዎ ይህን ማድረግ የሚችሉት %1 ከ ተሰናዳ ነው በ freetype ድጋፍ. &lt;b&gt;ይህን ምርጫ ማሰናከል ንዑስ አርእስት እንዳይሰራ ይከለክላል&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="../prefsubtitles.cpp" line="512"/>
+        <location filename="../prefsubtitles.cpp" line="514"/>
         <source>If border style is set to &lt;i&gt;outline&lt;/i&gt;, this option specifies the width of the outline around the text in pixels.</source>
         <translation>የ ድንበር ዘዴ ከ ተሰናዳ ለ &lt;i&gt;ረቂቅ&lt;/i&gt; ይህ ምርጫ የሚወስነው የ ረቂቅ ስፋት ነው በ ጽሁፍ ፒክስል ዙሪያ</translation>
     </message>
     <message>
-        <location filename="../prefsubtitles.cpp" line="516"/>
+        <location filename="../prefsubtitles.cpp" line="518"/>
         <source>If border style is set to &lt;i&gt;outline&lt;/i&gt;, this option specifies the depth of the drop shadow behind the text in pixels.</source>
         <translation>የ ድንበር ዘዴ ከ ተሰናዳ ለ &lt;i&gt;ረቂቅ&lt;/i&gt; ይህ ምርጫ የሚወስነው የ ጥላ ጥልቀት ነው ከ ጽሁፍ ፒክስል መደብ ውስጥ</translation>
     </message>
     <message>
-        <location filename="../prefsubtitles.cpp" line="452"/>
+        <location filename="../prefsubtitles.cpp" line="454"/>
         <source>This option does NOT change the size of the subtitles in the current video. To do so, use the options &lt;i&gt;Size+&lt;/i&gt; and &lt;i&gt;Size-&lt;/i&gt; in the subtitles menu.</source>
         <translation>ይህ ምርጫ አይቀይርም የ ንዑስ አርእስት መጠን በ አሁኑ ቪዲዮ ውስጥ: ይህን ለማድረግ: ይህን ምርጫ ይጠቀሙ &lt;i&gt;መጠን+&lt;/i&gt; እና &lt;i&gt;መጠን-&lt;/i&gt; በ ንዑስ አርእስት ዝርዝር ውስጥ</translation>
     </message>
     <message>
-        <location filename="../prefsubtitles.cpp" line="456"/>
+        <location filename="../prefsubtitles.cpp" line="458"/>
         <source>Default scale</source>
         <translation>ነባር መመጠኛ:</translation>
     </message>
     <message>
-        <location filename="../prefsubtitles.cpp" line="457"/>
+        <location filename="../prefsubtitles.cpp" line="459"/>
         <source>This option specifies the default font scale for SSA/ASS subtitles which will be used for new opened files.</source>
         <translation>ይህ ምርጫ የሚወስነው ነባር የ ፊደል መጠን ነው ለ SSA/ASS ንዑስ አርእስት አዲስ ለ ተፈቱ ፋይሎች የሚጠቀሙበት</translation>
     </message>
     <message>
-        <location filename="../prefsubtitles.cpp" line="461"/>
+        <location filename="../prefsubtitles.cpp" line="463"/>
         <source>Line spacing</source>
         <translation>የ መስመር ክፍተት:</translation>
     </message>
     <message>
-        <location filename="../prefsubtitles.cpp" line="462"/>
+        <location filename="../prefsubtitles.cpp" line="464"/>
         <source>This specifies the spacing that will be used to separate multiple lines. It can have negative values.</source>
         <translation>ይህ የሚወስነው ክፍተት ነው እርስዎ የሚጠቀሙበት ለ መለያየት በርካታ መስመሮችን: አሉታዊ ዋግዎች ሊኖሩት ይችላል</translation>
     </message>
@@ -10022,7 +10022,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
         <translation>የ &amp;መስመር ክፍተት:</translation>
     </message>
     <message>
-        <location filename="../prefsubtitles.cpp" line="435"/>
+        <location filename="../prefsubtitles.cpp" line="437"/>
         <source>Freetype support</source>
         <translation>ነፃ አይነት የ ተደገፈ</translation>
     </message>
@@ -10032,37 +10032,37 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
         <translation>ነፃ አ&amp;ይነት የ ተደገፈ</translation>
     </message>
     <message>
-        <location filename="../prefsubtitles.cpp" line="428"/>
+        <location filename="../prefsubtitles.cpp" line="430"/>
         <source>If this option is checked, the subtitles will appear in the screenshots. &lt;b&gt;Note:&lt;/b&gt; it may cause some troubles sometimes.</source>
         <translation>ይህ ምርጫ ከ ተመረጠ: ንዑስ አርእስት ይታያል በ መመልከቻው ፎቶ ውስጥ: &lt;b&gt;ማስታወሻ:&lt;/b&gt; አንዳንድ ጊዜ ችግር ሊፈጥር ይችላል</translation>
     </message>
     <message>
-        <location filename="../prefsubtitles.cpp" line="349"/>
+        <location filename="../prefsubtitles.cpp" line="351"/>
         <source>Customize SSA/ASS style</source>
         <translation>ማስተካከያ SSA/ASS ዘዴ</translation>
     </message>
     <message>
-        <location filename="../prefsubtitles.cpp" line="350"/>
+        <location filename="../prefsubtitles.cpp" line="352"/>
         <source>Here you can enter your customized SSA/ASS style.</source>
         <translation>እዚህ እርስዎ ማስተካከያ ማስገባት ይችላሉ SSA/ASS style.</translation>
     </message>
     <message>
-        <location filename="../prefsubtitles.cpp" line="351"/>
+        <location filename="../prefsubtitles.cpp" line="353"/>
         <source>Clear the edit line to disable the customized style.</source>
         <translation>የ ማረሚያ መስመር ማጽጃ የ ማስተካከያ ዘዴ ለ ማሰናከል</translation>
     </message>
     <message>
-        <location filename="../prefsubtitles.cpp" line="465"/>
+        <location filename="../prefsubtitles.cpp" line="467"/>
         <source>SSA/ASS style</source>
         <translation>SSA/ASS ዘዴ</translation>
     </message>
     <message>
-        <location filename="../prefsubtitles.cpp" line="487"/>
+        <location filename="../prefsubtitles.cpp" line="489"/>
         <source>Shadow color</source>
         <translation>የ ጥላ ቀለም</translation>
     </message>
     <message>
-        <location filename="../prefsubtitles.cpp" line="488"/>
+        <location filename="../prefsubtitles.cpp" line="490"/>
         <source>This color will be used for the shadow of the subtitles.</source>
         <translation>ይህን ቀለም ይጠቀማል ለ ንዑስ አርእስት ጥላ</translation>
     </message>
@@ -10077,7 +10077,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
         <translation>ማስተ&amp;ካከያ...</translation>
     </message>
     <message>
-        <location filename="../prefsubtitles.cpp" line="520"/>
+        <location filename="../prefsubtitles.cpp" line="522"/>
         <source>If this option is checked, the style defined above will be applied to ass subtitles too.</source>
         <translation>እዚህ ምርጫ ውስጥ ምልክት ከ ተደረገ: ከላይ የ ተገለጸው ዘዴ ለ ass ንዑስ አርእስት ይፈጸማል</translation>
     </message>
@@ -10259,7 +10259,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
         <translation>ዋናው መስኮት ይዘጋል ፋይሉ/የሚጫወተው ሲጨርስ</translation>
     </message>
     <message>
-        <location filename="../smplayer.cpp" line="605"/>
+        <location filename="../smplayer.cpp" line="612"/>
         <source>This is SMPlayer v. %1 running on %2</source>
         <translation>ይህ የ SMPlayer v. %1 እየሄደ ነው በ %2</translation>
     </message>
@@ -10300,7 +10300,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
         <translation>ቪዲዮዎች በ መስኮት ዘዴ ውስጥ ይጫወታል</translation>
     </message>
     <message>
-        <location filename="../winfileassoc.cpp" line="254"/>
+        <location filename="../winfileassoc.cpp" line="269"/>
         <source>Enqueue in SMPlayer</source>
         <translation>ወረፋ በ SMP ማጫወቻ</translation>
     </message>
@@ -10351,8 +10351,8 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
         <translation>ለ መጀመሪያው ቪዲዮ የሚጫነውን የ ንዑስ አርእስት ፋይል መወሰኛ</translation>
     </message>
     <message numerus="yes">
-        <location filename="../helper.cpp" line="127"/>
-        <location filename="../helper.cpp" line="133"/>
+        <location filename="../helper.cpp" line="131"/>
+        <location filename="../helper.cpp" line="137"/>
         <source>%n second(s)</source>
         <translation>
             <numerusform>%n ሰከንድ(ዶች)</numerusform>
@@ -10360,8 +10360,8 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="../helper.cpp" line="130"/>
-        <location filename="../helper.cpp" line="132"/>
+        <location filename="../helper.cpp" line="134"/>
+        <location filename="../helper.cpp" line="136"/>
         <source>%n minute(s)</source>
         <translation>
             <numerusform>%n ደቂቃ(ዎች)</numerusform>
@@ -10369,7 +10369,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
         </translation>
     </message>
     <message>
-        <location filename="../helper.cpp" line="134"/>
+        <location filename="../helper.cpp" line="138"/>
         <source>%1 and %2</source>
         <translation>%1 እና %2</translation>
     </message>
@@ -10939,59 +10939,59 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
 <context>
     <name>UpdateChecker</name>
     <message>
-        <location filename="../updatechecker.cpp" line="167"/>
+        <location filename="../updatechecker.cpp" line="208"/>
         <source>Failed to get the latest version number</source>
         <translation>ዘመናዊውን እትም ቁጥር ማግኘት አልተቻለም</translation>
     </message>
     <message>
-        <location filename="../updatechecker.cpp" line="202"/>
+        <location filename="../updatechecker.cpp" line="243"/>
         <source>New version available</source>
         <translation>አዲስ እትም ዝግጁ ነው</translation>
     </message>
     <message>
-        <location filename="../updatechecker.cpp" line="203"/>
+        <location filename="../updatechecker.cpp" line="244"/>
         <source>A new version of SMPlayer is available.</source>
         <translation>አዲስ እትም የ SMPlayer ዝግጁ ነው</translation>
     </message>
     <message>
-        <location filename="../updatechecker.cpp" line="204"/>
-        <location filename="../updatechecker.cpp" line="221"/>
+        <location filename="../updatechecker.cpp" line="245"/>
+        <location filename="../updatechecker.cpp" line="262"/>
         <source>Installed version: %1</source>
         <translation>የ ተገጠመው እትም: %1</translation>
     </message>
     <message>
-        <location filename="../updatechecker.cpp" line="205"/>
-        <location filename="../updatechecker.cpp" line="222"/>
+        <location filename="../updatechecker.cpp" line="246"/>
+        <location filename="../updatechecker.cpp" line="263"/>
         <source>Available version: %1</source>
         <translation>ዝግጁ እትም: %1</translation>
     </message>
     <message>
-        <location filename="../updatechecker.cpp" line="206"/>
+        <location filename="../updatechecker.cpp" line="247"/>
         <source>Would you like to know more about this new version?</source>
         <translation>እርስዎ ስለ አዲሱ እትም ማወቅ ይፈልጋሉ?</translation>
     </message>
     <message>
-        <location filename="../updatechecker.cpp" line="219"/>
+        <location filename="../updatechecker.cpp" line="260"/>
         <source>Checking for updates</source>
         <translation>ማሻሻያ በ መፈለግ ላይ</translation>
     </message>
     <message>
-        <location filename="../updatechecker.cpp" line="220"/>
+        <location filename="../updatechecker.cpp" line="261"/>
         <source>Congratulations, SMPlayer is up to date.</source>
         <translation>እንኳን ደስ አለዎት! SMPlayer ዘመናዊ ነው</translation>
     </message>
     <message>
-        <location filename="../updatechecker.cpp" line="227"/>
+        <location filename="../updatechecker.cpp" line="268"/>
         <source>Error</source>
         <translation>ስህተት</translation>
     </message>
     <message>
-        <location filename="../updatechecker.cpp" line="228"/>
+        <location filename="../updatechecker.cpp" line="269"/>
         <source>An error happened while trying to retrieve information about the latest version available.</source>
         <translation>ስህተት ተፈጥሯል መረጃ ለማግኘት በ መሞከር ላይ እንዳለ: ስለ አዲሱ ዝግጁ እትም</translation>
     </message>
     <message>
-        <location filename="../updatechecker.cpp" line="229"/>
+        <location filename="../updatechecker.cpp" line="270"/>
         <source>Error code: %1</source>
         <translation>የ ተሳሳተ ኮድ: %1</translation>
     </message>
