@@ -99,7 +99,7 @@
     <message>
         <location filename="../about.ui" line="150"/>
         <source>&amp;Translators</source>
-        <translation>&amp;Übersetzer</translation>
+        <translation>Ü&amp;bersetzer</translation>
     </message>
     <message>
         <location filename="../about.ui" line="206"/>
@@ -195,7 +195,7 @@
         <source>The file %1 already exists.
 Do you want to overwrite?</source>
         <translation>Die Datei %1 existiert bereits.
-Möchten Sie sie Überschreiben?</translation>
+Möchten Sie sie überschreiben?</translation>
     </message>
     <message>
         <location filename="../actionseditor.cpp" line="561"/>
@@ -221,7 +221,7 @@ Möchten Sie sie Überschreiben?</translation>
     <message>
         <location filename="../actionseditor.cpp" line="256"/>
         <source>&amp;Change shortcut...</source>
-        <translation>&amp;Tastaturkurzbefehl ändern …</translation>
+        <translation>Tastaturkurzbefehl ä&amp;ndern …</translation>
     </message>
 </context>
 <context>
@@ -267,7 +267,7 @@ Möchten Sie sie Überschreiben?</translation>
     <message>
         <location filename="../audioequalizer.cpp" line="206"/>
         <source>&amp;Set as default values</source>
-        <translation>&amp;Als Standardwerte einstellen</translation>
+        <translation>Als &amp;Standardwerte einstellen</translation>
     </message>
     <message>
         <location filename="../audioequalizer.cpp" line="207"/>
@@ -395,7 +395,7 @@ Möchten Sie sie Überschreiben?</translation>
     <message>
         <location filename="../basegui.cpp" line="2018"/>
         <source>&amp;Open</source>
-        <translation>&amp;Öffnen</translation>
+        <translation>Öffn&amp;en</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="2019"/>
@@ -450,7 +450,7 @@ Möchten Sie sie Überschreiben?</translation>
     <message>
         <location filename="../basegui.cpp" line="1735"/>
         <source>&amp;DVD from drive</source>
-        <translation>&amp;DVD vom Laufwerk</translation>
+        <translation>DVD vom &amp;Laufwerk</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1741"/>
@@ -500,7 +500,7 @@ Möchten Sie sie Überschreiben?</translation>
     <message>
         <location filename="../basegui.cpp" line="1792"/>
         <source>Speed &amp;-10%</source>
-        <translation>Geschwindigkeit &amp;−10 %</translation>
+        <translation>Geschwindigkeit −1&amp;0 %</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1793"/>
@@ -526,7 +526,7 @@ Möchten Sie sie Überschreiben?</translation>
     <message>
         <location filename="../basegui.cpp" line="1800"/>
         <source>&amp;Fullscreen</source>
-        <translation>&amp;Vollbild</translation>
+        <translation>Vo&amp;llbild</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1801"/>
@@ -583,7 +583,7 @@ Möchten Sie sie Überschreiben?</translation>
     <message>
         <location filename="../basegui.cpp" line="1832"/>
         <source>De&amp;ring</source>
-        <translation>De&amp;ringing</translation>
+        <translation>&amp;Deringing</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1834"/>
@@ -629,7 +629,7 @@ Möchten Sie sie Überschreiben?</translation>
         <location filename="../basegui.cpp" line="2165"/>
         <location filename="../basegui.cpp" line="2171"/>
         <source>&amp;Stereo</source>
-        <translation>&amp;Stereo</translation>
+        <translation>S&amp;tereo</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="2166"/>
@@ -659,7 +659,7 @@ Möchten Sie sie Überschreiben?</translation>
     <message>
         <location filename="../basegui.cpp" line="2161"/>
         <source>&amp;Stereo mode</source>
-        <translation>&amp;Stereomodus</translation>
+        <translation>S&amp;tereomodus</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1842"/>
@@ -734,7 +734,7 @@ Möchten Sie sie Überschreiben?</translation>
     <message>
         <location filename="../basegui.cpp" line="1905"/>
         <source>&amp;Playlist</source>
-        <translation>&amp;Wiedergabeliste</translation>
+        <translation>Wieder&amp;gabeliste</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="2117"/>
@@ -754,7 +754,7 @@ Möchten Sie sie Überschreiben?</translation>
     <message>
         <location filename="../basegui.cpp" line="1941"/>
         <source>About &amp;SMPlayer</source>
-        <translation>&amp;Über SMPlayer</translation>
+        <translation>Über S&amp;MPlayer</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="3675"/>
@@ -847,7 +847,7 @@ Das kann im folgenden Konfigurationsdialog erledigt werden.</translation>
     <message>
         <location filename="../basegui.cpp" line="4662"/>
         <source>&amp;No</source>
-        <translation>Nein</translation>
+        <translation>&amp;Nein</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="5194"/>
@@ -884,7 +884,7 @@ Das kann im folgenden Konfigurationsdialog erledigt werden.</translation>
         <location filename="../basegui.cpp" line="1849"/>
         <location filename="../basegui.cpp" line="1861"/>
         <source>U&amp;nload</source>
-        <translation>&amp;Entladen</translation>
+        <translation>Entla&amp;den</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1733"/>
@@ -909,7 +909,7 @@ Das kann im folgenden Konfigurationsdialog erledigt werden.</translation>
     <message>
         <location filename="../basegui.cpp" line="1819"/>
         <source>&amp;Reset</source>
-        <translation>Zu&amp;rücksetzen</translation>
+        <translation>&amp;Zurücksetzen</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1823"/>
@@ -1005,7 +1005,7 @@ Das kann im folgenden Konfigurationsdialog erledigt werden.</translation>
     <message>
         <location filename="../basegui.cpp" line="1811"/>
         <source>Thumb&amp;nail Generator...</source>
-        <translation>&amp;Vorschaubilderzeuger …</translation>
+        <translation>Vorsc&amp;haubilderzeuger …</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1815"/>
@@ -1020,7 +1020,7 @@ Das kann im folgenden Konfigurationsdialog erledigt werden.</translation>
     <message>
         <location filename="../basegui.cpp" line="1856"/>
         <source>&amp;Headphone optimization</source>
-        <translation>&amp;Kopfhörer-Optimierung</translation>
+        <translation>Kopfhörer-&amp;Optimierung</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1874"/>
@@ -1040,12 +1040,12 @@ Das kann im folgenden Konfigurationsdialog erledigt werden.</translation>
     <message>
         <location filename="../basegui.cpp" line="1882"/>
         <source>Secondary subtitle visibilit&amp;y</source>
-        <translation>&amp;Zweit-Untertitel einblenden</translation>
+        <translation>Z&amp;weit-Untertitel einblenden</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1887"/>
         <source>Upload su&amp;btitles to %1...</source>
-        <translation>&amp;Untertitel auf OpenSubtitles.com hochladen …</translation>
+        <translation>Untertitel au&amp;f OpenSubtitles.com hochladen …</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1896"/>
@@ -1177,12 +1177,12 @@ Das kann im folgenden Konfigurationsdialog erledigt werden.</translation>
     <message>
         <location filename="../basegui.cpp" line="1991"/>
         <source>Previous subtitle</source>
-        <translation>Vorherige Untertitel</translation>
+        <translation>Vorheriger Untertitel</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1992"/>
         <source>Next subtitle</source>
-        <translation>Nächste Untertitel</translation>
+        <translation>Nächster Untertitel</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1993"/>
@@ -1313,7 +1313,7 @@ Das kann im folgenden Konfigurationsdialog erledigt werden.</translation>
     <message>
         <location filename="../basegui.cpp" line="2195"/>
         <source>F&amp;rames per second</source>
-        <translation>&amp;Bilder pro Sekunde</translation>
+        <translation>Bilder pro Se&amp;kunde</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="2209"/>
@@ -1421,7 +1421,7 @@ Das kann im folgenden Konfigurationsdialog erledigt werden.</translation>
     <message>
         <location filename="../basegui.cpp" line="4674"/>
         <source>It&apos;s also possible to donate with cryptocurrencies.</source>
-        <translation>Es ist auch möglich per Cryptowährungen zu spenden.</translation>
+        <translation>Es ist auch möglich per Kryptowährungen zu spenden.</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="6238"/>
@@ -1514,7 +1514,7 @@ Das kann im folgenden Konfigurationsdialog erledigt werden.</translation>
     <message>
         <location filename="../basegui.cpp" line="4117"/>
         <source>The current values have been stored to be used as default.</source>
-        <translation>Die aktuellen Werte wurden als Standard gespeíchert.</translation>
+        <translation>Die aktuellen Werte wurden als Standard gespeichert.</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1984"/>
@@ -1574,7 +1574,7 @@ Das kann im folgenden Konfigurationsdialog erledigt werden.</translation>
     <message>
         <location filename="../basegui.cpp" line="1867"/>
         <source>S&amp;ize -</source>
-        <translation>&amp;Größe -</translation>
+        <translation>Größ&amp;e -</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1868"/>
@@ -1584,7 +1584,7 @@ Das kann im folgenden Konfigurationsdialog erledigt werden.</translation>
     <message>
         <location filename="../basegui.cpp" line="1835"/>
         <source>Add &amp;black borders</source>
-        <translation>&amp;Schwarze Ränder hinzufügen</translation>
+        <translation>Schwarze Ränder &amp;hinzufügen</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1836"/>
@@ -1664,7 +1664,7 @@ Das kann im folgenden Konfigurationsdialog erledigt werden.</translation>
     <message>
         <location filename="../basegui.cpp" line="1786"/>
         <source>&amp;Jump to...</source>
-        <translation>&amp;Sprung zu …</translation>
+        <translation>Sprung &amp;zu …</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1998"/>
@@ -1689,7 +1689,7 @@ Das kann im folgenden Konfigurationsdialog erledigt werden.</translation>
     <message>
         <location filename="../basegui.cpp" line="2106"/>
         <source>&amp;Auto</source>
-        <translation>&amp;Automatisch</translation>
+        <translation>Au&amp;tomatisch</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1794"/>
@@ -1699,7 +1699,7 @@ Das kann im folgenden Konfigurationsdialog erledigt werden.</translation>
     <message>
         <location filename="../basegui.cpp" line="1795"/>
         <source>&amp;Speed +4%</source>
-        <translation>&amp;Geschwindigkeit +4 %</translation>
+        <translation>Ge&amp;schwindigkeit +4 %</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1796"/>
@@ -1725,7 +1725,7 @@ Das kann im folgenden Konfigurationsdialog erledigt werden.</translation>
     <message>
         <location filename="../basegui.cpp" line="1814"/>
         <source>Mirr&amp;or image</source>
-        <translation>&amp;Bild spiegeln</translation>
+        <translation>Bild spiegel&amp;n</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1988"/>
@@ -1736,13 +1736,13 @@ Das kann im folgenden Konfigurationsdialog erledigt werden.</translation>
         <location filename="../basegui.cpp" line="2067"/>
         <source>&amp;Track</source>
         <comment>video</comment>
-        <translation>&amp;Spur</translation>
+        <translation>Spu&amp;r</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="2151"/>
         <source>&amp;Track</source>
         <comment>audio</comment>
-        <translation>&amp;Spur</translation>
+        <translation>Spu&amp;r</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="5077"/>
@@ -1752,7 +1752,7 @@ Das kann im folgenden Konfigurationsdialog erledigt werden.</translation>
     <message>
         <location filename="../basegui.cpp" line="5078"/>
         <source>The version of MPlayer (%1) installed on your system is obsolete. SMPlayer can&apos;t work well with it: some options won&apos;t work, subtitle selection may fail...</source>
-        <translation>Die installierte Version von MPlayer (%1) auf diesen System ist veraltet. SMPlayer arbeitet mit dieser Version nur unzureichend zusammen: einige Optionen werden nicht funktionieren, das Auswählen der Untertitel wird eventuell nicht möglich sein …</translation>
+        <translation>Die installierte Version von MPlayer (%1) auf diesem System ist veraltet. SMPlayer arbeitet mit dieser Version nur unzureichend zusammen: einige Optionen werden nicht funktionieren, das Auswählen der Untertitel wird eventuell nicht möglich sein …</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="5083"/>
@@ -1923,7 +1923,7 @@ Das kann im folgenden Konfigurationsdialog erledigt werden.</translation>
     <message>
         <location filename="../basegui.cpp" line="2012"/>
         <source>Volume + &amp;Seek</source>
-        <translation>&amp;Lautstärke + Positionierung</translation>
+        <translation>Lautstärke + &amp;Positionierung</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="2013"/>
@@ -1933,7 +1933,7 @@ Das kann im folgenden Konfigurationsdialog erledigt werden.</translation>
     <message>
         <location filename="../basegui.cpp" line="2014"/>
         <source>Volume + Seek + Timer + T&amp;otal time</source>
-        <translation>&amp;Lautstärke + Positionierung + Zeit + Gesamtzeit</translation>
+        <translation>Lautstärke + Positionierung + &amp;Zeit + Gesamtzeit</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1671"/>
@@ -2006,12 +2006,12 @@ Das kann im folgenden Konfigurationsdialog erledigt werden.</translation>
     <message>
         <location filename="../baseguiplus.cpp" line="396"/>
         <source>S&amp;how icon in system tray</source>
-        <translation>&amp;Symbol in der Systemleiste anzeigen</translation>
+        <translation>Symbol in der Systemleiste &amp;anzeigen</translation>
     </message>
     <message>
         <location filename="../baseguiplus.cpp" line="405"/>
         <source>&amp;Cast to</source>
-        <translation>Übertr&amp;agen zum</translation>
+        <translation>Übertragen zu&amp;m</translation>
     </message>
     <message>
         <location filename="../baseguiplus.cpp" line="408"/>
@@ -2026,7 +2026,7 @@ Das kann im folgenden Konfigurationsdialog erledigt werden.</translation>
     <message>
         <location filename="../baseguiplus.cpp" line="415"/>
         <source>Send &amp;video to screen</source>
-        <translation>&amp;Video an Bildschirm senden</translation>
+        <translation>Video an Bilds&amp;chirm senden</translation>
     </message>
     <message>
         <location filename="../baseguiplus.cpp" line="417"/>
@@ -2046,7 +2046,7 @@ Das kann im folgenden Konfigurationsdialog erledigt werden.</translation>
     <message>
         <location filename="../baseguiplus.cpp" line="462"/>
         <source>&amp;Hide</source>
-        <translation>&amp;Ausblenden</translation>
+        <translation>A&amp;usblenden</translation>
     </message>
     <message>
         <location filename="../baseguiplus.cpp" line="464"/>
@@ -2261,7 +2261,7 @@ Das kann im folgenden Konfigurationsdialog erledigt werden.</translation>
     <message>
         <location filename="../youtube/codedownloader.cpp" line="169"/>
         <source>%1 failed to communicate with the external YouTube application. Either it&apos;s not installed or it doesn&apos;t work correctly.</source>
-        <translation>Fehler bei der Kommunikation mit dem externen YouTube-Programm. Entweder ist diese nicht installiert oder arbeitet nicht korrekt.</translation>
+        <translation>Fehler bei der Kommunikation mit dem externen YouTube-Programm. Entweder ist es nicht installiert oder es arbeitet nicht korrekt.</translation>
     </message>
     <message>
         <location filename="../youtube/codedownloader.cpp" line="174"/>
@@ -2291,7 +2291,7 @@ Das kann im folgenden Konfigurationsdialog erledigt werden.</translation>
     <message>
         <location filename="../youtube/codedownloader.cpp" line="249"/>
         <source>In order to play YouTube videos, %1 needs the help of an external application.</source>
-        <translation>Um YouTube-Videos abzuspielen, benötigt %1 die Unterstützung einer externe Anwendung.</translation>
+        <translation>Um YouTube-Videos abzuspielen, benötigt %1 die Unterstützung einer externen Anwendung.</translation>
     </message>
     <message>
         <location filename="../youtube/codedownloader.cpp" line="250"/>
@@ -2301,7 +2301,7 @@ Das kann im folgenden Konfigurationsdialog erledigt werden.</translation>
     <message>
         <location filename="../youtube/codedownloader.cpp" line="251"/>
         <source>It will be downloaded from the official website and installed as %1.</source>
-        <translation>Die Anwendung wird von der offiziellen Webseite herunterladen und unter %1 installiert.</translation>
+        <translation>Die Anwendung wird von der offiziellen Webseite heruntergeladen und unter %1 installiert.</translation>
     </message>
     <message>
         <location filename="../youtube/codedownloader.cpp" line="252"/>
@@ -2431,12 +2431,12 @@ Das kann im folgenden Konfigurationsdialog erledigt werden.</translation>
     <message>
         <location filename="../core.cpp" line="1428"/>
         <source>Screenshot NOT taken, folder not configured</source>
-        <translation>Kein Bildschirmfoto aufgenommen, da der Order nicht konfiguriert ist</translation>
+        <translation>Kein Bildschirmfoto aufgenommen, da der Ordner nicht konfiguriert ist</translation>
     </message>
     <message>
         <location filename="../core.cpp" line="1441"/>
         <source>Screenshots NOT taken, folder not configured</source>
-        <translation>Keine Bildschirmfotos aufgenommen, da der Order nicht konfiguriert ist</translation>
+        <translation>Keine Bildschirmfotos aufgenommen, da der Ordner nicht konfiguriert ist</translation>
     </message>
     <message>
         <location filename="../core.cpp" line="2877"/>
@@ -2539,7 +2539,7 @@ Das kann im folgenden Konfigurationsdialog erledigt werden.</translation>
     <message>
         <location filename="../defaultgui.cpp" line="724"/>
         <source>Display &amp;total time</source>
-        <translation>Gesam&amp;tzeit anzeigen</translation>
+        <translation>&amp;Gesamtzeit anzeigen</translation>
     </message>
     <message>
         <location filename="../defaultgui.cpp" line="725"/>
@@ -2799,7 +2799,7 @@ Das kann im folgenden Konfigurationsdialog erledigt werden.</translation>
     <message>
         <location filename="../filepropertiesdialog.ui" line="116"/>
         <source>&amp;Video codec</source>
-        <translation>&amp;Video-Codec</translation>
+        <translation>Vid&amp;eo-Codec</translation>
     </message>
     <message>
         <location filename="../filepropertiesdialog.ui" line="128"/>
@@ -2814,7 +2814,7 @@ Das kann im folgenden Konfigurationsdialog erledigt werden.</translation>
     <message>
         <location filename="../filepropertiesdialog.ui" line="190"/>
         <source>&amp;Select the audio codec:</source>
-        <translation>&amp;Audicodec auswählen:</translation>
+        <translation>&amp;Audiocodec auswählen:</translation>
     </message>
     <message>
         <location filename="../filepropertiesdialog.ui" line="324"/>
@@ -2822,7 +2822,7 @@ Das kann im folgenden Konfigurationsdialog erledigt werden.</translation>
 Separate them with &quot;,&quot;. Do not use spaces!
 Example: scale=512:-2,mirror</source>
         <translation>Hier können Sie zusätzliche Videofilter weiterleiten.
-Diese bitte durch »,« Kommata trennen. Keine Leerzeichen verwenden!
+Diese bitte durch Kommata (»,«) trennen. Keine Leerzeichen verwenden!
 Beispiel: scale=512:-2,mirror</translation>
     </message>
     <message>
@@ -2835,7 +2835,7 @@ Beispiel: extrastereo,karaoke</translation>
     <message>
         <location filename="../filepropertiesdialog.ui" line="287"/>
         <source>&amp;Options:</source>
-        <translation>&amp;Optionen:</translation>
+        <translation>Optio&amp;nen:</translation>
     </message>
     <message>
         <location filename="../filepropertiesdialog.ui" line="347"/>
@@ -2865,7 +2865,7 @@ Beispiel: extrastereo,karaoke</translation>
     <message>
         <location filename="../filepropertiesdialog.cpp" line="98"/>
         <source>O&amp;ptions for %1</source>
-        <translation>Op&amp;tionen für %1</translation>
+        <translation>Optionen &amp;für %1</translation>
     </message>
     <message>
         <location filename="../filepropertiesdialog.cpp" line="99"/>
@@ -2993,7 +2993,7 @@ Beispiel: extrastereo,karaoke</translation>
     <message>
         <location filename="../findsubtitles/findsubtitlesconfigdialog.ui" line="145"/>
         <source>&amp;Port:</source>
-        <translation>&amp;Anschluss (Port):</translation>
+        <translation>A&amp;nschluss (Port):</translation>
     </message>
     <message>
         <location filename="../findsubtitles/findsubtitlesconfigdialog.ui" line="74"/>
@@ -3015,7 +3015,7 @@ Beispiel: extrastereo,karaoke</translation>
     <message>
         <location filename="../findsubtitles/findsubtitlesconfigdialog.ui" line="56"/>
         <source>A&amp;ppend language code to the subtitle filename</source>
-        <translation>S&amp;prachcode an Untertiteldateiname anhängen</translation>
+        <translation>Sprachcode an &amp;Untertiteldateiname anhängen</translation>
     </message>
     <message>
         <location filename="../findsubtitles/findsubtitlesconfigdialog.ui" line="252"/>
@@ -3176,7 +3176,7 @@ Beispiel: extrastereo,karaoke</translation>
     <message>
         <location filename="../findsubtitles/findsubtitleswindow.ui" line="66"/>
         <source>&amp;Search</source>
-        <translation>&amp;Suche</translation>
+        <translation>Su&amp;che</translation>
     </message>
     <message>
         <location filename="../findsubtitles/findsubtitleswindow.ui" line="86"/>
@@ -3204,7 +3204,7 @@ Beispiel: extrastereo,karaoke</translation>
 file in folder %1
 Please check the permissions of that folder.</source>
         <translation>Es ist nicht möglich, die heruntergeladene Datei 
-im Order %1 zu speichern.
+im Ordner %1 zu speichern.
 Bitte überprüfen Sie die Berechtigung für den Ordner.</translation>
     </message>
     <message>
@@ -3277,7 +3277,7 @@ Bitte überprüfen Sie die Berechtigung für den Ordner.</translation>
     <message>
         <location filename="../globalshortcuts/globalshortcutsdialog.ui" line="111"/>
         <source>Volume &amp;Down</source>
-        <translation>Lautstärke &amp;verringern</translation>
+        <translation>&amp;Lautstärke verringern</translation>
     </message>
     <message>
         <location filename="../globalshortcuts/globalshortcutsdialog.ui" line="118"/>
@@ -4056,7 +4056,7 @@ Bitte überprüfen Sie die Berechtigung für den Ordner.</translation>
         <location filename="../languages.cpp" line="231"/>
         <location filename="../languages.cpp" line="431"/>
         <source>Dutch</source>
-        <translation>Niederländisch </translation>
+        <translation>Niederländisch</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="145"/>
@@ -4377,7 +4377,7 @@ Bitte überprüfen Sie die Berechtigung für den Ordner.</translation>
     <message>
         <location filename="../languages.cpp" line="314"/>
         <source>Celtic</source>
-        <translation>Celtic</translation>
+        <translation>Keltisch</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="315"/>
@@ -4437,102 +4437,102 @@ Bitte überprüfen Sie die Berechtigung für den Ordner.</translation>
     <message>
         <location filename="../languages.cpp" line="362"/>
         <source>Asturian</source>
-        <translation type="unfinished"></translation>
+        <translation>Asturisch</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="368"/>
         <source>Chinese (simplified)</source>
-        <translation type="unfinished"></translation>
+        <translation>Chinesisch (vereinfacht)</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="404"/>
         <source>Slovenian</source>
-        <translation type="unfinished"></translation>
+        <translation>Slowenisch</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="405"/>
         <source>Syriac</source>
-        <translation type="unfinished"></translation>
+        <translation>Syrisch</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="407"/>
         <source>Montenegrin</source>
-        <translation type="unfinished"></translation>
+        <translation>Montenegrinisch</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="408"/>
         <source>Chinese bilingual</source>
-        <translation type="unfinished"></translation>
+        <translation>Chinesisch zweisprachig</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="423"/>
         <source>Portuguese (BR)</source>
-        <translation type="unfinished"></translation>
+        <translation>Portugiesisch (BR)</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="424"/>
         <source>Chinese (traditional)</source>
-        <translation type="unfinished"></translation>
+        <translation>Chinesisch (traditionell)</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="440"/>
         <source>Manipuri</source>
-        <translation type="unfinished"></translation>
+        <translation>Manipuri</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="443"/>
         <source>Odia</source>
-        <translation type="unfinished"></translation>
+        <translation>Odia</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="444"/>
         <source>Sinhalese</source>
-        <translation type="unfinished"></translation>
+        <translation>Singhalesisch</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="445"/>
         <source>Northern Sami</source>
-        <translation type="unfinished"></translation>
+        <translation>Nordsamisch</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="449"/>
         <source>Portuguese (MZ)</source>
-        <translation type="unfinished"></translation>
+        <translation>Portugiesisch (MZ)</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="450"/>
         <source>Spanish (LA)</source>
-        <translation type="unfinished"></translation>
+        <translation>Spanisch (LA)</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="451"/>
         <source>Extremaduran</source>
-        <translation type="unfinished"></translation>
+        <translation>Extremadurisch</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="452"/>
         <source>Dari</source>
-        <translation type="unfinished"></translation>
+        <translation>Dari</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="453"/>
         <source>Spanish (EU)</source>
-        <translation type="unfinished"></translation>
+        <translation>Spanisch (EU)</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="454"/>
         <source>Santali</source>
-        <translation type="unfinished"></translation>
+        <translation>Santali</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="455"/>
         <source>Toki Pona</source>
-        <translation type="unfinished"></translation>
+        <translation>Toki Pona</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="26"/>
         <source>Avestan</source>
-        <translation>Avestan</translation>
+        <translation>Avestisch</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="28"/>
@@ -4543,19 +4543,19 @@ Bitte überprüfen Sie die Berechtigung für den Ordner.</translation>
         <location filename="../languages.cpp" line="30"/>
         <location filename="../languages.cpp" line="426"/>
         <source>Aragonese</source>
-        <translation>Aragonese</translation>
+        <translation>Aragonesisch</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="33"/>
         <source>Avaric</source>
-        <translation>Avaric</translation>
+        <translation>Awarisch</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="37"/>
         <location filename="../languages.cpp" line="335"/>
         <location filename="../languages.cpp" line="356"/>
         <source>Belarusian</source>
-        <translation>Belarusian</translation>
+        <translation>Weißrussisch</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="41"/>
@@ -4566,12 +4566,12 @@ Bitte überprüfen Sie die Berechtigung für den Ordner.</translation>
         <location filename="../languages.cpp" line="45"/>
         <location filename="../languages.cpp" line="428"/>
         <source>Bosnian</source>
-        <translation>Bosnian</translation>
+        <translation>Bosnisch</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="47"/>
         <source>Chechen</source>
-        <translation>Chechen</translation>
+        <translation>Tschetschenisch</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="49"/>
@@ -4586,7 +4586,7 @@ Bitte überprüfen Sie die Berechtigung für den Ordner.</translation>
     <message>
         <location filename="../languages.cpp" line="52"/>
         <source>Chuvash</source>
-        <translation>Chuvash</translation>
+        <translation>Tschuwaschisch</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="56"/>
@@ -4611,13 +4611,13 @@ Bitte überprüfen Sie die Berechtigung für den Ordner.</translation>
     <message>
         <location filename="../languages.cpp" line="68"/>
         <source>Fijian</source>
-        <translation>Fijian</translation>
+        <translation>Fidschianisch</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="73"/>
         <location filename="../languages.cpp" line="372"/>
         <source>Gaelic</source>
-        <translation>Gaelic</translation>
+        <translation>Gälisch</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="77"/>
@@ -4632,7 +4632,7 @@ Bitte überprüfen Sie die Berechtigung für den Ordner.</translation>
     <message>
         <location filename="../languages.cpp" line="83"/>
         <source>Haitian</source>
-        <translation>Haitian</translation>
+        <translation>Haitianisch</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="86"/>
@@ -4699,7 +4699,7 @@ Bitte überprüfen Sie die Berechtigung für den Ordner.</translation>
     <message>
         <location filename="../languages.cpp" line="113"/>
         <source>Cornish</source>
-        <translation>Cornish</translation>
+        <translation>Kornisch</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="116"/>
@@ -4773,7 +4773,7 @@ Bitte überprüfen Sie die Berechtigung für den Ordner.</translation>
     <message>
         <location filename="../languages.cpp" line="154"/>
         <source>Ossetian</source>
-        <translation>Ossetian</translation>
+        <translation>Ossetisch</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="155"/>
@@ -4794,7 +4794,7 @@ Bitte überprüfen Sie die Berechtigung für den Ordner.</translation>
     <message>
         <location filename="../languages.cpp" line="161"/>
         <source>Romansh</source>
-        <translation>Romansh</translation>
+        <translation>Rätoromanisch</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="162"/>
@@ -4804,7 +4804,7 @@ Bitte überprüfen Sie die Berechtigung für den Ordner.</translation>
     <message>
         <location filename="../languages.cpp" line="167"/>
         <source>Sardinian</source>
-        <translation>Sardinian</translation>
+        <translation>Sardisch</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="169"/>
@@ -5124,7 +5124,7 @@ Möchten Sie sie überschreiben?</translation>
     <message>
         <location filename="../qrcode/openwithdevicedialog.ui" line="46"/>
         <source>Or open this URL in your device&apos;s media player:</source>
-        <translation>Oder öffnen Sie diese Adresse in der Medienwieder Ihres Gerätes:</translation>
+        <translation>Oder öffnen Sie diese Adresse im Medienwiedergabeprogramm Ihres Gerätes:</translation>
     </message>
 </context>
 <context>
@@ -5245,7 +5245,7 @@ Möchten Sie sie überschreiben?</translation>
     <message>
         <location filename="../playlist.cpp" line="822"/>
         <source>Open stream in &amp;a web browser</source>
-        <translation>Stream in einem &amp;Webbrowser öffnen</translation>
+        <translation>&amp;Stream in einem Webbrowser öffnen</translation>
     </message>
     <message>
         <location filename="../playlist.cpp" line="838"/>
@@ -5355,7 +5355,7 @@ Möchten Sie sie überschreiben?</translation>
     <message>
         <location filename="../playlist.cpp" line="809"/>
         <source>Remove &amp;selected</source>
-        <translation>&amp;Ausgewählte entfernen</translation>
+        <translation>Ausgewählte &amp;entfernen</translation>
     </message>
     <message>
         <location filename="../playlist.cpp" line="810"/>
@@ -5376,7 +5376,7 @@ Möchten Sie sie überschreiben?</translation>
     <message>
         <location filename="../playlist.cpp" line="817"/>
         <source>&amp;Open source folder</source>
-        <translation>Quellordner &amp;öffnen</translation>
+        <translation>&amp;Quellordner öffnen</translation>
     </message>
     <message>
         <location filename="../playlist.cpp" line="825"/>
@@ -5419,7 +5419,7 @@ Möchten Sie sie überschreiben?</translation>
         <source>It wasn&apos;t possible to load &apos;%1&apos;.
 Playlist file name must end with a specific suffix which is pls, xspf or m3u. &apos;%2&apos; is not supported. Please, choose once again!</source>
         <translation>Es war nicht möglich &apos;%1&apos; zu laden.
-Der Dateiname der Wiedergabeliste muss eine bestimmten Endung haben, z. B. „.pls“, „.xspf“ oder „.m3u“. &apos;%2&apos; wird nicht unterstützt. Bitte nochmal eine Auswahl treffen !</translation>
+Der Dateiname der Wiedergabeliste muss eine bestimmte Endung haben, z. B. „.pls“, „.xspf“ oder „.m3u“. &apos;%2&apos; wird nicht unterstützt. Bitte nochmal eine Auswahl treffen!</translation>
     </message>
     <message>
         <location filename="../playlist.cpp" line="1664"/>
@@ -5543,17 +5543,17 @@ Der Dateiname der Wiedergabeliste muss eine bestimmten Endung haben, z. B. „.p
     <message>
         <location filename="../prefadvanced.ui" line="218"/>
         <source>O&amp;SD bar position:</source>
-        <translation>&amp;Position der Bildschirmanzeige:</translation>
+        <translation>Position der &amp;Bildschirmanzeige:</translation>
     </message>
     <message>
         <location filename="../prefadvanced.ui" line="256"/>
         <source>Display the name o&amp;f the media in the window title</source>
-        <translation>Den Namen des Mediums im Titelfenster zeigen</translation>
+        <translation>Den Namen des &amp;Mediums im Fenstertitel zeigen</translation>
     </message>
     <message>
         <location filename="../prefadvanced.ui" line="280"/>
         <source>Color&amp;key:</source>
-        <translation>Farb&amp;schlüssel:</translation>
+        <translation>&amp;Farbschlüssel:</translation>
     </message>
     <message>
         <location filename="../prefadvanced.ui" line="387"/>
@@ -5568,7 +5568,7 @@ Der Dateiname der Wiedergabeliste muss eine bestimmten Endung haben, z. B. „.p
     <message>
         <location filename="../prefadvanced.ui" line="506"/>
         <source>Use the stop-screensa&amp;ver option</source>
-        <translation>stop-screensa&amp;ver Option benutzen</translation>
+        <translation>&amp;stop-screensaver Option benutzen</translation>
     </message>
     <message>
         <location filename="../prefadvanced.ui" line="665"/>
@@ -5588,7 +5588,7 @@ Der Dateiname der Wiedergabeliste muss eine bestimmten Endung haben, z. B. „.p
     <message>
         <location filename="../prefadvanced.ui" line="303"/>
         <source>C&amp;hange...</source>
-        <translation>&amp;Ändern …</translation>
+        <translation>Ände&amp;rn …</translation>
     </message>
     <message>
         <location filename="../prefadvanced.cpp" line="579"/>
@@ -5618,7 +5618,7 @@ Der Dateiname der Wiedergabeliste muss eine bestimmten Endung haben, z. B. „.p
     <message>
         <location filename="../prefadvanced.cpp" line="559"/>
         <source>This option may be needed to play playlist files (m3u, pls...). However it can involve a security risk when playing internet sources because the way MPlayer parses and uses playlist files is not safe against maliciously constructed files.</source>
-        <translation>Diese Option könnte notwendig sein, um Wiedergabelistendateien abzuspielen (m3u, pls, …). Allerdings könnte es ein Sicherheitsrisiko darstellen wenn Internetquellen abgespielt werden, aufgrund der Art auf die MPlayer Wiedergabelistendateien analysiert und nutzt ist es nicht sicher vor bösartig erstellten Dateien.</translation>
+        <translation>Diese Option könnte notwendig sein, um Wiedergabelistendateien abzuspielen (m3u, pls, …). Allerdings könnte es ein Sicherheitsrisiko darstellen wenn Internetquellen abgespielt werden, denn die Art, wie MPlayer Wiedergabelisten analysiert und nutzt, ist nicht sicher vor bösartig erstellten Dateien.</translation>
     </message>
     <message>
         <location filename="../prefadvanced.cpp" line="510"/>
@@ -5653,12 +5653,12 @@ Der Dateiname der Wiedergabeliste muss eine bestimmten Endung haben, z. B. „.p
     <message>
         <location filename="../prefadvanced.cpp" line="486"/>
         <source>Repaint the background of the video window</source>
-        <translation>Hintergrund vom Filmfensters ausfüllen</translation>
+        <translation>Hintergrund des Filmfensters neu zeichnen</translation>
     </message>
     <message>
         <location filename="../prefadvanced.ui" line="137"/>
         <source>Repaint the backgroun&amp;d of the video window</source>
-        <translation>&amp;Hintergrund des Filmfensters ausfüllen</translation>
+        <translation>&amp;Hintergrund des Filmfensters neu zeichnen</translation>
     </message>
     <message>
         <location filename="../prefadvanced.cpp" line="573"/>
@@ -5713,7 +5713,7 @@ Der Dateiname der Wiedergabeliste muss eine bestimmten Endung haben, z. B. „.p
     <message>
         <location filename="../prefadvanced.cpp" line="583"/>
         <source>If this option is checked, SMPlayer will store the debugging messages that SMPlayer outputs (you can see the log in &lt;b&gt;Options -&gt; View logs -&gt; SMPlayer&lt;/b&gt;). This information can be very useful for the developer in case you find a bug.</source>
-        <translation>Wenn diese Option aktiviert ist, wird SMPlayer die Fehlerbeseitigungsausgabe von SMPlayer speichern (Zu finden unter &lt;b&gt;Optionen → Protokolle einsehen → SMPlayer&lt;/b&gt;). Diese Informationen können für die Entwickler, im Falle von Fehlern, hilfreich sein.</translation>
+        <translation>Wenn diese Option aktiviert ist, wird SMPlayer die Fehlerbeseitigungsausgabe von SMPlayer speichern (zu finden unter &lt;b&gt;Optionen → Protokolle einsehen → SMPlayer&lt;/b&gt;). Diese Informationen können für die Entwickler, im Falle von Fehlern, hilfreich sein.</translation>
     </message>
     <message>
         <location filename="../prefadvanced.cpp" line="595"/>
@@ -5723,7 +5723,7 @@ Der Dateiname der Wiedergabeliste muss eine bestimmten Endung haben, z. B. „.p
     <message>
         <location filename="../prefadvanced.cpp" line="596"/>
         <source>If checked, SMPlayer will store the output of %1 (you can see it in &lt;b&gt;Options -&gt; View logs -&gt; %1&lt;/b&gt;). In case of problems this log can contain important information, so it&apos;s recommended to keep this option checked.</source>
-        <translation>Wenn diese Option aktiviert ist, wird SMPlayer die Ausgabe von %1 speichern (Zu findern unter &lt;b&gt;Optionen → Protokolle einsehen → %1&lt;/b&gt;). In Problemfällen können diese Protokolle wichtige Informationen enthalten, deshalb wird empfohlen, diese Option aktiviert zu lassen.</translation>
+        <translation>Wenn diese Option aktiviert ist, wird SMPlayer die Ausgabe von %1 speichern (zu finden unter &lt;b&gt;Optionen → Protokolle einsehen → %1&lt;/b&gt;). In Problemfällen können diese Protokolle wichtige Informationen enthalten, deshalb wird empfohlen, diese Option aktiviert zu lassen.</translation>
     </message>
     <message>
         <location filename="../prefadvanced.cpp" line="601"/>
@@ -5758,7 +5758,7 @@ Der Dateiname der Wiedergabeliste muss eine bestimmten Endung haben, z. B. „.p
     <message>
         <location filename="../prefadvanced.cpp" line="100"/>
         <source>&amp;Run %1 in its own window</source>
-        <translation>%1 im eigenem Fenster a&amp;usführen</translation>
+        <translation>%1 im eigenen Fenster a&amp;usführen</translation>
     </message>
     <message>
         <location filename="../prefadvanced.cpp" line="101"/>
@@ -5778,7 +5778,7 @@ Der Dateiname der Wiedergabeliste muss eine bestimmten Endung haben, z. B. „.p
     <message>
         <location filename="../prefadvanced.cpp" line="102"/>
         <source>Notify %1 crash&amp;es</source>
-        <translation>%1 Abstürz&amp;e melden</translation>
+        <translation>%1 Abstürze &amp;melden</translation>
     </message>
     <message>
         <location filename="../prefadvanced.cpp" line="105"/>
@@ -5813,7 +5813,7 @@ Der Dateiname der Wiedergabeliste muss eine bestimmten Endung haben, z. B. „.p
     <message>
         <location filename="../prefadvanced.cpp" line="517"/>
         <source>Display the name of the media in the window title</source>
-        <translation>Den Namen des Mediums im Titelfenster zeigen</translation>
+        <translation>Den Namen des Mediums im Fenstertitel zeigen</translation>
     </message>
     <message>
         <location filename="../prefadvanced.cpp" line="518"/>
@@ -5823,7 +5823,7 @@ Der Dateiname der Wiedergabeliste muss eine bestimmten Endung haben, z. B. „.p
     <message>
         <location filename="../prefadvanced.cpp" line="543"/>
         <source>Run %1 in its own window</source>
-        <translation>%1 im eigenem Fenster ausführen</translation>
+        <translation>%1 im eigenen Fenster ausführen</translation>
     </message>
     <message>
         <location filename="../prefadvanced.cpp" line="544"/>
@@ -5868,7 +5868,7 @@ Der Dateiname der Wiedergabeliste muss eine bestimmten Endung haben, z. B. „.p
     <message>
         <location filename="../prefadvanced.cpp" line="503"/>
         <source>Here you can specify a list of &lt;i&gt;actions&lt;/i&gt; which will be run every time a file is opened. You&apos;ll find all available actions in the key shortcut editor in the &lt;b&gt;Keyboard and mouse&lt;/b&gt; section. The actions must be separated by spaces. Checkable actions can be followed by &lt;i&gt;true&lt;/i&gt; or &lt;i&gt;false&lt;/i&gt; to enable or disable the action.</source>
-        <translation>Hier kann eine Liste der &lt;i&gt;Aktionen&lt;/i&gt; angegeben werden, die jedes mal ausgeführt werden, wenn eine Datei geöffnet wird. Alle verfügbaren Aktionen können im Bereich &lt;b&gt;Tastatur und Maus&lt;/b&gt;der Tastaturkurzbefehlbearbeitung gefunden werden. Die Aktionen müssen durch Leerzeichen getrennt sein. Mit &lt;i&gt;wahr&lt;/i&gt; oder &lt;i&gt;falsch&lt;/i&gt; werden Aktionen aktiviert oder deaktiviert.</translation>
+        <translation>Hier kann eine Liste der &lt;i&gt;Aktionen&lt;/i&gt; angegeben werden, die jedes Mal ausgeführt werden, wenn eine Datei geöffnet wird. Alle verfügbaren Aktionen können im Bereich &lt;b&gt;Tastatur und Maus&lt;/b&gt; der Tastaturkurzbefehlbearbeitung gefunden werden. Die Aktionen müssen durch Leerzeichen getrennt sein. Mit &lt;i&gt;wahr&lt;/i&gt; oder &lt;i&gt;falsch&lt;/i&gt; werden Aktionen aktiviert oder deaktiviert.</translation>
     </message>
     <message>
         <location filename="../prefadvanced.cpp" line="104"/>
@@ -5904,12 +5904,12 @@ Der Dateiname der Wiedergabeliste muss eine bestimmten Endung haben, z. B. „.p
     <message>
         <location filename="../prefadvanced.ui" line="187"/>
         <source>R&amp;un the following actions every time a file is opened. The actions must be separated with spaces:</source>
-        <translation>Fol&amp;gende Aktionen starten, wenn die Datei geöffnet wird. Die Aktionen müssen per Leerzeichen von einander getrennt sein:</translation>
+        <translation>Folgende Aktionen starten, wenn die Datei &amp;geöffnet wird. Die Aktionen müssen per Leerzeichen voneinander getrennt sein:</translation>
     </message>
     <message>
         <location filename="../prefadvanced.ui" line="457"/>
         <source>A&amp;udio filters:</source>
-        <translation>A&amp;udiofilter:</translation>
+        <translation>&amp;Audiofilter:</translation>
     </message>
     <message>
         <location filename="../prefadvanced.ui" line="527"/>
@@ -5937,7 +5937,7 @@ Der Dateiname der Wiedergabeliste muss eine bestimmten Endung haben, z. B. „.p
     <message>
         <location filename="../prefadvanced.ui" line="638"/>
         <source>&amp;Verbose</source>
-        <translation>Aus&amp;führlich</translation>
+        <translation>&amp;Ausführlich</translation>
     </message>
     <message>
         <location filename="../prefadvanced.cpp" line="589"/>
@@ -5965,7 +5965,7 @@ Der Dateiname der Wiedergabeliste muss eine bestimmten Endung haben, z. B. „.p
     <message>
         <location filename="../prefassociations.cpp" line="216"/>
         <source>Not all files could be associated. Please check your security permissions and retry.</source>
-        <translation>Nicht alle Dateitypen konnten assoziiert werden. Bitte überprüfen Sie die Sicheheitseinstellungen und versuchen Sie es erneut.</translation>
+        <translation>Nicht alle Dateitypen konnten assoziiert werden. Bitte überprüfen Sie die Sicherheitseinstellungen und versuchen Sie es erneut.</translation>
     </message>
     <message>
         <location filename="../prefassociations.cpp" line="226"/>
@@ -6049,7 +6049,7 @@ Der Dateiname der Wiedergabeliste muss eine bestimmten Endung haben, z. B. „.p
     <message>
         <location filename="../prefdrives.cpp" line="243"/>
         <source>Choose your CDROM device. It will be used to play VCDs and Audio CDs.</source>
-        <translation>Wählen Sie ihr CD-Laufwerk aus. Es wird für die Wiedergabe von VCDs und Audio-CDs verwendet.</translation>
+        <translation>Wählen Sie Ihr CD-Laufwerk aus. Es wird für die Wiedergabe von VCDs und Audio-CDs verwendet.</translation>
     </message>
     <message>
         <location filename="../prefdrives.cpp" line="246"/>
@@ -6059,12 +6059,12 @@ Der Dateiname der Wiedergabeliste muss eine bestimmten Endung haben, z. B. „.p
     <message>
         <location filename="../prefdrives.cpp" line="247"/>
         <source>Choose your DVD device. It will be used to play DVDs.</source>
-        <translation>Wählen Sie ihr DVD-Laufwerk aus. Es wird für die Wiedergabe von DVDs verwendet.</translation>
+        <translation>Wählen Sie Ihr DVD-Laufwerk aus. Es wird für die Wiedergabe von DVDs verwendet.</translation>
     </message>
     <message>
         <location filename="../prefdrives.ui" line="72"/>
         <source>Select your &amp;CD device:</source>
-        <translation>&amp;CD-Laufwerk auswählen:</translation>
+        <translation>CD-&amp;Laufwerk auswählen:</translation>
     </message>
     <message>
         <location filename="../prefdrives.ui" line="172"/>
@@ -6089,7 +6089,7 @@ Der Dateiname der Wiedergabeliste muss eine bestimmten Endung haben, z. B. „.p
     <message>
         <location filename="../prefdrives.cpp" line="263"/>
         <source>Choose your Blu-ray device. It will be used to play Blu-ray discs.</source>
-        <translation>Wählen Sie ihr Blu-ray-Laufwerk aus. Es wird für die Wiedergabe von Blu-rays verwendet.</translation>
+        <translation>Wählen Sie Ihr Blu-ray-Laufwerk aus. Es wird für die Wiedergabe von Blu-rays verwendet.</translation>
     </message>
     <message>
         <location filename="../prefdrives.cpp" line="250"/>
@@ -6104,7 +6104,7 @@ Der Dateiname der Wiedergabeliste muss eine bestimmten Endung haben, z. B. „.p
     <message>
         <location filename="../prefdrives.cpp" line="229"/>
         <source>Select a DVD device or an ISO file</source>
-        <translation>CD-Laufwerk oder ISO-Datei auswählen</translation>
+        <translation>DVD-Laufwerk oder ISO-Datei auswählen</translation>
     </message>
     <message>
         <location filename="../prefdrives.cpp" line="235"/>
@@ -6240,7 +6240,7 @@ Der Dateiname der Wiedergabeliste muss eine bestimmten Endung haben, z. B. „.p
     <message>
         <location filename="../prefgeneral.cpp" line="1072"/>
         <source>The option &apos;other&apos; allows you to manually select the path of the executable.</source>
-        <translation>Über die Option »Anderes …« können Sie den Pfad der ausführbaren Datei manuell auszuwählen.</translation>
+        <translation>Über die Option »Anderes …« können Sie den Pfad der ausführbaren Datei manuell auswählen.</translation>
     </message>
     <message>
         <location filename="../prefgeneral.cpp" line="1075"/>
@@ -6275,7 +6275,7 @@ Der Dateiname der Wiedergabeliste muss eine bestimmten Endung haben, z. B. „.p
     <message>
         <location filename="../prefgeneral.cpp" line="1115"/>
         <source>For example %1 would save the screenshot as &apos;moviename_0001.png&apos;.</source>
-        <translation>Zum Beispiel %1 würde das Bildschirmfoto als »Dateiname_0001.png« speichern.</translation>
+        <translation>Zum Beispiel würde %1 das Bildschirmfoto als »Dateiname_0001.png« speichern.</translation>
     </message>
     <message>
         <location filename="../prefgeneral.cpp" line="1116"/>
@@ -6421,7 +6421,7 @@ Der Dateiname der Wiedergabeliste muss eine bestimmten Endung haben, z. B. „.p
     <message>
         <location filename="../prefgeneral.cpp" line="1268"/>
         <source>Requests the number of playback channels. %1 asks the decoder to decode the audio into as many channels as specified. Then it is up to the decoder to fulfill the requirement. This is usually only important when playing videos with AC3 audio (like DVDs). In that case liba52 does the decoding by default and correctly downmixes the audio into the requested number of channels. &lt;b&gt;Note&lt;/b&gt;: This option is honored by codecs (AC3 only), filters (surround) and audio output drivers (OSS at least).</source>
-        <translation>Anfrage der Anzahl von Wiedergabekanälen. %1 fragt den Dekoder, den Ton in die angebene Anzahl der Kanäle zu dekodieren. Anschließend ist es die Aufgabe des Dekoders die Bedingungen zu erfüllen. Das ist normalerweise nur bei der Wiedergabe von Videos mit AC3-Ton (wie z. B. bei DVDs) wichtig. In diesem Fall erledigt liba52 standardmäßig das Dekodieren und sorgt für das korrekten Heruntermischen des Tons, in die Anzahl der angeforderten Kanäle. &lt;b&gt;Hinweis&lt;/b&gt;: Diese Option hängt ab von Codecs (nur AC3), Filtern (Surround), und Audio-Ausgabetreibern (mindestens OSS).</translation>
+        <translation>Anfrage der Anzahl von Wiedergabekanälen. %1 fragt den Dekoder, den Ton in die angegebene Anzahl der Kanäle zu dekodieren. Anschließend ist es die Aufgabe des Dekoders, die Bedingungen zu erfüllen. Das ist normalerweise nur bei der Wiedergabe von Videos mit AC3-Ton (wie z. B. bei DVDs) wichtig. In diesem Fall erledigt liba52 standardmäßig das Dekodieren und sorgt für das korrekte Heruntermischen des Tons in die Anzahl der angeforderten Kanäle. &lt;b&gt;Hinweis&lt;/b&gt;: Diese Option hängt ab von Codecs (nur AC3), Filtern (Surround), und Audio-Ausgabetreibern (mindestens OSS).</translation>
     </message>
     <message>
         <location filename="../prefgeneral.cpp" line="1279"/>
@@ -6446,12 +6446,12 @@ Der Dateiname der Wiedergabeliste muss eine bestimmten Endung haben, z. B. „.p
     <message>
         <location filename="../prefgeneral.cpp" line="1170"/>
         <source>Dynamically changes the level of postprocessing depending on the available spare CPU time. The number you specify will be the maximum level used. Usually you can use some big number.</source>
-        <translation>Ändert dynamisch das Niveau der Nachbearbeitung, abhängig von der vorhandenen CPU-Auslastung. Die angegebene Zahl, ist das maximal zu benutzende Niveau. Normalerweise kann eine große Zahl angeben werden.</translation>
+        <translation>Ändert dynamisch das Niveau der Nachbearbeitung, abhängig von der vorhandenen CPU-Auslastung. Die angegebene Zahl ist das maximal zu benutzende Niveau. Normalerweise kann eine große Zahl angegeben werden.</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="1172"/>
         <source>&amp;Audio:</source>
-        <translation>&amp;Ton:</translation>
+        <translation>To&amp;n:</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="82"/>
@@ -6461,7 +6461,7 @@ Der Dateiname der Wiedergabeliste muss eine bestimmten Endung haben, z. B. „.p
     <message>
         <location filename="../prefgeneral.ui" line="1191"/>
         <source>Su&amp;btitles:</source>
-        <translation>U&amp;ntertitel:</translation>
+        <translation>Unte&amp;rtitel:</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="455"/>
@@ -6471,7 +6471,7 @@ Der Dateiname der Wiedergabeliste muss eine bestimmten Endung haben, z. B. „.p
     <message>
         <location filename="../prefgeneral.ui" line="35"/>
         <source>Multimedia &amp;engine:</source>
-        <translation>&amp;Multimediamodul:</translation>
+        <translation>Mu&amp;ltimediamodul:</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="163"/>
@@ -6491,7 +6491,7 @@ Der Dateiname der Wiedergabeliste muss eine bestimmten Endung haben, z. B. „.p
     <message>
         <location filename="../prefgeneral.ui" line="269"/>
         <source>&amp;Keep selected speed across files</source>
-        <translation>Eingestellte Geschwindigkeit für alle Dateien übernehmen.</translation>
+        <translation>Eingestellte Geschwindigkeit für &amp;alle Dateien übernehmen.</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="315"/>
@@ -6506,17 +6506,17 @@ Der Dateiname der Wiedergabeliste muss eine bestimmten Endung haben, z. B. „.p
     <message>
         <location filename="../prefgeneral.ui" line="641"/>
         <source>Disable &amp;screensaver</source>
-        <translation>&amp;Bildschirmschoner abschalten</translation>
+        <translation>Bildschirmschoner &amp;abschalten</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="775"/>
         <source>Global audio e&amp;qualizer</source>
-        <translation>&amp;Globaler Ton-Equalizer</translation>
+        <translation>Globaler Ton-Equali&amp;zer</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="784"/>
         <source>&amp;AC3/DTS passthrough over S/PDIF and HDMI</source>
-        <translation>&amp;AC3/DTS passthrough über S/PDIF und HDMI</translation>
+        <translation>AC3/DTS passthrough über S/&amp;PDIF und HDMI</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="894"/>
@@ -6591,7 +6591,7 @@ Der Dateiname der Wiedergabeliste muss eine bestimmten Endung haben, z. B. „.p
     <message>
         <location filename="../prefgeneral.ui" line="799"/>
         <source>C&amp;hannels by default:</source>
-        <translation>&amp;Voreingestellte Kanäle:</translation>
+        <translation>Voreingestellte &amp;Kanäle:</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="276"/>
@@ -6686,7 +6686,7 @@ Der Dateiname der Wiedergabeliste muss eine bestimmten Endung haben, z. B. „.p
     <message>
         <location filename="../prefgeneral.ui" line="1253"/>
         <source>Audi&amp;o:</source>
-        <translation>T&amp;on:</translation>
+        <translation>Ton&amp;spur:</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="1207"/>
@@ -6696,7 +6696,7 @@ Der Dateiname der Wiedergabeliste muss eine bestimmten Endung haben, z. B. „.p
     <message>
         <location filename="../prefgeneral.ui" line="1096"/>
         <source>Preferre&amp;d audio and subtitles</source>
-        <translation>&amp;Bevorzugter Ton und Untertitel</translation>
+        <translation>Bevorzugter Ton und Untert&amp;itel</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="1266"/>
@@ -6721,12 +6721,12 @@ Der Dateiname der Wiedergabeliste muss eine bestimmten Endung haben, z. B. „.p
     <message>
         <location filename="../prefgeneral.ui" line="523"/>
         <source>Add blac&amp;k borders for subtitles by default</source>
-        <translation>Sch&amp;warze Rahmen für Untertitel standardmäßig hinzufügen</translation>
+        <translation>Schwarze Rahmen für &amp;Untertitel standardmäßig hinzufügen</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="586"/>
         <source>Use s&amp;oftware video equalizer</source>
-        <translation>S&amp;oftware-Video-Equalizer verwenden</translation>
+        <translation>So&amp;ftware-Video-Equalizer verwenden</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="685"/>
@@ -6816,7 +6816,7 @@ Der Dateiname der Wiedergabeliste muss eine bestimmten Endung haben, z. B. „.p
     <message>
         <location filename="../prefgeneral.ui" line="752"/>
         <source>&amp;Enable the audio equalizer</source>
-        <translation>&amp;Ton-Equalizer aktivieren</translation>
+        <translation>Ton-&amp;Equalizer aktivieren</translation>
     </message>
     <message>
         <location filename="../prefgeneral.cpp" line="1205"/>
@@ -6826,7 +6826,7 @@ Der Dateiname der Wiedergabeliste muss eine bestimmten Endung haben, z. B. „.p
     <message>
         <location filename="../prefgeneral.cpp" line="1206"/>
         <source>Enable/disable drawing video by 16-pixel height slices/bands. If disabled, the whole frame is drawn in a single run. May be faster or slower, depending on video card and available cache. It has effect only with libmpeg2 and libavcodec codecs.</source>
-        <translation>Das Darstellen von Videos durch 16 Pixel große Slices aktivieren/deaktivieren. Wenn deaktivert, wird das gesamte Bild in einem Durchgang dargestellt. Abhängig von der Grafikkarte und dem verfügbaren Zwischenspeicher kann dieser Modus schneller oder langsamer sein. Dies gilt nur für die libmpeg2- und libavcodec-Codecs.</translation>
+        <translation>Das Darstellen von Videos durch 16 Pixel große Slices aktivieren/deaktivieren. Wenn deaktiviert, wird das gesamte Bild in einem Durchgang dargestellt. Abhängig von der Grafikkarte und dem verfügbaren Zwischenspeicher kann dieser Modus schneller oder langsamer sein. Dies gilt nur für die libmpeg2- und libavcodec-Codecs.</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="607"/>
@@ -6836,7 +6836,7 @@ Der Dateiname der Wiedergabeliste muss eine bestimmten Endung haben, z. B. „.p
     <message>
         <location filename="../prefgeneral.ui" line="283"/>
         <source>&amp;Close when finished playback</source>
-        <translation>S&amp;chließen, wenn die Wiedergabe beendet ist</translation>
+        <translation>Schließen, &amp;wenn die Wiedergabe beendet ist</translation>
     </message>
     <message>
         <location filename="../prefgeneral.cpp" line="492"/>
@@ -6857,7 +6857,7 @@ Der Dateiname der Wiedergabeliste muss eine bestimmten Endung haben, z. B. „.p
     <message>
         <location filename="../prefgeneral.cpp" line="1186"/>
         <source>This option sets the default zoom which will be used for new videos.</source>
-        <translation>Diese Option bestimmt die Standardvergrößerung, der bei neuen Videos angewendet wird.</translation>
+        <translation>Diese Option bestimmt die Standardvergrößerung, die bei neuen Videos angewendet wird.</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="532"/>
@@ -6872,7 +6872,7 @@ Der Dateiname der Wiedergabeliste muss eine bestimmten Endung haben, z. B. „.p
     <message>
         <location filename="../prefgeneral.cpp" line="1082"/>
         <source>Usually SMPlayer will remember the settings for each file you play (audio track selected, volume, filters...). Disable this option if you don&apos;t like this feature.</source>
-        <translation>Normalerweise merkt sich SMPlayer an die Einstellungen für jede Datei, die abgespielt wurde (die gewählte Tonspur, Lautstärke, Filter …). Deaktivieren Sie diese Option, falls Ihnen diese Funktion nicht gefällt.</translation>
+        <translation>Normalerweise merkt sich SMPlayer die Einstellungen für jede Datei, die abgespielt wurde (die gewählte Tonspur, Lautstärke, Filter …). Deaktivieren Sie diese Option, falls Ihnen diese Funktion nicht gefällt.</translation>
     </message>
     <message>
         <location filename="../prefgeneral.cpp" line="1139"/>
@@ -6888,7 +6888,7 @@ Der Dateiname der Wiedergabeliste muss eine bestimmten Endung haben, z. B. „.p
         <location filename="../prefgeneral.ui" line="363"/>
         <location filename="../prefgeneral.ui" line="693"/>
         <source>Ou&amp;tput driver:</source>
-        <translation>&amp;Ausgabetreiber:</translation>
+        <translation>Ausgabet&amp;reiber:</translation>
     </message>
     <message>
         <location filename="../prefgeneral.cpp" line="1216"/>
@@ -6898,7 +6898,7 @@ Der Dateiname der Wiedergabeliste muss eine bestimmten Endung haben, z. B. „.p
     <message>
         <location filename="../prefgeneral.cpp" line="1217"/>
         <source>If this option is enabled, black borders will be added to the image in fullscreen mode. This allows subtitles to be displayed on the black borders.</source>
-        <translation>Wenn diese Option aktiviert ist, werden dem Bild im im Vollbildmodus schwarze Ränder hinzugefügt. Untertitel werden so, dann auf dem schwarzen Rand angezeigt.</translation>
+        <translation>Wenn diese Option aktiviert ist, werden dem Bild im Vollbildmodus schwarze Ränder hinzugefügt. Untertitel werden dann so auf dem schwarzen Rand angezeigt.</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="634"/>
@@ -6928,7 +6928,7 @@ Der Dateiname der Wiedergabeliste muss eine bestimmten Endung haben, z. B. „.p
     <message>
         <location filename="../prefgeneral.cpp" line="1097"/>
         <source>&lt;b&gt;one ini file&lt;/b&gt;: the settings for all played files will be saved in a single ini file (%1)</source>
-        <translation>&lt;b&gt;eine INI-Datei&lt;/b&gt;: die Einstellungen für alle wiedergegeben Dateien werden in einer einzigen INI-Datei gespeichert (%1)</translation>
+        <translation>&lt;b&gt;eine INI-Datei&lt;/b&gt;: die Einstellungen für alle wiedergegebenen Dateien werden in einer einzigen INI-Datei gespeichert (%1)</translation>
     </message>
     <message>
         <location filename="../prefgeneral.cpp" line="1101"/>
@@ -6993,7 +6993,7 @@ Der Dateiname der Wiedergabeliste muss eine bestimmten Endung haben, z. B. „.p
     <message>
         <location filename="../prefgeneral.cpp" line="1282"/>
         <source>If this option is checked, the same volume will be used for all files you play. If the option is not checked each file uses its own volume.</source>
-        <translation>Wenn diese Option aktiviert ist, wird die gleiche Lautstärke für alle Dateien verwendet, die abgespielt werden. Ist die Option deaktiviert, verwendet Jede Datei eine individuelle Lautstärke.</translation>
+        <translation>Wenn diese Option aktiviert ist, wird die gleiche Lautstärke für alle Dateien verwendet, die abgespielt werden. Ist die Option deaktiviert, verwendet jede Datei eine individuelle Lautstärke.</translation>
     </message>
     <message>
         <location filename="../prefgeneral.cpp" line="1285"/>
@@ -7003,7 +7003,7 @@ Der Dateiname der Wiedergabeliste muss eine bestimmten Endung haben, z. B. „.p
     <message>
         <location filename="../prefgeneral.ui" line="879"/>
         <source>Glo&amp;bal volume</source>
-        <translation>&amp;Globale Lautstärke</translation>
+        <translation>Glo&amp;bale Lautstärke</translation>
     </message>
     <message>
         <location filename="../prefgeneral.cpp" line="1227"/>
@@ -7033,7 +7033,7 @@ Der Dateiname der Wiedergabeliste muss eine bestimmten Endung haben, z. B. „.p
     <message>
         <location filename="../prefgeneral.ui" line="654"/>
         <source>Swit&amp;ch screensaver off</source>
-        <translation>&amp;Bildschirmschoner ausschalten</translation>
+        <translation>Bi&amp;ldschirmschoner ausschalten</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="661"/>
@@ -7078,7 +7078,7 @@ Der Dateiname der Wiedergabeliste muss eine bestimmten Endung haben, z. B. „.p
     <message>
         <location filename="../prefgeneral.ui" line="1028"/>
         <source>A-V sync &amp;correction</source>
-        <translation>A-V-Syn&amp;chronisationskorrektur</translation>
+        <translation>A-V-Sy&amp;nchronisationskorrektur</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="1051"/>
@@ -7141,7 +7141,7 @@ Der Dateiname der Wiedergabeliste muss eine bestimmten Endung haben, z. B. „.p
     <message>
         <location filename="../prefinput.ui" line="107"/>
         <source>Select &amp;keys...</source>
-        <translation>&amp;Tasten auswählen …</translation>
+        <translation>Tasten &amp;auswählen …</translation>
     </message>
     <message>
         <location filename="../prefinput.ui" line="117"/>
@@ -7161,7 +7161,7 @@ Der Dateiname der Wiedergabeliste muss eine bestimmten Endung haben, z. B. „.p
     <message>
         <location filename="../prefinput.ui" line="406"/>
         <source>Don&apos;t &amp;trigger the left click action with a double click</source>
-        <translation>Die &amp;Linksklickfunktion nicht mit einem Doppelklick auslösen</translation>
+        <translation>Die Linksklickfunktion &amp;nicht mit einem Doppelklick auslösen</translation>
     </message>
     <message>
         <location filename="../prefinput.cpp" line="161"/>
@@ -7210,7 +7210,7 @@ Der Dateiname der Wiedergabeliste muss eine bestimmten Endung haben, z. B. „.p
     <message>
         <location filename="../prefinput.ui" line="321"/>
         <source>&amp;Wheel function:</source>
-        <translation>&amp;Mausradfunktion:</translation>
+        <translation>Mau&amp;sradfunktion:</translation>
     </message>
     <message>
         <location filename="../prefinput.cpp" line="380"/>
@@ -7366,7 +7366,7 @@ Der Dateiname der Wiedergabeliste muss eine bestimmten Endung haben, z. B. „.p
     <message>
         <location filename="../prefinput.ui" line="246"/>
         <source>M&amp;iddle click</source>
-        <translation>&amp;Mittelklick</translation>
+        <translation>Mittel&amp;klick</translation>
     </message>
     <message>
         <location filename="../prefinput.ui" line="259"/>
@@ -7568,7 +7568,7 @@ Der Dateiname der Wiedergabeliste muss eine bestimmten Endung haben, z. B. „.p
     <message>
         <location filename="../prefinput.cpp" line="418"/>
         <source>This option controls what to do when the mouse is moved while pressing the left button.</source>
-        <translation>Diese Option legt das Ereignis fest, dass beim Bewegen der Maus, bei gedrückter linker Taste, ausgeführt wird.</translation>
+        <translation>Diese Option legt das Ereignis fest, das beim Bewegen der Maus bei gedrückter linker Taste ausgeführt wird.</translation>
     </message>
     <message>
         <location filename="../prefinput.cpp" line="419"/>
@@ -7652,7 +7652,7 @@ Der Dateiname der Wiedergabeliste muss eine bestimmten Endung haben, z. B. „.p
     <message>
         <location filename="../prefinput.ui" line="437"/>
         <source>M&amp;ouse wheel functions</source>
-        <translation>&amp;Mausradfunktionen</translation>
+        <translation>Mausrad&amp;funktionen</translation>
     </message>
     <message>
         <location filename="../prefinput.ui" line="449"/>
@@ -7692,7 +7692,7 @@ Der Dateiname der Wiedergabeliste muss eine bestimmten Endung haben, z. B. „.p
     <message>
         <location filename="../prefinterface.ui" line="36"/>
         <source>&amp;Interface</source>
-        <translation>&amp;Oberfläche</translation>
+        <translation>Ober&amp;fläche</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="67"/>
@@ -7753,7 +7753,7 @@ Der Dateiname der Wiedergabeliste muss eine bestimmten Endung haben, z. B. „.p
     <message>
         <location filename="../prefinterface.cpp" line="212"/>
         <source>Mouse &amp;wheel jump</source>
-        <translation>&amp;Sprung per Mausrad</translation>
+        <translation>Sprung per &amp;Mausrad</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="697"/>
@@ -7763,22 +7763,22 @@ Der Dateiname der Wiedergabeliste muss eine bestimmten Endung haben, z. B. „.p
     <message>
         <location filename="../prefinterface.ui" line="918"/>
         <source>Ma&amp;x. items</source>
-        <translation>&amp;Maximale Einträge:</translation>
+        <translation>Maximale &amp;Einträge:</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="365"/>
         <source>St&amp;yle:</source>
-        <translation>&amp;Stil:</translation>
+        <translation>Sti&amp;l:</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="251"/>
         <source>Ico&amp;n set:</source>
-        <translation>&amp;Symbolsatz:</translation>
+        <translation>Sy&amp;mbolsatz:</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="182"/>
         <source>L&amp;anguage:</source>
-        <translation>&amp;Sprache:</translation>
+        <translation>Sp&amp;rache:</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="42"/>
@@ -7803,12 +7803,12 @@ Der Dateiname der Wiedergabeliste muss eine bestimmten Endung haben, z. B. „.p
     <message>
         <location filename="../prefinterface.ui" line="150"/>
         <source>R&amp;emember position and size</source>
-        <translation>&amp;Position und Größe beibehalten</translation>
+        <translation>Position und &amp;Größe beibehalten</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="308"/>
         <source>S&amp;kin:</source>
-        <translation>Oberflä&amp;che:</translation>
+        <translation>Ob&amp;erfläche:</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="433"/>
@@ -7818,7 +7818,7 @@ Der Dateiname der Wiedergabeliste muss eine bestimmten Endung haben, z. B. „.p
     <message>
         <location filename="../prefinterface.ui" line="447"/>
         <source>&amp;Change...</source>
-        <translation>&amp;Ändern …</translation>
+        <translation>Ä&amp;ndern …</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="456"/>
@@ -7828,7 +7828,7 @@ Der Dateiname der Wiedergabeliste muss eine bestimmten Endung haben, z. B. „.p
     <message>
         <location filename="../prefinterface.ui" line="603"/>
         <source>&amp;Behaviour of time slider:</source>
-        <translation>&amp;Verhalten des Zeitschiebereglers:</translation>
+        <translation>Verhalten des &amp;Zeitschiebereglers:</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="620"/>
@@ -7843,12 +7843,12 @@ Der Dateiname der Wiedergabeliste muss eine bestimmten Endung haben, z. B. „.p
     <message>
         <location filename="../prefinterface.ui" line="513"/>
         <source>Pressi&amp;ng the stop button once resets the time position</source>
-        <translation>&amp;Einmaliges drücken der Stopptaste stellt die Zeitposition zurück</translation>
+        <translation>&amp;Einmaliges Drücken der Stopptaste stellt die Zeitposition zurück</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="674"/>
         <source>S&amp;how thumbnail preview on hover</source>
-        <translation>Vorschaubilder beim Überfahren mit der Maus anzeigen</translation>
+        <translation>Vorschaubilder &amp;beim Überfahren mit der Maus anzeigen</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="739"/>
@@ -7883,7 +7883,7 @@ Der Dateiname der Wiedergabeliste muss eine bestimmten Endung haben, z. B. „.p
     <message>
         <location filename="../prefinterface.ui" line="1038"/>
         <source>High &amp;DPI</source>
-        <translation>Hohe &amp;DPI</translation>
+        <translation>Hohe DP&amp;I</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="1044"/>
@@ -8014,7 +8014,7 @@ Wählen Sie 0, wird das Menü überhaupt nicht angezeigt.</translation>
     <message>
         <location filename="../prefinterface.cpp" line="267"/>
         <source>Scale fact&amp;or:</source>
-        <translation>Skalierungsfakt&amp;or:</translation>
+        <translation>S&amp;kalierungsfaktor:</translation>
     </message>
     <message>
         <location filename="../prefinterface.cpp" line="270"/>
@@ -8074,7 +8074,7 @@ Wählen Sie 0, wird das Menü überhaupt nicht angezeigt.</translation>
     <message>
         <location filename="../prefinterface.cpp" line="804"/>
         <source>You can change here the application&apos;s font.</source>
-        <translation>Hier kann die Anwendungschrift geändert werden.</translation>
+        <translation>Hier kann die Anwendungsschrift geändert werden.</translation>
     </message>
     <message>
         <location filename="../prefinterface.cpp" line="806"/>
@@ -8302,7 +8302,7 @@ Wählen Sie 0, wird das Menü überhaupt nicht angezeigt.</translation>
     <message>
         <location filename="../prefinterface.cpp" line="873"/>
         <source>This option sets the number of pixels that the floating control will be away from the bottom of the screen. Useful when the screen is a TV, as the overscan might prevent the control to be visible.</source>
-        <translation>Diese Option bestimmt die Anzahl an Pixeln, die die schwebende Steuerungsleiste vom unterem Bildschirmrand als Abstand haben wird. Das ist nützlich, wenn der Bildschirm ein Fernseher ist, da Übertastung verhindern könnte, dass die Steuerung sichtbar ist.</translation>
+        <translation>Diese Option bestimmt die Anzahl an Pixeln, die die schwebende Steuerungsleiste vom unteren Bildschirmrand als Abstand haben wird. Das ist nützlich, wenn der Bildschirm ein Fernseher ist, da Übertastung verhindern könnte, dass die Steuerung sichtbar ist.</translation>
     </message>
     <message>
         <location filename="../prefinterface.cpp" line="883"/>
@@ -8322,7 +8322,7 @@ Wählen Sie 0, wird das Menü überhaupt nicht angezeigt.</translation>
     <message>
         <location filename="../prefinterface.ui" line="758"/>
         <source>&amp;Width:</source>
-        <translation>&amp;Breite:</translation>
+        <translation>B&amp;reite:</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="784"/>
@@ -8359,7 +8359,7 @@ Wählen Sie 0, wird das Menü überhaupt nicht angezeigt.</translation>
     <message>
         <location filename="../prefinterface.ui" line="157"/>
         <source>&amp;Hide video window when playing audio files</source>
-        <translation>&amp;Filmfenster bei der Wiedergabe von Tondateien verstecken</translation>
+        <translation>Filmfenster bei der Wiedergabe von &amp;Tondateien verstecken</translation>
     </message>
     <message>
         <location filename="../prefinterface.cpp" line="837"/>
@@ -8369,7 +8369,7 @@ Wählen Sie 0, wird das Menü überhaupt nicht angezeigt.</translation>
     <message>
         <location filename="../prefinterface.cpp" line="838"/>
         <source>If this option is enabled, seeks are more accurate but they can be a little bit slower. May not work with some video formats.</source>
-        <translation>Wenn diese Option aktiv ist, ist das Spulen genauer, kann aber auch etwas langsamer sein. Funkioniert vielleicht nicht mit manchen Videoformaten.</translation>
+        <translation>Wenn diese Option aktiv ist, ist das Spulen genauer, kann aber auch etwas langsamer sein. Funktioniert vielleicht nicht mit manchen Videoformaten.</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="499"/>
@@ -8432,7 +8432,7 @@ Wählen Sie 0, wird das Menü überhaupt nicht angezeigt.</translation>
     <message>
         <location filename="../prefnetwork.ui" line="259"/>
         <source>Web Server</source>
-        <translation>Webbrowser</translation>
+        <translation>Webserver</translation>
     </message>
     <message>
         <location filename="../prefnetwork.ui" line="271"/>
@@ -8462,12 +8462,12 @@ Wählen Sie 0, wird das Menü überhaupt nicht angezeigt.</translation>
     <message>
         <location filename="../prefnetwork.ui" line="377"/>
         <source>Convert SRT subtitles to &amp;VTT</source>
-        <translation>SRT-Untertitel in &amp;VTT umwandeln</translation>
+        <translation>&amp;SRT-Untertitel in VTT umwandeln</translation>
     </message>
     <message>
         <location filename="../prefnetwork.ui" line="409"/>
         <source>&amp;Overwrite existing VTT files</source>
-        <translation>V&amp;orhandene VTT-Dateien überschreiben</translation>
+        <translation>Vorhandene VTT-&amp;Dateien überschreiben</translation>
     </message>
     <message>
         <location filename="../prefnetwork.ui" line="416"/>
@@ -8482,12 +8482,12 @@ Wählen Sie 0, wird das Menü überhaupt nicht angezeigt.</translation>
     <message>
         <location filename="../prefnetwork.ui" line="480"/>
         <source>&amp;Proxy</source>
-        <translation>&amp;Vermittlungsserver</translation>
+        <translation>Ver&amp;mittlungsserver</translation>
     </message>
     <message>
         <location filename="../prefnetwork.ui" line="486"/>
         <source>&amp;Enable proxy</source>
-        <translation>Vermittlungsserver &amp;aktivieren</translation>
+        <translation>&amp;Vermittlungsserver aktivieren</translation>
     </message>
     <message>
         <location filename="../prefnetwork.ui" line="499"/>
@@ -8498,12 +8498,12 @@ Wählen Sie 0, wird das Menü überhaupt nicht angezeigt.</translation>
         <location filename="../prefnetwork.ui" line="321"/>
         <location filename="../prefnetwork.ui" line="512"/>
         <source>&amp;Port:</source>
-        <translation>&amp;Anschluss (Port):</translation>
+        <translation>A&amp;nschluss (Port):</translation>
     </message>
     <message>
         <location filename="../prefnetwork.ui" line="200"/>
         <source>Allow AV&amp;1 codec</source>
-        <translation>AV1 Codec zulassen</translation>
+        <translation>&amp;AV1 Codec zulassen</translation>
     </message>
     <message>
         <location filename="../prefnetwork.ui" line="532"/>
@@ -8926,7 +8926,7 @@ Wählen Sie 0, wird das Menü überhaupt nicht angezeigt.</translation>
     <message>
         <location filename="../prefperformance.cpp" line="332"/>
         <source>Allow hard frame drop</source>
-        <translation>Verstärktes überspringen von Bildern erlauben</translation>
+        <translation>Verstärktes Überspringen von Bildern erlauben</translation>
     </message>
     <message>
         <location filename="../prefperformance.cpp" line="333"/>
@@ -8941,17 +8941,17 @@ Wählen Sie 0, wird das Menü überhaupt nicht angezeigt.</translation>
     <message>
         <location filename="../prefperformance.ui" line="131"/>
         <source>&amp;Allow frame drop</source>
-        <translation>&amp;Überspringen von Bildern erlauben</translation>
+        <translation>Überspringen von &amp;Bildern erlauben</translation>
     </message>
     <message>
         <location filename="../prefperformance.ui" line="138"/>
         <source>Allow &amp;hard frame drop (can lead to image distortion)</source>
-        <translation>&amp;Verstärktes überspringen von Bildern erlauben. (Kann zu Bildverzerrungen führen)</translation>
+        <translation>&amp;Verstärktes Überspringen von Bildern erlauben (kann zu Bildverzerrungen führen)</translation>
     </message>
     <message>
         <location filename="../prefperformance.ui" line="290"/>
         <source>&amp;Fast audio track switching</source>
-        <translation>&amp;Schneller Tonspurwechsel</translation>
+        <translation>Schneller &amp;Tonspurwechsel</translation>
     </message>
     <message>
         <location filename="../prefperformance.ui" line="318"/>
@@ -9031,7 +9031,7 @@ Wählen Sie 0, wird das Menü überhaupt nicht angezeigt.</translation>
     <message>
         <location filename="../prefperformance.ui" line="374"/>
         <source>Cache for &amp;local files:</source>
-        <translation>Zwischenspeicher für &amp;lokale Dateien:</translation>
+        <translation>Z&amp;wischenspeicher für lokale Dateien:</translation>
     </message>
     <message>
         <location filename="../prefperformance.ui" line="45"/>
@@ -9041,7 +9041,7 @@ Wählen Sie 0, wird das Menü überhaupt nicht angezeigt.</translation>
     <message>
         <location filename="../prefperformance.ui" line="411"/>
         <source>Cache for &amp;streams:</source>
-        <translation>Zwischenspeicher für &amp;Datenströme:</translation>
+        <translation>Zwischenspeicher &amp;für Datenströme:</translation>
     </message>
     <message>
         <location filename="../prefperformance.cpp" line="117"/>
@@ -9066,7 +9066,7 @@ Wählen Sie 0, wird das Menü überhaupt nicht angezeigt.</translation>
     <message>
         <location filename="../prefperformance.cpp" line="362"/>
         <source>This option allows to skips the loop filter (AKA deblocking) during H.264 decoding. Since the filtered frame is supposed to be used as reference for decoding dependent frames this has a worse effect on quality than not doing deblocking on e.g. MPEG-2 video. But at least for high bitrate HDTV this provides a big speedup with no visible quality loss.</source>
-        <translation>Diese Option ermöglicht das Überspringen des Schleifenfilters (auch bekannt als Klötzchenfilter) während der H.264-Dekodierung. Da bei den gefilterten Einzelbildern davon ausgegangen wird, dass sie als Referenz für das Entschlüsseln von abhängigen Einzelbildern verwendet werden, hat dies einen schlechteren Effekt auf die Qualität, als beispielsweise das Übersrpingen des Schleifenfilters bei MPEG-2-Videos. Jedoch ergibt sich zumindest bei HDTV mit hohen Bitraten, eine große Beschleunigung ohne sichtbaren Qualitätsverlust.</translation>
+        <translation>Diese Option ermöglicht das Überspringen des Schleifenfilters (auch bekannt als Klötzchenfilter) während der H.264-Dekodierung. Da bei den gefilterten Einzelbildern davon ausgegangen wird, dass sie als Referenz für das Entschlüsseln von abhängigen Einzelbildern verwendet werden, hat dies einen schlechteren Effekt auf die Qualität, als beispielsweise das Überspringen des Schleifenfilters bei MPEG-2-Videos. Jedoch ergibt sich zumindest bei HDTV mit hohen Bitraten, eine große Beschleunigung ohne sichtbaren Qualitätsverlust.</translation>
     </message>
     <message>
         <location filename="../prefperformance.cpp" line="36"/>
@@ -9087,7 +9087,7 @@ Wählen Sie 0, wird das Menü überhaupt nicht angezeigt.</translation>
     <message>
         <location filename="../prefperformance.cpp" line="324"/>
         <source>Set process priority for %1 according to the predefined priorities available under Windows.&lt;br&gt;&lt;b&gt;Warning:&lt;/b&gt; Using realtime priority can cause system lockup.</source>
-        <translation>Legt die Prozessorpriorität für %1 fest, gemäß den unter Windows vordefinierten Prioritäten.&lt;br&gt;&lt;b&gt;Achtung:&lt;/b&gt;Das Verwenden von Echtzeit als Priorität kann das System sperren.</translation>
+        <translation>Legt die Prozessorpriorität für %1 fest, gemäß den unter Windows vordefinierten Prioritäten.&lt;br&gt;&lt;b&gt;Achtung:&lt;/b&gt; Das Verwenden von Echtzeit als Priorität kann das System sperren.</translation>
     </message>
     <message>
         <location filename="../prefperformance.cpp" line="340"/>
@@ -9147,7 +9147,7 @@ Wählen Sie 0, wird das Menü überhaupt nicht angezeigt.</translation>
     <message>
         <location filename="../prefperformance.cpp" line="370"/>
         <source>&lt;b&gt;Enabled&lt;/b&gt;: the loop filter is not skipped</source>
-        <translation>&lt;b&gt;Eingeschaltet&lt;/b&gt;: der Schleifenfilter wird nicht überspringen</translation>
+        <translation>&lt;b&gt;Eingeschaltet&lt;/b&gt;: der Schleifenfilter wird nicht übersprungen</translation>
     </message>
     <message>
         <location filename="../prefperformance.cpp" line="371"/>
@@ -9162,7 +9162,7 @@ Wählen Sie 0, wird das Menü überhaupt nicht angezeigt.</translation>
     <message>
         <location filename="../prefperformance.cpp" line="378"/>
         <source>Try to use the non-free CoreAVC codec when no other codec is specified and a non-VDPAU video output is selected.</source>
-        <translation>Bitte den nicht freien CoreAVC-Codec versuchen, wenn keine anderer Codec angegeben ist und eine nicht-VDPAU-Video-Ausgabe ausgewählt ist.</translation>
+        <translation>Bitte den nicht freien CoreAVC-Codec versuchen, wenn kein anderer Codec angegeben ist und eine nicht-VDPAU-Video-Ausgabe ausgewählt ist.</translation>
     </message>
     <message>
         <location filename="../prefperformance.cpp" line="380"/>
@@ -9222,7 +9222,7 @@ Wählen Sie 0, wird das Menü überhaupt nicht angezeigt.</translation>
     <message>
         <location filename="../prefperformance.ui" line="159"/>
         <source>&amp;Threads for decoding (MPEG-1/2 and H.264 only):</source>
-        <translation>&amp;Stränge zur Dekodierung (MPEG-1/2 und H.264):</translation>
+        <translation>Stränge zur &amp;Dekodierung (MPEG-1/2 und H.264):</translation>
     </message>
     <message>
         <location filename="../prefperformance.cpp" line="377"/>
@@ -9385,17 +9385,17 @@ Wählen Sie 0, wird das Menü überhaupt nicht angezeigt.</translation>
     <message>
         <location filename="../prefplaylist.cpp" line="216"/>
         <source>&lt;b&gt;Video files&lt;/b&gt;: all video files found in the folder will be added</source>
-        <translation>&lt;b&gt;Video-Dateien&lt;/b&gt;: alle in dem Ordner gefunden Video-Dateien, werden hinzugefügt</translation>
+        <translation>&lt;b&gt;Video-Dateien&lt;/b&gt;: alle in dem Ordner gefundenen Video-Dateien werden hinzugefügt</translation>
     </message>
     <message>
         <location filename="../prefplaylist.cpp" line="217"/>
         <source>&lt;b&gt;Audio files&lt;/b&gt;: all audio files found in the folder will be added</source>
-        <translation>&lt;b&gt;Tondateien&lt;/b&gt;: alle in dem Ordner gefunden Tondateien, werden hinzugefügt</translation>
+        <translation>&lt;b&gt;Tondateien&lt;/b&gt;: alle in dem Ordner gefundenen Tondateien werden hinzugefügt</translation>
     </message>
     <message>
         <location filename="../prefplaylist.cpp" line="218"/>
         <source>&lt;b&gt;Video and audio files&lt;/b&gt;: all video and audio files found in the folder will be added</source>
-        <translation>&lt;b&gt;Video- und Tondateien&lt;/b&gt;: alle in dem Ordner gefunden Video- und Tondateien, werden hinzugefügt</translation>
+        <translation>&lt;b&gt;Video- und Tondateien&lt;/b&gt;: alle in dem Ordner gefundenen Video- und Tondateien werden hinzugefügt</translation>
     </message>
     <message>
         <location filename="../prefplaylist.cpp" line="219"/>
@@ -9430,7 +9430,7 @@ Wählen Sie 0, wird das Menü überhaupt nicht angezeigt.</translation>
     <message>
         <location filename="../prefplaylist.ui" line="24"/>
         <source>&amp;Playlist</source>
-        <translation>Wiedergabeliste</translation>
+        <translation>&amp;Wiedergabeliste</translation>
     </message>
     <message>
         <location filename="../prefplaylist.cpp" line="222"/>
@@ -9445,12 +9445,12 @@ Wählen Sie 0, wird das Menü überhaupt nicht angezeigt.</translation>
     <message>
         <location filename="../prefplaylist.cpp" line="228"/>
         <source>Check this option to inquire the files to be added to the playlist for some info. That allows to show the title name (if available) and length of the files. Otherwise this info won&apos;t be available until the file is actually played. Beware: this option can be slow, specially if you add many files.</source>
-        <translation>Aktivieren Sie diese Option, um Informationen über die zur Wiedergabeliste hinzugefügten Dateien zu erhalten. Dies ermöglicht die Anzeige des Titelnames (falls verfügbar) und der Länge der Dateien. Wenn diese Option deaktiviert ist, werden diese Informationen erst zur Verfügung stehen, wenn die Datei tatsächlich abgespielt wird. Achtung: Diese Option kann langsam sein, besonders, wenn Sie viele Dateien hinzufügen.</translation>
+        <translation>Aktivieren Sie diese Option, um Informationen über die zur Wiedergabeliste hinzugefügten Dateien zu erhalten. Dies ermöglicht die Anzeige des Titelnamens (falls verfügbar) und der Länge der Dateien. Wenn diese Option deaktiviert ist, werden diese Informationen erst zur Verfügung stehen, wenn die Datei tatsächlich abgespielt wird. Achtung: Diese Option kann langsam sein, besonders, wenn Sie viele Dateien hinzufügen.</translation>
     </message>
     <message>
         <location filename="../prefplaylist.ui" line="101"/>
         <source>Add files from &amp;folder:</source>
-        <translation>Dateien aus einem &amp;Ordner hinzufügen:</translation>
+        <translation>Dateien aus &amp;einem Ordner hinzufügen:</translation>
     </message>
     <message>
         <location filename="../prefplaylist.ui" line="36"/>
@@ -9465,7 +9465,7 @@ Wählen Sie 0, wird das Menü überhaupt nicht angezeigt.</translation>
     <message>
         <location filename="../prefplaylist.ui" line="43"/>
         <source>S&amp;tart playback after loading a playlist</source>
-        <translation>Wie&amp;dergabe nach dem Laden einer Wiedergabeliste automatisch starten</translation>
+        <translation>Wiedergabe nach dem &amp;Laden einer Wiedergabeliste automatisch starten</translation>
     </message>
     <message>
         <location filename="../prefplaylist.ui" line="50"/>
@@ -9500,7 +9500,7 @@ Wählen Sie 0, wird das Menü überhaupt nicht angezeigt.</translation>
     <message>
         <location filename="../prefplaylist.ui" line="157"/>
         <source>Display title name instead of &amp;filename</source>
-        <translation>Titelnamen statt Dateinamen anzeigen</translation>
+        <translation>&amp;Titelnamen statt Dateinamen anzeigen</translation>
     </message>
     <message>
         <location filename="../prefplaylist.ui" line="164"/>
@@ -9525,7 +9525,7 @@ Wählen Sie 0, wird das Menü überhaupt nicht angezeigt.</translation>
     <message>
         <location filename="../prefplaylist.ui" line="205"/>
         <source>&amp;Save a copy of the playlist on exit</source>
-        <translation>Kopie der Wiedergabeliste beim Beenden &amp;speichern</translation>
+        <translation>&amp;Kopie der Wiedergabeliste beim Beenden speichern</translation>
     </message>
     <message>
         <location filename="../prefplaylist.ui" line="212"/>
@@ -9582,7 +9582,7 @@ Wählen Sie 0, wird das Menü überhaupt nicht angezeigt.</translation>
     <message>
         <location filename="../prefsubtitles.ui" line="51"/>
         <source>Au&amp;toload subtitles files (*.srt, *.sub...):</source>
-        <translation>&amp;Untertitel automatisch laden (*.srt, *.sub, …):</translation>
+        <translation>Untertitel automatisch &amp;laden (*.srt, *.sub, …):</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.ui" line="64"/>
@@ -9622,7 +9622,7 @@ Wählen Sie 0, wird das Menü überhaupt nicht angezeigt.</translation>
     <message>
         <location filename="../prefsubtitles.cpp" line="429"/>
         <source>Include subtitles on screenshots</source>
-        <translation>Untertitel auf Bidschirmfotos miteinbeziehen</translation>
+        <translation>Untertitel auf Bildschirmfotos miteinbeziehen</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.cpp" line="483"/>
@@ -9682,7 +9682,7 @@ Wählen Sie 0, wird das Menü überhaupt nicht angezeigt.</translation>
     <message>
         <location filename="../prefsubtitles.ui" line="172"/>
         <source>Try to a&amp;utodetect for this language:</source>
-        <translation>&amp;Versuchen für folgende Sprache automatisch zu erkennen:</translation>
+        <translation>Versuchen für folgende &amp;Sprache automatisch zu erkennen:</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.cpp" line="513"/>
@@ -9702,7 +9702,7 @@ Wählen Sie 0, wird das Menü überhaupt nicht angezeigt.</translation>
     <message>
         <location filename="../prefsubtitles.cpp" line="434"/>
         <source>This option enables the ASS library, which allows to display subtitles with multiple colors, fonts...</source>
-        <translation>Diese Option aktiviert die ASS-Bibliothek, welche es erlaubt, das Untertitel in verschiedenen Farben, Schriften usw. angezeigt werden.</translation>
+        <translation>Diese Option aktiviert die ASS-Bibliothek, welche es erlaubt, dass Untertitel in verschiedenen Farben, Schriften usw. angezeigt werden.</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.cpp" line="444"/>
@@ -9712,7 +9712,7 @@ Wählen Sie 0, wird das Menü überhaupt nicht angezeigt.</translation>
     <message>
         <location filename="../prefsubtitles.cpp" line="445"/>
         <source>If this option is enabled the Windows system fonts will be available for subtitles. There&apos;s an inconvenience: a font cache have to be created which can take some time.</source>
-        <translation>Wenn diese Option aktiviert ist, sind die Windows-Systemschriften für die Untertitel verfügbar. Da ist ein Unannehmlichkeit: ein Schriftzwischenspeicher muss geschaffen werden, was einige Zeit benötigt.</translation>
+        <translation>Wenn diese Option aktiviert ist, sind die Windows-Systemschriften für die Untertitel verfügbar. Es gibt eine Unannehmlichkeit: Ein Schriftzwischenspeicher muss erstellt werden, was einige Zeit benötigt.</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.cpp" line="448"/>
@@ -9742,7 +9742,7 @@ Wählen Sie 0, wird das Menü überhaupt nicht angezeigt.</translation>
     <message>
         <location filename="../prefsubtitles.cpp" line="481"/>
         <source>If checked, the text will be displayed in &lt;i&gt;italic&lt;/i&gt;.</source>
-        <translation>Wenn diese Option aktiviert ist, wird der Text &lt;b&gt;kursiv&lt;/b&gt; dargestellt.</translation>
+        <translation>Wenn diese Option aktiviert ist, wird der Text &lt;i&gt;kursiv&lt;/i&gt; dargestellt.</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.cpp" line="492"/>
@@ -9827,7 +9827,7 @@ Wählen Sie 0, wird das Menü überhaupt nicht angezeigt.</translation>
     <message>
         <location filename="../prefsubtitles.ui" line="435"/>
         <source>&amp;Italic</source>
-        <translation>&amp;Kursiv</translation>
+        <translation>Kurs&amp;iv</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.ui" line="447"/>
@@ -9837,12 +9837,12 @@ Wählen Sie 0, wird das Menü überhaupt nicht angezeigt.</translation>
     <message>
         <location filename="../prefsubtitles.ui" line="456"/>
         <source>&amp;Text:</source>
-        <translation>&amp;Text:</translation>
+        <translation>Te&amp;xt:</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.ui" line="482"/>
         <source>&amp;Border:</source>
-        <translation>&amp;Rahmen:</translation>
+        <translation>Rah&amp;men:</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.ui" line="534"/>
@@ -9857,12 +9857,12 @@ Wählen Sie 0, wird das Menü überhaupt nicht angezeigt.</translation>
     <message>
         <location filename="../prefsubtitles.ui" line="563"/>
         <source>&amp;Right:</source>
-        <translation>&amp;Rechts:</translation>
+        <translation>R&amp;echts:</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.ui" line="583"/>
         <source>Verti&amp;cal:</source>
-        <translation>Verti&amp;kal:</translation>
+        <translation>Ver&amp;tikal:</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.ui" line="619"/>
@@ -9902,7 +9902,7 @@ Wählen Sie 0, wird das Menü überhaupt nicht angezeigt.</translation>
     <message>
         <location filename="../prefsubtitles.ui" line="790"/>
         <source>A&amp;pply style to ASS files too</source>
-        <translation>&amp;Stil auch auf ASS-Dateien anwenden</translation>
+        <translation>Stil auch auf ASS-Dateien an&amp;wenden</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.ui" line="839"/>
@@ -9980,7 +9980,7 @@ Wählen Sie 0, wird das Menü überhaupt nicht angezeigt.</translation>
     <message>
         <location filename="../prefsubtitles.cpp" line="518"/>
         <source>If border style is set to &lt;i&gt;outline&lt;/i&gt;, this option specifies the depth of the drop shadow behind the text in pixels.</source>
-        <translation>Wenn der Rahmenstil auf &lt;i&gt;Kontur&lt;/i&gt; gesetzt ist, gibt diese Option gibt die Tiefe der Schatten hinter dem Text in Pixel an.</translation>
+        <translation>Wenn der Rahmenstil auf &lt;i&gt;Kontur&lt;/i&gt; gesetzt ist, gibt diese Option die Tiefe des Schattens hinter dem Text in Pixel an.</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.cpp" line="454"/>
@@ -10010,12 +10010,12 @@ Wählen Sie 0, wird das Menü überhaupt nicht angezeigt.</translation>
     <message>
         <location filename="../prefsubtitles.ui" line="271"/>
         <source>&amp;Font and colors</source>
-        <translation>&amp;Schrift und Farben</translation>
+        <translation>Schrift u&amp;nd Farben</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.ui" line="298"/>
         <source>Defa&amp;ult scale:</source>
-        <translation>&amp;Standardskalierung:</translation>
+        <translation>Stan&amp;dardskalierung:</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.ui" line="337"/>
@@ -10050,7 +10050,7 @@ Wählen Sie 0, wird das Menü überhaupt nicht angezeigt.</translation>
     <message>
         <location filename="../prefsubtitles.cpp" line="353"/>
         <source>Clear the edit line to disable the customized style.</source>
-        <translation>Löschen Sie den Inhalt der Zeile, um den angepassen Stil zu deaktivieren.</translation>
+        <translation>Löschen Sie den Inhalt der Zeile, um den angepassten Stil zu deaktivieren.</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.cpp" line="467"/>
@@ -10283,7 +10283,7 @@ Wählen Sie 0, wird das Menü überhaupt nicht angezeigt.</translation>
     <message>
         <location filename="../clhelp.cpp" line="186"/>
         <source>if there&apos;s another instance running, the media will be added to that instance&apos;s playlist. If there&apos;s no other instance, this option will be ignored and the files will be opened in a new instance.</source>
-        <translation>Falls ein weiterer Prozess läuft, werden die Medien die Wiedergabeliste dieses Prozesses hinzugefügt. Läuft kein weiterer Prozess, wird die Option ingnoriert und die Dateien werden mit einem neuen Prozess geöffnet.</translation>
+        <translation>Falls ein weiterer Prozess läuft, werden die Medien der Wiedergabeliste dieses Prozesses hinzugefügt. Läuft kein weiterer Prozess, wird die Option ignoriert und die Dateien werden mit einem neuen Prozess geöffnet.</translation>
     </message>
     <message>
         <location filename="../clhelp.cpp" line="153"/>
@@ -10461,7 +10461,7 @@ Wählen Sie 0, wird das Menü überhaupt nicht angezeigt.</translation>
         <location filename="../sharedata.cpp" line="40"/>
         <source>SMPlayer is my favorite media player for my PC. Check it out!</source>
         <comment>This text is to be published on twitter and the translation should not be more than 99 characters long</comment>
-        <translation>Der SMPlayer ist mein Lieblingsmedienabspieler auf meinen PC. Probiere ihn aus!</translation>
+        <translation>Der SMPlayer ist mein Lieblingsmedienabspieler auf meinem PC. Probiere ihn aus!</translation>
     </message>
     <message>
         <location filename="../version.cpp" line="44"/>
@@ -10601,12 +10601,12 @@ Wählen Sie 0, wird das Menü überhaupt nicht angezeigt.</translation>
     <message>
         <location filename="../skingui/skingui.cpp" line="397"/>
         <source>&amp;Main toolbar</source>
-        <translation>&amp;Hauptwerkzeugleiste</translation>
+        <translation>Haupt&amp;werkzeugleiste</translation>
     </message>
     <message>
         <location filename="../skingui/skingui.cpp" line="401"/>
         <source>Edit main &amp;toolbar</source>
-        <translation>Hauptwerk&amp;zeugleiste bearbeiten</translation>
+        <translation>&amp;Hauptwerkzeugleiste bearbeiten</translation>
     </message>
     <message>
         <location filename="../skingui/skingui.cpp" line="403"/>
@@ -10616,7 +10616,7 @@ Wählen Sie 0, wird das Menü überhaupt nicht angezeigt.</translation>
     <message>
         <location filename="../skingui/skingui.cpp" line="407"/>
         <source>&amp;Video info</source>
-        <translation>&amp;Filminformationen</translation>
+        <translation>&amp;Videoinformationen</translation>
     </message>
     <message>
         <location filename="../skingui/skingui.cpp" line="408"/>
@@ -11007,7 +11007,7 @@ Wählen Sie 0, wird das Menü überhaupt nicht angezeigt.</translation>
     <message>
         <location filename="../vdpauproperties.ui" line="20"/>
         <source>Select the vdpau codecs to use. Not all of them may work.</source>
-        <translation>Wählen Sie die zu verwendenden vdpau Codecs. Möglicherweise funkionieren nicht alle.</translation>
+        <translation>Wählen Sie die zu verwendenden vdpau Codecs. Möglicherweise funktionieren nicht alle.</translation>
     </message>
     <message>
         <location filename="../vdpauproperties.ui" line="79"/>
@@ -11158,7 +11158,7 @@ Wählen Sie 0, wird das Menü überhaupt nicht angezeigt.</translation>
     <message>
         <location filename="../videopreview/videopreview.cpp" line="245"/>
         <source>The temporary directory (%1) can&apos;t be created</source>
-        <translation>Der temporärer Ordner (%1) kann nicht erstellt werden</translation>
+        <translation>Der temporäre Ordner (%1) kann nicht erstellt werden</translation>
     </message>
     <message>
         <location filename="../videopreview/videopreview.cpp" line="416"/>
@@ -11272,7 +11272,7 @@ Wählen Sie 0, wird das Menü überhaupt nicht angezeigt.</translation>
     <message>
         <location filename="../videopreview/videopreviewconfigdialog.ui" line="136"/>
         <source>&amp;Aspect ratio:</source>
-        <translation>&amp;Seitenverhältnis:</translation>
+        <translation>Sei&amp;tenverhältnis:</translation>
     </message>
     <message>
         <location filename="../videopreview/videopreviewconfigdialog.ui" line="200"/>
@@ -11343,7 +11343,7 @@ Wählen Sie 0, wird das Menü überhaupt nicht angezeigt.</translation>
     <message>
         <location filename="../videopreview/videopreviewconfigdialog.ui" line="166"/>
         <source>&amp;Seconds to skip at the beginning:</source>
-        <translation>&amp;Am Anfang zu übersprungene Sekunden:</translation>
+        <translation>&amp;Am Anfang zu überspringende Sekunden:</translation>
     </message>
     <message>
         <location filename="../videopreview/videopreviewconfigdialog.ui" line="250"/>
@@ -11358,12 +11358,12 @@ Wählen Sie 0, wird das Menü überhaupt nicht angezeigt.</translation>
     <message>
         <location filename="../videopreview/videopreviewconfigdialog.ui" line="39"/>
         <source>&amp;DVD device:</source>
-        <translation>&amp;DVD-Laufwerk:</translation>
+        <translation>DVD-&amp;Laufwerk:</translation>
     </message>
     <message>
         <location filename="../videopreview/videopreviewconfigdialog.ui" line="291"/>
         <source>Remember folder used to &amp;save the preview</source>
-        <translation>&amp;Ordner, der zum Speichern der Vorschau verwendet wird, merken</translation>
+        <translation>Ordner, der zum Speichern der Vorschau verwendet &amp;wird, merken</translation>
     </message>
 </context>
 <context>
