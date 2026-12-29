@@ -46,7 +46,7 @@
     <message>
         <location filename="../about.cpp" line="168"/>
         <source>Visit %1 and join a translation team.</source>
-        <translation>Per unirti al gruppo di traduttori va su %1.</translation>
+        <translation>Per unirti al gruppo di traduttori vai su %1.</translation>
     </message>
     <message>
         <location filename="../about.cpp" line="60"/>
@@ -167,7 +167,7 @@
     <message>
         <location filename="../actionseditor.cpp" line="252"/>
         <source>&amp;Load</source>
-        <translation>&amp;Apri</translation>
+        <translation>Ap&amp;ri</translation>
     </message>
     <message>
         <location filename="../actionseditor.cpp" line="510"/>
@@ -183,7 +183,7 @@
     <message>
         <location filename="../actionseditor.cpp" line="220"/>
         <source>Type to search</source>
-        <translation>Tipo di ricerca</translation>
+        <translation>Digita per cercare</translation>
     </message>
     <message>
         <location filename="../actionseditor.cpp" line="519"/>
@@ -194,7 +194,7 @@
         <location filename="../actionseditor.cpp" line="520"/>
         <source>The file %1 already exists.
 Do you want to overwrite?</source>
-        <translation>Il file  %1 esiste già.
+        <translation>Il file %1 esiste già.
 Vuoi sovrascriverlo?</translation>
     </message>
     <message>
@@ -221,7 +221,7 @@ Vuoi sovrascriverlo?</translation>
     <message>
         <location filename="../actionseditor.cpp" line="256"/>
         <source>&amp;Change shortcut...</source>
-        <translation>&amp;Modifica scorciatoia...</translation>
+        <translation>Modifica s&amp;corciatoia...</translation>
     </message>
 </context>
 <context>
@@ -465,7 +465,7 @@ Vuoi sovrascriverlo?</translation>
     <message>
         <location filename="../basegui.cpp" line="2040"/>
         <source>&amp;Recent files</source>
-        <translation>File &amp;recenti</translation>
+        <translation>Fi&amp;le recenti</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1765"/>
@@ -511,7 +511,7 @@ Vuoi sovrascriverlo?</translation>
         <location filename="../basegui.cpp" line="1890"/>
         <source>&amp;Off</source>
         <comment>closed captions menu</comment>
-        <translation>&amp;OFF</translation>
+        <translation>Ne&amp;ssuna rotazione</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="2060"/>
@@ -526,7 +526,7 @@ Vuoi sovrascriverlo?</translation>
     <message>
         <location filename="../basegui.cpp" line="1800"/>
         <source>&amp;Fullscreen</source>
-        <translation>&amp;Schermo pieno</translation>
+        <translation>Schermo &amp;pieno</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1801"/>
@@ -548,7 +548,7 @@ Vuoi sovrascriverlo?</translation>
         <location filename="../basegui.cpp" line="3638"/>
         <location filename="../basegui.cpp" line="3652"/>
         <source>&amp;None</source>
-        <translation>&amp;Nessun deinterlacciamento</translation>
+        <translation>&amp;Nessuno</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="2120"/>
@@ -563,7 +563,7 @@ Vuoi sovrascriverlo?</translation>
     <message>
         <location filename="../basegui.cpp" line="2083"/>
         <source>&amp;Deinterlace</source>
-        <translation>&amp;Deinterlaccia</translation>
+        <translation>Deinter&amp;laccia</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1829"/>
@@ -689,7 +689,7 @@ Vuoi sovrascriverlo?</translation>
     <message>
         <location filename="../basegui.cpp" line="2181"/>
         <source>&amp;Select</source>
-        <translation>&amp;Seleziona</translation>
+        <translation>Se&amp;leziona</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1860"/>
@@ -734,7 +734,7 @@ Vuoi sovrascriverlo?</translation>
     <message>
         <location filename="../basegui.cpp" line="1905"/>
         <source>&amp;Playlist</source>
-        <translation>&amp;Playlist</translation>
+        <translation>Pla&amp;ylist</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="2117"/>
@@ -749,7 +749,7 @@ Vuoi sovrascriverlo?</translation>
     <message>
         <location filename="../basegui.cpp" line="1907"/>
         <source>P&amp;references</source>
-        <translation>P&amp;referenze</translation>
+        <translation>&amp;Preferenze</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1941"/>
@@ -800,7 +800,7 @@ Vuoi sovrascriverlo?</translation>
     <message>
         <location filename="../basegui.cpp" line="1886"/>
         <source>D&amp;ownload subtitles from %1...</source>
-        <translation>D&amp;ownload sottotitoli da %1...</translation>
+        <translation>Do&amp;wnload sottotitoli da %1...</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1909"/>
@@ -884,7 +884,7 @@ Si aprirà ora la finestra di configurazione, in modo che tu possa farlo.</trans
         <location filename="../basegui.cpp" line="1849"/>
         <location filename="../basegui.cpp" line="1861"/>
         <source>U&amp;nload</source>
-        <translation>&amp;Rimuovi</translation>
+        <translation>Rimu&amp;ovi</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1733"/>
@@ -914,7 +914,7 @@ Si aprirà ora la finestra di configurazione, in modo che tu possa farlo.</trans
     <message>
         <location filename="../basegui.cpp" line="1823"/>
         <source>Move &amp;left</source>
-        <translation>Sposta a &amp;sinistra</translation>
+        <translation>Sposta a si&amp;nistra</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1824"/>
@@ -1061,7 +1061,7 @@ Si aprirà ora la finestra di configurazione, in modo che tu possa farlo.</trans
     <message>
         <location filename="../basegui.cpp" line="1919"/>
         <source>T&amp;ablet mode</source>
-        <translation>Modalità T&amp;ablet</translation>
+        <translation>&amp;Modalità Tablet</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1922"/>
@@ -1182,7 +1182,7 @@ Si aprirà ora la finestra di configurazione, in modo che tu possa farlo.</trans
     <message>
         <location filename="../basegui.cpp" line="1992"/>
         <source>Next subtitle</source>
-        <translation>Sottotitoli successivi</translation>
+        <translation>Sottotitolo successivo</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1993"/>
@@ -1212,12 +1212,12 @@ Si aprirà ora la finestra di configurazione, in modo che tu possa farlo.</trans
     <message>
         <location filename="../basegui.cpp" line="2024"/>
         <source>Vie&amp;w</source>
-        <translation>&amp;Visualizza</translation>
+        <translation>Visua&amp;lizza</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="2100"/>
         <source>De&amp;noise</source>
-        <translation>Ri&amp;duci rumore</translation>
+        <translation>Riduci ru&amp;more</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="2103"/>
@@ -1228,7 +1228,7 @@ Si aprirà ora la finestra di configurazione, in modo che tu possa farlo.</trans
         <location filename="../basegui.cpp" line="2126"/>
         <source>&amp;Off</source>
         <comment>denoise menu</comment>
-        <translation>&amp;OFF</translation>
+        <translation>Ne&amp;ssuna rotazione</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="2127"/>
@@ -1293,7 +1293,7 @@ Si aprirà ora la finestra di configurazione, in modo che tu possa farlo.</trans
     <message>
         <location filename="../basegui.cpp" line="2179"/>
         <source>Prim&amp;ary track</source>
-        <translation>Traccia prim&amp;aria</translation>
+        <translation>T&amp;raccia primaria</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="2184"/>
@@ -1313,7 +1313,7 @@ Si aprirà ora la finestra di configurazione, in modo che tu possa farlo.</trans
     <message>
         <location filename="../basegui.cpp" line="2195"/>
         <source>F&amp;rames per second</source>
-        <translation>Fotog&amp;rammi per secondo</translation>
+        <translation>Fotogrammi per seco&amp;ndo</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="2209"/>
@@ -1333,12 +1333,12 @@ Si aprirà ora la finestra di configurazione, in modo che tu possa farlo.</trans
     <message>
         <location filename="../basegui.cpp" line="2221"/>
         <source>Previous bookmark</source>
-        <translation>Segnalibri precedente</translation>
+        <translation>Segnalibro precedente</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="2222"/>
         <source>Next bookmark</source>
-        <translation>Segnalibri successivo</translation>
+        <translation>Segnalibro successivo</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="2251"/>
@@ -1368,7 +1368,7 @@ Si aprirà ora la finestra di configurazione, in modo che tu possa farlo.</trans
     <message>
         <location filename="../basegui.cpp" line="4667"/>
         <source>SMPlayer is free software. However the development requires a lot of time and a lot of work.</source>
-        <translation>SMPlayer è software libero. Tuttavia lo sviluppo richiede molto tempo e tanto denaro.</translation>
+        <translation>SMPlayer è software libero. Tuttavia lo sviluppo richiede molto tempo e tanto lavoro.</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="4668"/>
@@ -1436,7 +1436,7 @@ Si aprirà ora la finestra di configurazione, in modo che tu possa farlo.</trans
     <message>
         <location filename="../basegui.cpp" line="6241"/>
         <source>Click here to get it</source>
-        <translation>Per averlo clic qui</translation>
+        <translation>Fai clic qui per ottenerlo</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="6260"/>
@@ -1468,7 +1468,7 @@ Si aprirà ora la finestra di configurazione, in modo che tu possa farlo.</trans
     <message>
         <location filename="../basegui.cpp" line="6377"/>
         <source>The YouTube Browser failed to run.</source>
-        <translation>Il Browser Youtube non può avviarsi.</translation>
+        <translation>Il browser YouTube non può avviarsi.</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="6378"/>
@@ -1549,12 +1549,12 @@ Si aprirà ora la finestra di configurazione, in modo che tu possa farlo.</trans
     <message>
         <location filename="../basegui.cpp" line="1960"/>
         <source>&amp;Next</source>
-        <translation>S&amp;uccessivo</translation>
+        <translation>Successi&amp;vo</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1961"/>
         <source>Pre&amp;vious</source>
-        <translation>P&amp;recedente</translation>
+        <translation>Pre&amp;cedente</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1854"/>
@@ -1639,7 +1639,7 @@ Si aprirà ora la finestra di configurazione, in modo che tu possa farlo.</trans
     <message>
         <location filename="../basegui.cpp" line="2134"/>
         <source>&amp;Off</source>
-        <translation>&amp;Nessuna rotazione</translation>
+        <translation>Ne&amp;ssuna rotazione</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="2135"/>
@@ -1699,7 +1699,7 @@ Si aprirà ora la finestra di configurazione, in modo che tu possa farlo.</trans
     <message>
         <location filename="../basegui.cpp" line="1795"/>
         <source>&amp;Speed +4%</source>
-        <translation>Velocità +&amp;4%</translation>
+        <translation>Velo&amp;cità +4%</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1796"/>
@@ -1709,7 +1709,7 @@ Si aprirà ora la finestra di configurazione, in modo che tu possa farlo.</trans
     <message>
         <location filename="../basegui.cpp" line="1797"/>
         <source>S&amp;peed +1%</source>
-        <translation>Velocità &amp;+1%</translation>
+        <translation>Ve&amp;locità +1%</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="2096"/>
@@ -1943,7 +1943,7 @@ Si aprirà ora la finestra di configurazione, in modo che tu possa farlo.</trans
     <message>
         <location filename="../basegui.cpp" line="1813"/>
         <source>Fli&amp;p image</source>
-        <translation>Rib&amp;alta immagine</translation>
+        <translation>Ribalta &amp;immagine</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="2077"/>
@@ -1988,12 +1988,12 @@ Si aprirà ora la finestra di configurazione, in modo che tu possa farlo.</trans
     <message>
         <location filename="../basegui.cpp" line="2048"/>
         <source>F&amp;avorites</source>
-        <translation>P&amp;referiti</translation>
+        <translation>Prefer&amp;iti</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1925"/>
         <source>Check for &amp;updates</source>
-        <translation>Controlla &amp;aggiornamenti</translation>
+        <translation>Co&amp;ntrolla aggiornamenti</translation>
     </message>
 </context>
 <context>
@@ -2011,7 +2011,7 @@ Si aprirà ora la finestra di configurazione, in modo che tu possa farlo.</trans
     <message>
         <location filename="../baseguiplus.cpp" line="405"/>
         <source>&amp;Cast to</source>
-        <translation>&amp;Cast su</translation>
+        <translation>Cast s&amp;u</translation>
     </message>
     <message>
         <location filename="../baseguiplus.cpp" line="408"/>
@@ -2026,7 +2026,7 @@ Si aprirà ora la finestra di configurazione, in modo che tu possa farlo.</trans
     <message>
         <location filename="../baseguiplus.cpp" line="415"/>
         <source>Send &amp;video to screen</source>
-        <translation>Invia &amp;video allo schermo</translation>
+        <translation>I&amp;nvia video allo schermo</translation>
     </message>
     <message>
         <location filename="../baseguiplus.cpp" line="417"/>
@@ -2041,7 +2041,7 @@ Si aprirà ora la finestra di configurazione, in modo che tu possa farlo.</trans
     <message>
         <location filename="../baseguiplus.cpp" line="424"/>
         <source>Send &amp;audio to</source>
-        <translation>Invia &amp;audio a</translation>
+        <translation>I&amp;nvia audio a</translation>
     </message>
     <message>
         <location filename="../baseguiplus.cpp" line="462"/>
@@ -2090,7 +2090,7 @@ Si aprirà ora la finestra di configurazione, in modo che tu possa farlo.</trans
     <message>
         <location filename="../baseguiplus.cpp" line="1011"/>
         <source>Available size: %1 x %2</source>
-        <translation>Dimensione disponibile: %1 %2</translation>
+        <translation>Dimensione disponibile: %1 x %2</translation>
     </message>
     <message>
         <location filename="../baseguiplus.cpp" line="1012"/>
@@ -2100,7 +2100,7 @@ Si aprirà ora la finestra di configurazione, in modo che tu possa farlo.</trans
     <message>
         <location filename="../baseguiplus.cpp" line="1016"/>
         <source>Available virtual size: %1 x %2</source>
-        <translation>Dimensione virtuale disponibile: %1 %2</translation>
+        <translation>Dimensione virtuale disponibile: %1 x %2</translation>
     </message>
     <message>
         <location filename="../baseguiplus.cpp" line="1018"/>
@@ -2251,8 +2251,7 @@ Si aprirà ora la finestra di configurazione, in modo che tu possa farlo.</trans
     <message>
         <location filename="../youtube/codedownloader.cpp" line="161"/>
         <source>An error happened while downloading the file:&lt;br&gt;%1</source>
-        <translation>Si è verificato un errore durante lo scaricamento del file: 
-%1</translation>
+        <translation>Si è verificato un errore durante lo scaricamento del file:&lt;br&gt;%1</translation>
     </message>
     <message>
         <location filename="../youtube/codedownloader.cpp" line="173"/>
@@ -2351,7 +2350,7 @@ Si aprirà ora la finestra di configurazione, in modo che tu possa farlo.</trans
     <message>
         <location filename="../core.cpp" line="4485"/>
         <source>Zoom: %1</source>
-        <translation>Zoom %1</translation>
+        <translation>Zoom: %1</translation>
     </message>
     <message>
         <location filename="../core.cpp" line="3623"/>
@@ -2475,7 +2474,7 @@ Si aprirà ora la finestra di configurazione, in modo che tu possa farlo.</trans
     <message>
         <location filename="../defaultgui.cpp" line="707"/>
         <source>&amp;Main toolbar</source>
-        <translation>Barra strumenti &amp;principale</translation>
+        <translation>&amp;Barra strumenti principale</translation>
     </message>
     <message>
         <location filename="../defaultgui.cpp" line="711"/>
@@ -2520,7 +2519,7 @@ Si aprirà ora la finestra di configurazione, in modo che tu possa farlo.</trans
     <message>
         <location filename="../defaultgui.cpp" line="718"/>
         <source>&amp;Video info</source>
-        <translation>Info &amp;video</translation>
+        <translation>&amp;Info video</translation>
     </message>
     <message>
         <location filename="../defaultgui.cpp" line="719"/>
@@ -2778,7 +2777,7 @@ Si aprirà ora la finestra di configurazione, in modo che tu possa farlo.</trans
     <message>
         <location filename="../filepropertiesdialog.ui" line="34"/>
         <source>&amp;Information</source>
-        <translation>&amp;Informazioni</translation>
+        <translation>I&amp;nformazioni</translation>
     </message>
     <message>
         <location filename="../filepropertiesdialog.ui" line="54"/>
@@ -2836,7 +2835,7 @@ Esempio: extrastereo,karaoke</translation>
     <message>
         <location filename="../filepropertiesdialog.ui" line="287"/>
         <source>&amp;Options:</source>
-        <translation>&amp;Opzioni:</translation>
+        <translation>Op&amp;zioni:</translation>
     </message>
     <message>
         <location filename="../filepropertiesdialog.ui" line="347"/>
@@ -2979,7 +2978,7 @@ Esempio: extrastereo,karaoke</translation>
     <message>
         <location filename="../findsubtitles/findsubtitlesconfigdialog.ui" line="66"/>
         <source>Opensubtitles Credentials</source>
-        <translation>Apri credenziali sottotitoli</translation>
+        <translation>Credenziali OpenSubtitles</translation>
     </message>
     <message>
         <location filename="../findsubtitles/findsubtitlesconfigdialog.ui" line="119"/>
@@ -3089,7 +3088,7 @@ Esempio: extrastereo,karaoke</translation>
     <message>
         <location filename="../findsubtitles/findsubtitleswindow.cpp" line="415"/>
         <source>File URL not found</source>
-        <translation>URL file non trovata</translation>
+        <translation>URL del file non trovato</translation>
     </message>
     <message>
         <location filename="../findsubtitles/findsubtitleswindow.cpp" line="421"/>
@@ -3258,7 +3257,7 @@ Controllarne i relativi permessi.</translation>
     <message>
         <location filename="../globalshortcuts/globalshortcutsdialog.ui" line="56"/>
         <source>Media &amp;Next</source>
-        <translation>Media &amp;successivo</translation>
+        <translation>&amp;Media successivo</translation>
     </message>
     <message>
         <location filename="../globalshortcuts/globalshortcutsdialog.ui" line="63"/>
@@ -3268,7 +3267,7 @@ Controllarne i relativi permessi.</translation>
     <message>
         <location filename="../globalshortcuts/globalshortcutsdialog.ui" line="97"/>
         <source>Media &amp;Record</source>
-        <translation>&amp;Registra media</translation>
+        <translation>Registra me&amp;dia</translation>
     </message>
     <message>
         <location filename="../globalshortcuts/globalshortcutsdialog.ui" line="104"/>
@@ -3571,7 +3570,7 @@ Controllarne i relativi permessi.</translation>
     <message>
         <location filename="../inputmplayerversion.ui" line="14"/>
         <source>SMPlayer - Enter the MPlayer version</source>
-        <translation>SMPlayer - Inserisci la versione di  MPlayer</translation>
+        <translation>SMPlayer - Inserisci la versione di MPlayer</translation>
     </message>
     <message>
         <location filename="../inputmplayerversion.ui" line="35"/>
@@ -3586,7 +3585,7 @@ Controllarne i relativi permessi.</translation>
     <message>
         <location filename="../inputmplayerversion.ui" line="102"/>
         <source>Please, &amp;select the correct version:</source>
-        <translation>&amp;Selezione la versione corretta:</translation>
+        <translation>&amp;Seleziona la versione corretta:</translation>
     </message>
     <message>
         <location filename="../inputmplayerversion.ui" line="113"/>
@@ -3639,7 +3638,7 @@ Controllarne i relativi permessi.</translation>
     <message>
         <location filename="../languages.cpp" line="29"/>
         <source>Amharic</source>
-        <translation>Aramaico</translation>
+        <translation>Amarico</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="31"/>
@@ -3668,7 +3667,7 @@ Controllarne i relativi permessi.</translation>
     <message>
         <location filename="../languages.cpp" line="36"/>
         <source>Bashkir</source>
-        <translation>Baškira</translation>
+        <translation>Baschiro</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="38"/>
@@ -3726,7 +3725,7 @@ Controllarne i relativi permessi.</translation>
         <location filename="../languages.cpp" line="53"/>
         <location filename="../languages.cpp" line="421"/>
         <source>Welsh</source>
-        <translation>Scozzese</translation>
+        <translation>Gallese</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="54"/>
@@ -3841,7 +3840,7 @@ Controllarne i relativi permessi.</translation>
         <location filename="../languages.cpp" line="79"/>
         <location filename="../languages.cpp" line="376"/>
         <source>Hebrew</source>
-        <translation>Ebreo</translation>
+        <translation>Ebraico</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="80"/>
@@ -3988,7 +3987,7 @@ Controllarne i relativi permessi.</translation>
     <message>
         <location filename="../languages.cpp" line="124"/>
         <source>Malagasy</source>
-        <translation>Malgascia</translation>
+        <translation>Malgascio</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="126"/>
@@ -4028,7 +4027,7 @@ Controllarne i relativi permessi.</translation>
         <location filename="../languages.cpp" line="132"/>
         <location filename="../languages.cpp" line="439"/>
         <source>Malay</source>
-        <translation>Malay</translation>
+        <translation>Malese</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="133"/>
@@ -4039,12 +4038,12 @@ Controllarne i relativi permessi.</translation>
         <location filename="../languages.cpp" line="134"/>
         <location filename="../languages.cpp" line="357"/>
         <source>Burmese</source>
-        <translation>Birmana</translation>
+        <translation>Birmano</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="135"/>
         <source>Nauru</source>
-        <translation>Nauruana</translation>
+        <translation>Nauruano</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="142"/>
@@ -4170,7 +4169,7 @@ Controllarne i relativi permessi.</translation>
     <message>
         <location filename="../languages.cpp" line="181"/>
         <source>Sundanese</source>
-        <translation>Sudanese</translation>
+        <translation>Sundanese</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="182"/>
@@ -4567,7 +4566,7 @@ Controllarne i relativi permessi.</translation>
         <location filename="../languages.cpp" line="45"/>
         <location filename="../languages.cpp" line="428"/>
         <source>Bosnian</source>
-        <translation>Bosniaca</translation>
+        <translation>Bosniaco</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="47"/>
@@ -4886,7 +4885,7 @@ Controllarne i relativi permessi.</translation>
         <location filename="../logwindow.cpp" line="114"/>
         <source>The file already exists.
 Do you want to overwrite?</source>
-        <translation>il file esiste già.
+        <translation>Il file esiste già.
 Vuoi sovrascriverlo?</translation>
     </message>
     <message>
@@ -5213,7 +5212,7 @@ Vuoi sovrascriverlo?</translation>
         <location filename="../playlist.cpp" line="1562"/>
         <source>The file %1 already exists.
 Do you want to overwrite?</source>
-        <translation>Il file  %1 esiste già.
+        <translation>Il file %1 esiste già.
 Vuoi sovrascriverlo?</translation>
     </message>
     <message>
@@ -5276,7 +5275,7 @@ Vuoi sovrascriverlo?</translation>
     <message>
         <location filename="../playlist.cpp" line="775"/>
         <source>Filename / URL</source>
-        <translation>Nome file /URL</translation>
+        <translation>Nome file / URL</translation>
     </message>
     <message>
         <location filename="../playlist.cpp" line="775"/>
@@ -5346,7 +5345,7 @@ Vuoi sovrascriverlo?</translation>
     <message>
         <location filename="../playlist.cpp" line="805"/>
         <source>Add &amp;directory</source>
-        <translation>Aggiungi c&amp;artella</translation>
+        <translation>Aggiungi &amp;cartella</translation>
     </message>
     <message>
         <location filename="../playlist.cpp" line="806"/>
@@ -5403,12 +5402,12 @@ Vuoi sovrascriverlo?</translation>
     <message>
         <location filename="../playlist.cpp" line="830"/>
         <source>Show filename column</source>
-        <translation>Visualizza colonna nome</translation>
+        <translation>Visualizza colonna nome file</translation>
     </message>
     <message>
         <location filename="../playlist.cpp" line="831"/>
         <source>Show shuffle column</source>
-        <translation>Ordine casuale colonne</translation>
+        <translation>Visualizza colonna ordine casuale</translation>
     </message>
     <message>
         <location filename="../playlist.cpp" line="1522"/>
@@ -5514,7 +5513,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefadvanced.ui" line="33"/>
         <source>&amp;Advanced</source>
-        <translation>&amp;Avanzate</translation>
+        <translation>Ava&amp;nzate</translation>
     </message>
     <message>
         <location filename="../prefadvanced.cpp" line="582"/>
@@ -5534,7 +5533,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefadvanced.ui" line="66"/>
         <source>&amp;Monitor aspect:</source>
-        <translation>Rapporto del &amp;monitor:</translation>
+        <translation>Rapporto &amp;del monitor:</translation>
     </message>
     <message>
         <location filename="../prefadvanced.ui" line="130"/>
@@ -5544,7 +5543,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefadvanced.ui" line="218"/>
         <source>O&amp;SD bar position:</source>
-        <translation>Posizione barra O&amp;SD:</translation>
+        <translation>Posizione &amp;barra OSD:</translation>
     </message>
     <message>
         <location filename="../prefadvanced.ui" line="256"/>
@@ -5559,7 +5558,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefadvanced.ui" line="387"/>
         <source>&amp;Options:</source>
-        <translation>&amp;Opzioni:</translation>
+        <translation>Op&amp;zioni:</translation>
     </message>
     <message>
         <location filename="../prefadvanced.ui" line="422"/>
@@ -5599,7 +5598,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefadvanced.cpp" line="471"/>
         <source>Monitor aspect</source>
-        <translation>Rapporto del Monitor</translation>
+        <translation>Rapporto del monitor</translation>
     </message>
     <message>
         <location filename="../prefadvanced.cpp" line="472"/>
@@ -5679,7 +5678,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefadvanced.cpp" line="577"/>
         <source>Use IPv6 on network connections. Falls back on IPv4 automatically.</source>
-        <translation>Per le connessioni di rete usa IPv6 p. In caso di problemi passa automaticamente a IPv4.</translation>
+        <translation>Per le connessioni di rete usa IPv6. In caso di problemi passa automaticamente a IPv4.</translation>
     </message>
     <message>
         <location filename="../prefadvanced.ui" line="533"/>
@@ -5734,7 +5733,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefadvanced.cpp" line="602"/>
         <source>If this option is checked, the %1 log will be saved to the specified file every time a new file starts to play. It&apos;s intended for external applications, so they can get info about the file you&apos;re playing.</source>
-        <translation>Se questa opzione è abilitata, il registro di %1 verrà salvato nell file specificato ogni volta che comincia la riproduzione di un nuovo file. È indirizzato ad applicazioni esterne, così che possano ottenere informazioni sul file che stai riproducendo.</translation>
+        <translation>Se questa opzione è abilitata, il registro di %1 verrà salvato nel file specificato ogni volta che comincia la riproduzione di un nuovo file. È indirizzato ad applicazioni esterne, così che possano ottenere informazioni sul file che stai riproducendo.</translation>
     </message>
     <message>
         <location filename="../prefadvanced.cpp" line="607"/>
@@ -5799,7 +5798,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefadvanced.cpp" line="487"/>
         <source>Unchecking this option may reduce flickering, but it can also produce strange artifacts under certain circumstances.</source>
-        <translation>Deselezionando questa opzione si può ridurre lo sfarfallio, ma questo può anche produrre dei strani artefatti in alcune circostanze.</translation>
+        <translation>Deselezionando questa opzione si può ridurre lo sfarfallio, ma questo può anche produrre degli strani artefatti in alcune circostanze.</translation>
     </message>
     <message>
         <location filename="../prefadvanced.cpp" line="514"/>
@@ -5869,7 +5868,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefadvanced.cpp" line="503"/>
         <source>Here you can specify a list of &lt;i&gt;actions&lt;/i&gt; which will be run every time a file is opened. You&apos;ll find all available actions in the key shortcut editor in the &lt;b&gt;Keyboard and mouse&lt;/b&gt; section. The actions must be separated by spaces. Checkable actions can be followed by &lt;i&gt;true&lt;/i&gt; or &lt;i&gt;false&lt;/i&gt; to enable or disable the action.</source>
-        <translation>Qui puoi indicare un elenco di &lt;i&gt;azioni&lt;/i&gt; che verrà eseguita ogni volta che un file viene aperto. Troverai le azioni possibili nella tabella di configurazione delle scorciatoie nella sezione &lt;b&gt;Tastiera e mouse&lt;/b&gt;. Le azioni devono essere separate da spazi. Le azioni con doppio valore vengono seguite da &lt;i&gt;true&lt;/i&gt;(vero) oppure &lt;i&gt;false&lt;/i&gt;(falso) per abilitare/disabilitare l&apos;azione.</translation>
+        <translation>Qui puoi indicare un elenco di &lt;i&gt;azioni&lt;/i&gt; che verrà eseguita ogni volta che un file viene aperto. Troverai le azioni possibili nella tabella di configurazione delle scorciatoie nella sezione &lt;b&gt;Tastiera e mouse&lt;/b&gt;. Le azioni devono essere separate da spazi. Le azioni con doppio valore vengono seguite da &lt;i&gt;true&lt;/i&gt; (vero) oppure &lt;i&gt;false&lt;/i&gt; (falso) per abilitare/disabilitare l&apos;azione.</translation>
     </message>
     <message>
         <location filename="../prefadvanced.cpp" line="104"/>
@@ -5933,7 +5932,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefadvanced.ui" line="146"/>
         <source>C&amp;orrect PTS:</source>
-        <translation>C&amp;orreggi PTS:</translation>
+        <translation>Correggi &amp;PTS:</translation>
     </message>
     <message>
         <location filename="../prefadvanced.ui" line="638"/>
@@ -6075,7 +6074,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefdrives.ui" line="263"/>
         <source>Select your &amp;Blu-ray device:</source>
-        <translation>Seleziona il dispositivo &amp;Blu-ray:</translation>
+        <translation>&amp;Seleziona il dispositivo Blu-ray:</translation>
     </message>
     <message>
         <location filename="../prefdrives.ui" line="42"/>
@@ -6100,17 +6099,17 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefdrives.cpp" line="223"/>
         <source>Select a CD device or an ISO file</source>
-        <translation>Seleziona una unità CD o un file ISO</translation>
+        <translation>Seleziona un&apos;unità CD o un file ISO</translation>
     </message>
     <message>
         <location filename="../prefdrives.cpp" line="229"/>
         <source>Select a DVD device or an ISO file</source>
-        <translation>Seleziona una unita DVD o un file ISO</translation>
+        <translation>Seleziona un&apos;unità DVD o un file ISO</translation>
     </message>
     <message>
         <location filename="../prefdrives.cpp" line="235"/>
         <source>Select a Blu-ray device or an ISO file</source>
-        <translation>Seleziona una unità Blu-ray o un file ISO</translation>
+        <translation>Seleziona un&apos;unità Blu-ray o un file ISO</translation>
     </message>
     <message>
         <location filename="../prefdrives.cpp" line="251"/>
@@ -6125,7 +6124,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefdrives.cpp" line="255"/>
         <source>&lt;b&gt;Note 2&lt;/b&gt;: you may want to assign the action &quot;activate option in DVD menus&quot; to one of the mouse buttons.</source>
-        <translation>&lt;b&gt;Nota 2&lt;/b&gt;: potrebbe essere utile assegnare l&apos;azione &quot;attiva l&apos;opzione evidenziata nei menù DVD&quot; ad uno dei pulsanti del mouse.</translation>
+        <translation>&lt;b&gt;Nota 2&lt;/b&gt;: potrebbe essere utile assegnare l&apos;azione &quot;attiva l&apos;opzione evidenziata nei menu DVD&quot; ad uno dei pulsanti del mouse.</translation>
     </message>
     <message>
         <location filename="../prefdrives.cpp" line="257"/>
@@ -6422,7 +6421,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefgeneral.cpp" line="1268"/>
         <source>Requests the number of playback channels. %1 asks the decoder to decode the audio into as many channels as specified. Then it is up to the decoder to fulfill the requirement. This is usually only important when playing videos with AC3 audio (like DVDs). In that case liba52 does the decoding by default and correctly downmixes the audio into the requested number of channels. &lt;b&gt;Note&lt;/b&gt;: This option is honored by codecs (AC3 only), filters (surround) and audio output drivers (OSS at least).</source>
-        <translation>Richiede il numero di canali di riproduzione. %1 chiede al decoder di decodificare l&apos;audio in altrettanti canali a quanto indicato. Poi sta al decoder di soddisfare la richiesta. Normalmente questo è importante durante la riproduzione di video con audio AC3 (come DVD). In quel caso liba52 effettua di regola la decodifica e riduce il numero di canali audio al numero di canali richiesto. &lt;b&gt;Nota&lt;/b&gt;: Questa opzione è soddisfatta dai codec (solo AC3), filtri (surround) e driver audio di uscita (almeno OSS).</translation>
+        <translation>Richiede il numero di canali di riproduzione. %1 chiede al decoder di decodificare l&apos;audio in tanti canali quanti indicati. Poi sta al decoder di soddisfare la richiesta. Normalmente questo è importante durante la riproduzione di video con audio AC3 (come DVD). In quel caso liba52 effettua di regola la decodifica e riduce il numero di canali audio al numero di canali richiesto. &lt;b&gt;Nota&lt;/b&gt;: Questa opzione è soddisfatta dai codec (solo AC3), filtri (surround) e driver audio di uscita (almeno OSS).</translation>
     </message>
     <message>
         <location filename="../prefgeneral.cpp" line="1279"/>
@@ -6437,7 +6436,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefgeneral.cpp" line="1288"/>
         <source>Check this option to use the software mixer, instead of using the sound card mixer.</source>
-        <translation>Seleziona questa opzione  per usare il mixer software, invece di quello della scheda audio.</translation>
+        <translation>Seleziona questa opzione per usare il mixer software, invece di quello della scheda audio.</translation>
     </message>
     <message>
         <location filename="../prefgeneral.cpp" line="1169"/>
@@ -6452,7 +6451,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefgeneral.ui" line="1172"/>
         <source>&amp;Audio:</source>
-        <translation>&amp;Audio:</translation>
+        <translation>Aud&amp;io:</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="82"/>
@@ -6462,7 +6461,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefgeneral.ui" line="1191"/>
         <source>Su&amp;btitles:</source>
-        <translation>S&amp;ottotitoli:</translation>
+        <translation>So&amp;ttotitoli:</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="455"/>
@@ -6482,12 +6481,12 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefgeneral.ui" line="220"/>
         <source>Temp&amp;late:</source>
-        <translation>Mode&amp;llo:</translation>
+        <translation>Mo&amp;dello:</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="240"/>
         <source>F&amp;ormat:</source>
-        <translation>F&amp;ormato:</translation>
+        <translation>&amp;Formato:</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="269"/>
@@ -6502,7 +6501,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefgeneral.ui" line="627"/>
         <source>Start videos in &amp;fullscreen</source>
-        <translation>&amp;Riproduci video a tutto schermo</translation>
+        <translation>Riproduci video a tutto sc&amp;hermo</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="641"/>
@@ -6517,12 +6516,12 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefgeneral.ui" line="784"/>
         <source>&amp;AC3/DTS passthrough over S/PDIF and HDMI</source>
-        <translation>&amp;AC3/DTS passthrough su S/PDIF e HDMI</translation>
+        <translation>AC3/DTS passthrough su S/PDIF e &amp;HDMI</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="894"/>
         <source>Use s&amp;oftware volume control</source>
-        <translation>Usa controllo del volume s&amp;oftware</translation>
+        <translation>Usa controllo &amp;del volume software</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="917"/>
@@ -6592,7 +6591,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefgeneral.ui" line="799"/>
         <source>C&amp;hannels by default:</source>
-        <translation>C&amp;anali predefiniti:</translation>
+        <translation>Canali p&amp;redefiniti:</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="276"/>
@@ -6632,7 +6631,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefgeneral.cpp" line="1292"/>
         <source>Sets the maximum amplification level in percent (default: 110). A value of 200 will allow you to adjust the volume up to a maximum of double the current level. With values below 100 the initial volume (which is 100%) will be above the maximum, which e.g. the OSD cannot display correctly.</source>
-        <translation>Massimo livello di amplificazione in percentuale (predefinito:110). Un valore di 200 permetterà di alzare il volume fino a un massimo del doppio del livello attuale. Con valori inferiori a 100 il volume iniziale (che è al 100%) sarà sotto il massimo, per cui, ad esempio, l&apos;OSD non verrà visualizzato correttamente.</translation>
+        <translation>Massimo livello di amplificazione in percentuale (predefinito: 110). Un valore di 200 permetterà di alzare il volume fino a un massimo del doppio del livello attuale. Con valori inferiori a 100 il volume iniziale (che è al 100%) sarà sopra il massimo, per cui, ad esempio, l&apos;OSD non verrà visualizzato correttamente.</translation>
     </message>
     <message>
         <location filename="../prefgeneral.cpp" line="1167"/>
@@ -6647,7 +6646,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefgeneral.cpp" line="1316"/>
         <source>This field accepts regular expressions. Example: &lt;b&gt;es|esp|spa&lt;/b&gt; will select the audio track if it matches with &lt;i&gt;es&lt;/i&gt;, &lt;i&gt;esp&lt;/i&gt; or &lt;i&gt;spa&lt;/i&gt;.</source>
-        <translation>Questo campo accetta espressioni regolari. Esempio: &lt;b&gt;es|esp|spa&lt;/b&gt; selezionerà il flusso di sottotitoli se corrisponde a &lt;i&gt;es&lt;/i&gt;, &lt;i&gt;esp&lt;/i&gt; o &lt;i&gt;spa&lt;/i&gt;.</translation>
+        <translation>Questo campo accetta espressioni regolari. Esempio: &lt;b&gt;es|esp|spa&lt;/b&gt; selezionerà il traccia audio se corrisponde a &lt;i&gt;es&lt;/i&gt;, &lt;i&gt;esp&lt;/i&gt; o &lt;i&gt;spa&lt;/i&gt;.</translation>
     </message>
     <message>
         <location filename="../prefgeneral.cpp" line="1324"/>
@@ -6687,7 +6686,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefgeneral.ui" line="1253"/>
         <source>Audi&amp;o:</source>
-        <translation>Audi&amp;o:</translation>
+        <translation>Au&amp;dio:</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="1207"/>
@@ -6697,7 +6696,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefgeneral.ui" line="1096"/>
         <source>Preferre&amp;d audio and subtitles</source>
-        <translation>Audio e &amp;sottotitoli preferiti</translation>
+        <translation>Audio e sottotito&amp;li preferiti</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="1266"/>
@@ -6722,12 +6721,12 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefgeneral.ui" line="523"/>
         <source>Add blac&amp;k borders for subtitles by default</source>
-        <translation>Aggiunta bor&amp;di neri per i sottotitoli predefinita</translation>
+        <translation>Aggiunta bordi neri per i sottotitoli prede&amp;finita</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="586"/>
         <source>Use s&amp;oftware video equalizer</source>
-        <translation>Usa equalizzatore video s&amp;oftware</translation>
+        <translation>Usa equalizzatore video soft&amp;ware</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="685"/>
@@ -6802,7 +6801,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefgeneral.ui" line="116"/>
         <source>Remember &amp;time position</source>
-        <translation>Ricorda posizione &amp;temporale</translation>
+        <translation>Ricorda posi&amp;zione temporale</translation>
     </message>
     <message>
         <location filename="../prefgeneral.cpp" line="1254"/>
@@ -6827,7 +6826,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefgeneral.cpp" line="1206"/>
         <source>Enable/disable drawing video by 16-pixel height slices/bands. If disabled, the whole frame is drawn in a single run. May be faster or slower, depending on video card and available cache. It has effect only with libmpeg2 and libavcodec codecs.</source>
-        <translation>Abilita/disabilita il disegno del video a strisce/bande alte 16 pixel. Quando disabilitato l&apos;intero fotogramma viene disegnato tutto in una volta, ciò può essere più veloce o più lento, a secondo della scheda video e della cache disponibile. Ha effetto solo con i codec libmpeg2 e libavcodec.</translation>
+        <translation>Abilita/disabilita il disegno del video a strisce/bande alte 16 pixel. Quando disabilitato l&apos;intero fotogramma viene disegnato tutto in una volta, ciò può essere più veloce o più lento, a seconda della scheda video e della cache disponibile. Ha effetto solo con i codec libmpeg2 e libavcodec.</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="607"/>
@@ -6837,7 +6836,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefgeneral.ui" line="283"/>
         <source>&amp;Close when finished playback</source>
-        <translation>&amp;Chiudi quando termina la riproduzione</translation>
+        <translation>Chiudi &amp;quando termina la riproduzione</translation>
     </message>
     <message>
         <location filename="../prefgeneral.cpp" line="492"/>
@@ -6868,7 +6867,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefgeneral.cpp" line="1078"/>
         <source>If this setting is wrong, SMPlayer won&apos;t be able to play anything!</source>
-        <translation>Se questa impostazione è errata, SMPlayer non sarà in grado di riprodurre qualsiasi cosa!</translation>
+        <translation>Se questa impostazione è errata, SMPlayer non sarà in grado di riprodurre nulla!</translation>
     </message>
     <message>
         <location filename="../prefgeneral.cpp" line="1082"/>
@@ -6889,7 +6888,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
         <location filename="../prefgeneral.ui" line="363"/>
         <location filename="../prefgeneral.ui" line="693"/>
         <source>Ou&amp;tput driver:</source>
-        <translation>Driver di &amp;uscita:</translation>
+        <translation>Driver di usci&amp;ta:</translation>
     </message>
     <message>
         <location filename="../prefgeneral.cpp" line="1216"/>
@@ -6899,12 +6898,12 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefgeneral.cpp" line="1217"/>
         <source>If this option is enabled, black borders will be added to the image in fullscreen mode. This allows subtitles to be displayed on the black borders.</source>
-        <translation>Con questa opzione abilitata, dei bordi neri saranno aggiunti all&apos;immagine nella modalità a schermo.intero. Questo permette ai sottotitoli di venire visualizzati sui bordi neri.</translation>
+        <translation>Con questa opzione abilitata, dei bordi neri saranno aggiunti all&apos;immagine nella modalità a schermo intero. Questo permette ai sottotitoli di venire visualizzati sui bordi neri.</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="634"/>
         <source>&amp;Add black borders on fullscreen</source>
-        <translation>&amp;Aggiungi bordi neri nella modalità a schermo intero</translation>
+        <translation>Aggiungi bordi neri nella &amp;modalità a schermo intero</translation>
     </message>
     <message>
         <location filename="../prefgeneral.cpp" line="190"/>
@@ -6939,7 +6938,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefgeneral.ui" line="128"/>
         <source>&amp;Store settings in</source>
-        <translation>&amp;Salvataggio impostazioni in</translation>
+        <translation>Salvataggio &amp;impostazioni in</translation>
     </message>
     <message>
         <location filename="../prefgeneral.cpp" line="1099"/>
@@ -6954,7 +6953,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefgeneral.cpp" line="1196"/>
         <source>If checked, turns on direct rendering (not supported by all codecs and video outputs)&lt;br&gt;&lt;b&gt;Warning:&lt;/b&gt; May cause OSD/SUB corruption!</source>
-        <translation>Se abilitata, attiva il rendering diretto(non supportato da tutti i codec e uscite video)&lt;br&gt;&lt;b&gt;Attenzione:&lt;/b&gt; Potrebbe causare la corruzione di OSD/SUB!</translation>
+        <translation>Se abilitata, attiva il rendering diretto (non supportato da tutti i codec e uscite video)&lt;br&gt;&lt;b&gt;Attenzione:&lt;/b&gt; Potrebbe causare la corruzione di OSD/SUB!</translation>
     </message>
     <message>
         <location filename="../prefgeneral.cpp" line="1103"/>
@@ -6974,12 +6973,12 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefgeneral.ui" line="175"/>
         <source>Screenshots</source>
-        <translation>Schermata</translation>
+        <translation>Schermate</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="181"/>
         <source>&amp;Enable screenshots</source>
-        <translation>Abilita sch&amp;ermata</translation>
+        <translation>A&amp;bilita schermate</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="193"/>
@@ -7039,7 +7038,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefgeneral.ui" line="661"/>
         <source>Avoid &amp;screensaver</source>
-        <translation>Evita &amp;salvaschermo</translation>
+        <translation>&amp;Evita salvaschermo</translation>
     </message>
     <message>
         <location filename="../prefgeneral.cpp" line="1301"/>
@@ -7142,7 +7141,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefinput.ui" line="107"/>
         <source>Select &amp;keys...</source>
-        <translation>Seleziona &amp;tasti...</translation>
+        <translation>Se&amp;leziona tasti...</translation>
     </message>
     <message>
         <location filename="../prefinput.ui" line="117"/>
@@ -7157,12 +7156,12 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefinput.ui" line="364"/>
         <source>Dra&amp;g function:</source>
-        <translation>Funzione &amp;trascinamento:</translation>
+        <translation>&amp;Funzione trascinamento:</translation>
     </message>
     <message>
         <location filename="../prefinput.ui" line="406"/>
         <source>Don&apos;t &amp;trigger the left click action with a double click</source>
-        <translation>Non &amp;abilitare l&apos;azione clic sinistro con un doppio clic</translation>
+        <translation>Non abilitare &amp;l&apos;azione clic sinistro con un doppio clic</translation>
     </message>
     <message>
         <location filename="../prefinput.cpp" line="161"/>
@@ -7206,7 +7205,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefinput.ui" line="200"/>
         <source>&amp;Double click</source>
-        <translation>&amp;Doppio clic</translation>
+        <translation>Doppio &amp;clic</translation>
     </message>
     <message>
         <location filename="../prefinput.ui" line="321"/>
@@ -7417,7 +7416,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefinput.cpp" line="102"/>
         <source>Show context menu</source>
-        <translation>Visualizza menù contestuale</translation>
+        <translation>Visualizza menu contestuale</translation>
     </message>
     <message>
         <location filename="../prefinput.ui" line="223"/>
@@ -7653,7 +7652,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefinput.ui" line="437"/>
         <source>M&amp;ouse wheel functions</source>
-        <translation>Azioni della r&amp;otellina del mouse</translation>
+        <translation>Azioni &amp;della rotellina del mouse</translation>
     </message>
     <message>
         <location filename="../prefinput.ui" line="449"/>
@@ -7708,7 +7707,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefinterface.ui" line="77"/>
         <source>Only after loading a new video</source>
-        <translation>Solo dopo aver aperto in nuovo video</translation>
+        <translation>Solo dopo aver aperto un nuovo video</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="891"/>
@@ -7754,7 +7753,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefinterface.cpp" line="212"/>
         <source>Mouse &amp;wheel jump</source>
-        <translation>Salto &amp;rotellina</translation>
+        <translation>Salto ro&amp;tellina</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="697"/>
@@ -7769,7 +7768,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefinterface.ui" line="365"/>
         <source>St&amp;yle:</source>
-        <translation>St&amp;ile:</translation>
+        <translation>Sti&amp;le:</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="251"/>
@@ -7779,7 +7778,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefinterface.ui" line="182"/>
         <source>L&amp;anguage:</source>
-        <translation>Lingu&amp;a:</translation>
+        <translation>Lin&amp;gua:</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="42"/>
@@ -7794,17 +7793,17 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefinterface.ui" line="121"/>
         <source>&amp;Prevent window to get outside of screen</source>
-        <translation>Im&amp;pedisci alla finestra di andare fuori dallo schermo</translation>
+        <translation>Impedisci alla finestra di andare fuori dallo sc&amp;hermo</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="143"/>
         <source>Center &amp;window</source>
-        <translation>Centra &amp;finestra</translation>
+        <translation>Centra fine&amp;stra</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="150"/>
         <source>R&amp;emember position and size</source>
-        <translation>Ricorda posizione &amp;e dimensione</translation>
+        <translation>Ricorda &amp;posizione e dimensione</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="308"/>
@@ -7824,7 +7823,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefinterface.ui" line="456"/>
         <source>Use the syste&amp;m native file dialog</source>
-        <translation>Usa la finestra file nativa del siste&amp;ma</translation>
+        <translation>&amp;Usa la finestra file nativa del sistema</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="603"/>
@@ -7849,17 +7848,17 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefinterface.ui" line="674"/>
         <source>S&amp;how thumbnail preview on hover</source>
-        <translation>Al passaggio del mouse visualizza &amp;anteprima miniatura</translation>
+        <translation>Al passaggio del mouse &amp;visualizza anteprima miniatura</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="739"/>
         <source>The floating control appears in fullscreen mode when the mouse is moved.</source>
-        <translation>Quando si muove il mouse il controllo fluttuante compare a tutto schermo .</translation>
+        <translation>Quando si muove il mouse il controllo fluttuante compare a tutto schermo.</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="826"/>
         <source>Show only when moving the mouse to the &amp;bottom of the screen</source>
-        <translation>Visualizza solo quando si porta il mouse in &amp;fondo allo schermo</translation>
+        <translation>Visualizza &amp;solo quando si porta il mouse in fondo allo schermo</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="842"/>
@@ -7894,7 +7893,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefinterface.ui" line="1054"/>
         <source>&amp;Enable support for high DPI screens</source>
-        <translation>&amp;Abilita il supporto per schermi a DPI elevato</translation>
+        <translation>Abilita il supporto per schermi a DPI &amp;elevato</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="1064"/>
@@ -7919,12 +7918,12 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefinterface.ui" line="477"/>
         <source>&amp;Seeking</source>
-        <translation>&amp;Ricerca</translation>
+        <translation>Ri&amp;cerca</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="563"/>
         <source>&amp;Absolute seeking</source>
-        <translation>Ricerca &amp;assoluta</translation>
+        <translation>Ric&amp;erca assoluta</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="576"/>
@@ -7934,7 +7933,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefinterface.ui" line="682"/>
         <source>Ins&amp;tances</source>
-        <translation>Is&amp;tanze</translation>
+        <translation>Istan&amp;ze</translation>
     </message>
     <message>
         <location filename="../prefinterface.cpp" line="753"/>
@@ -7974,7 +7973,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefinterface.cpp" line="786"/>
         <source>The &lt;b&gt;Skinnable GUI&lt;/b&gt; provides an interface where several skins are available.</source>
-        <translation>&lt;b&gt;L&apos;interfaccia grafica a temi&lt;/b&gt; fornisce un interfaccia per la quale sono disponibili diversi temi.</translation>
+        <translation>&lt;b&gt;L&apos;interfaccia grafica a temi&lt;/b&gt; fornisce un&apos;interfaccia per la quale sono disponibili diversi temi.</translation>
     </message>
     <message>
         <location filename="../prefinterface.cpp" line="782"/>
@@ -7989,7 +7988,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefinterface.cpp" line="896"/>
         <source>Select the maximum number of items that will be shown in the &lt;b&gt;Open-&gt;Recent files&lt;/b&gt; submenu. If you set it to 0 that menu won&apos;t be shown at all.</source>
-        <translation>Seleziona il massimo numero di elementi che saranno visualizzati nel sottomenu &lt;b&gt;Apri -&gt; File recenti&lt;/b&gt;. Un valore 0 disabiliterà tale sotto-menù.</translation>
+        <translation>Seleziona il massimo numero di elementi che saranno visualizzati nel sottomenu &lt;b&gt;Apri -&gt; File recenti&lt;/b&gt;. Un valore 0 disabiliterà tale sottomenu.</translation>
     </message>
     <message>
         <location filename="../prefinterface.cpp" line="791"/>
@@ -8014,12 +8013,12 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefinterface.cpp" line="267"/>
         <source>Scale fact&amp;or:</source>
-        <translation>Fatt&amp;ore di scala:</translation>
+        <translation>Fattore di &amp;scala:</translation>
     </message>
     <message>
         <location filename="../prefinterface.cpp" line="270"/>
         <source>Pixel rati&amp;o:</source>
-        <translation>Rapp&amp;orto d&apos;aspetto pixel:</translation>
+        <translation>&amp;Rapporto d&apos;aspetto pixel:</translation>
     </message>
     <message>
         <location filename="../prefinterface.cpp" line="757"/>
@@ -8084,7 +8083,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefinterface.cpp" line="807"/>
         <source>When this option is enabled, SMPlayer will try to use the system native file dialog. Otherwise it will use the internal one.</source>
-        <translation>Quando questa opzione è abilitata, SMPlayer proverà ad usare la finestra file nativa del sistema. Altrimenti userà quello interna.</translation>
+        <translation>Quando questa opzione è abilitata, SMPlayer proverà ad usare la finestra file nativa del sistema. Altrimenti userà quella interna.</translation>
     </message>
     <message>
         <location filename="../prefinterface.cpp" line="809"/>
@@ -8176,7 +8175,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefinterface.cpp" line="879"/>
         <source>If this option is checked, the floating control will only be displayed when the mouse is moved to the bottom of the screen. Otherwise the control will appear whenever the mouse is moved, no matter its position.</source>
-        <translation>Se questa opzione è abilitata, il controllo fluttuante verrà visualizzato solo quando il mouse viene portato in fondo allo schermo. Diversamente il controllo comparirà tutte le volte in cui il mouse viene spostatao, indipendentemente dalla posizione.</translation>
+        <translation>Se questa opzione è abilitata, il controllo fluttuante verrà visualizzato solo quando il mouse viene portato in fondo allo schermo. Diversamente il controllo comparirà tutte le volte in cui il mouse viene spostato, indipendentemente dalla posizione.</translation>
     </message>
     <message>
         <location filename="../prefinterface.cpp" line="884"/>
@@ -8201,7 +8200,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefinterface.cpp" line="891"/>
         <source>Sets the time (in milliseconds) to hide the control after the mouse went away from the control.</source>
-        <translation>Imposta il tempo (in millisecondi) per nascondere i controlli dopo che il mouse viene  allontanato da essi.</translation>
+        <translation>Imposta il tempo (in millisecondi) per nascondere i controlli dopo che il mouse viene allontanato da essi.</translation>
     </message>
     <message>
         <location filename="../prefinterface.cpp" line="900"/>
@@ -8237,7 +8236,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefinterface.cpp" line="848"/>
         <source>By default when the stop button is pressed the time position is remembered so if you press play button the media will resume at the same point. You need to press the stop button twice to reset the time position, but if this option is checked the time position will be set to 0 with only one press of the stop button.</source>
-        <translation>Di regola quando viene premuto il pulsante stop la posizione temporale viene ricordata cosicché se premi il pulsante Riproduci il media riprenderà dallo stesso punto. Per azzerare la posizione temporale devi premere il pulsante Stop due volte, ma se questa opzione è abilitata la posizione temporale verrà impostata a 0 con un sola pressione del tasto Stop.</translation>
+        <translation>Di regola quando viene premuto il pulsante stop la posizione temporale viene ricordata cosicché se premi il pulsante Riproduci il media riprenderà dallo stesso punto. Per azzerare la posizione temporale devi premere il pulsante Stop due volte, ma se questa opzione è abilitata la posizione temporale verrà impostata a 0 con una sola pressione del tasto Stop.</translation>
     </message>
     <message>
         <location filename="../prefinterface.cpp" line="855"/>
@@ -8267,7 +8266,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefinterface.ui" line="218"/>
         <source>&amp;GUI</source>
-        <translation>&amp;Interfaccia</translation>
+        <translation>Int&amp;erfaccia</translation>
     </message>
     <message>
         <location filename="../prefinterface.cpp" line="863"/>
@@ -8317,7 +8316,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefinterface.ui" line="749"/>
         <source>&amp;Animated</source>
-        <translation>&amp;Animato</translation>
+        <translation>A&amp;nimato</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="758"/>
@@ -8339,7 +8338,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefinterface.ui" line="833"/>
         <source>Display in &amp;compact mode too</source>
-        <translation>Visualizza anche in modalità &amp;compatta</translation>
+        <translation>&amp;Visualizza anche in modalità compatta</translation>
     </message>
     <message>
         <location filename="../prefinterface.cpp" line="251"/>
@@ -8359,7 +8358,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefinterface.ui" line="157"/>
         <source>&amp;Hide video window when playing audio files</source>
-        <translation>&amp;Nascondere finestra video durante la riproduzione di file audio</translation>
+        <translation>Nascondere finestra &amp;video durante la riproduzione di file audio</translation>
     </message>
     <message>
         <location filename="../prefinterface.cpp" line="837"/>
@@ -8374,7 +8373,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefinterface.ui" line="499"/>
         <source>&amp;Precise seeking</source>
-        <translation>&amp;Ricerca precisa</translation>
+        <translation>Ricerca &amp;precisa</translation>
     </message>
 </context>
 <context>
@@ -8392,7 +8391,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefnetwork.ui" line="89"/>
         <source>P&amp;referred quality:</source>
-        <translation>Qualità p&amp;referita:</translation>
+        <translation>&amp;Qualità preferita:</translation>
     </message>
     <message>
         <location filename="../prefnetwork.ui" line="118"/>
@@ -8427,7 +8426,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefnetwork.ui" line="253"/>
         <source>C&amp;hromecast</source>
-        <translation>C&amp;hromecast</translation>
+        <translation>Chro&amp;mecast</translation>
     </message>
     <message>
         <location filename="../prefnetwork.ui" line="259"/>
@@ -8437,7 +8436,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefnetwork.ui" line="271"/>
         <source>Changes in this section will be applied the next time the web server is restarted</source>
-        <translation>Le modifiche in questa sezione verranno attuate al riavvio del browser web</translation>
+        <translation>Le modifiche in questa sezione verranno attuate al riavvio del server web</translation>
     </message>
     <message>
         <location filename="../prefnetwork.ui" line="291"/>
@@ -8467,7 +8466,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefnetwork.ui" line="409"/>
         <source>&amp;Overwrite existing VTT files</source>
-        <translation>S&amp;ovrascrivi file VTT esistenti</translation>
+        <translation>Sovrascrivi &amp;file VTT esistenti</translation>
     </message>
     <message>
         <location filename="../prefnetwork.ui" line="416"/>
@@ -8482,12 +8481,12 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefnetwork.ui" line="480"/>
         <source>&amp;Proxy</source>
-        <translation>&amp;Proxy</translation>
+        <translation>Pro&amp;xy</translation>
     </message>
     <message>
         <location filename="../prefnetwork.ui" line="486"/>
         <source>&amp;Enable proxy</source>
-        <translation>&amp;Abilita proxy</translation>
+        <translation>A&amp;bilita proxy</translation>
     </message>
     <message>
         <location filename="../prefnetwork.ui" line="499"/>
@@ -8725,7 +8724,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefnetwork.cpp" line="403"/>
         <source>When this option is enabled SMPlayer will convert automatically subtitle files in SRT format to VTT format. The VTT subtitle will have the same filename but extension .vtt</source>
-        <translation>Se questa opzione è attivata SMPlayer convertirà i sottotitoli SRTT in VTT con lo stesso nome file ma estensione .vtt</translation>
+        <translation>Se questa opzione è attivata SMPlayer convertirà i sottotitoli SRT in VTT con lo stesso nome file ma estensione .vtt</translation>
     </message>
     <message>
         <location filename="../prefnetwork.cpp" line="406"/>
@@ -8941,12 +8940,12 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefperformance.ui" line="131"/>
         <source>&amp;Allow frame drop</source>
-        <translation>Permetti sc&amp;arto fotogrammi</translation>
+        <translation>Per&amp;metti scarto fotogrammi</translation>
     </message>
     <message>
         <location filename="../prefperformance.ui" line="138"/>
         <source>Allow &amp;hard frame drop (can lead to image distortion)</source>
-        <translation>&amp;Permetti alto scarto fotogrammi (può corrompere l&apos;immagine)</translation>
+        <translation>Permetti alto scarto fotogrammi (può corrompere l&apos;&amp;immagine)</translation>
     </message>
     <message>
         <location filename="../prefperformance.ui" line="290"/>
@@ -8986,7 +8985,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefperformance.cpp" line="384"/>
         <source>Possible values:&lt;br&gt; &lt;b&gt;Yes&lt;/b&gt;: it will try the fastest method to switch the audio track (it might not work with some formats).&lt;br&gt; &lt;b&gt;No&lt;/b&gt;: the MPlayer process will be restarted whenever you change the audio track.&lt;br&gt; &lt;b&gt;Auto&lt;/b&gt;: SMPlayer will decide what to do according to the MPlayer version.</source>
-        <translation>Possibili valori: :&lt;br&gt; &lt;b&gt;Si&lt;/b&gt;: proverà il metodo più veloce per modificare la traccia audio (può non funzionare con alcuni formati).&lt;br&gt; &lt;b&gt;No&lt;/b&gt;: ogni volta che si modifica la traccia audio MPlayer verrà fatto ripartire.&lt;br&gt; &lt;b&gt;Automatico&lt;/b&gt;: SMPlayer applicherà una delle altre due opzioni in base alla versione di MPlayer.</translation>
+        <translation>Possibili valori:&lt;br&gt; &lt;b&gt;Sì&lt;/b&gt;: proverà il metodo più veloce per modificare la traccia audio (può non funzionare con alcuni formati).&lt;br&gt; &lt;b&gt;No&lt;/b&gt;: ogni volta che si modifica la traccia audio MPlayer verrà fatto ripartire.&lt;br&gt; &lt;b&gt;Automatico&lt;/b&gt;: SMPlayer applicherà una delle altre due opzioni in base alla versione di MPlayer.</translation>
     </message>
     <message>
         <location filename="../prefperformance.cpp" line="404"/>
@@ -9087,7 +9086,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefperformance.cpp" line="324"/>
         <source>Set process priority for %1 according to the predefined priorities available under Windows.&lt;br&gt;&lt;b&gt;Warning:&lt;/b&gt; Using realtime priority can cause system lockup.</source>
-        <translation>Imposta priorità processo per %1 secondo le priorità predefinite disponibili su Windows. &lt;br&gt;&lt;b&gt;Attenzione:&lt;/b&gt;. L&apos;uso di priorità tempo reale può causare blocchi del sistema.</translation>
+        <translation>Imposta priorità processo per %1 secondo le priorità predefinite disponibili su Windows.&lt;br&gt;&lt;b&gt;Attenzione:&lt;/b&gt; L&apos;uso di priorità tempo reale può causare blocchi del sistema.</translation>
     </message>
     <message>
         <location filename="../prefperformance.cpp" line="340"/>
@@ -9097,7 +9096,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefperformance.cpp" line="341"/>
         <source>Sets the hardware video decoding API. If hardware decoding is not possible, software decoding will be used instead.</source>
-        <translation>Imposta la API di decodifica hardware. Se la decodifica hardware non è possibile, verrà invece usata la decodifica software.</translation>
+        <translation>Imposta l&apos;API di decodifica hardware. Se la decodifica hardware non è possibile, verrà invece usata la decodifica software.</translation>
     </message>
     <message>
         <location filename="../prefperformance.cpp" line="343"/>
@@ -9127,12 +9126,12 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefperformance.cpp" line="350"/>
         <source>vaapi-copy: it copies video back into system RAM. For Intel GPUs only.</source>
-        <translation>copia-vaapi: ricopia il video nella RAM di sistema. Solo per GPU Intel.</translation>
+        <translation>vaapi-copy: ricopia il video nella RAM di sistema. Solo per GPU Intel.</translation>
     </message>
     <message>
         <location filename="../prefperformance.cpp" line="353"/>
         <source>dxva2-copy: it copies video back to system RAM. Experimental.</source>
-        <translation>copia-dxva2: ricopia il video nella RAM di sistema. Sperimentale.</translation>
+        <translation>dxva2-copy: ricopia il video nella RAM di sistema. Sperimentale.</translation>
     </message>
     <message>
         <location filename="../prefperformance.cpp" line="357"/>
@@ -9157,7 +9156,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefperformance.cpp" line="373"/>
         <source>&lt;b&gt;Skip only on HD videos&lt;/b&gt;: the loop filter will be skipped only on videos which height is %1 or greater.</source>
-        <translation>&lt;b&gt;Salta solo per i video HD&lt;/b&gt;: il filtro loop viene saltato solo su video la cui altezza è maggiore o uguale  di %1.</translation>
+        <translation>&lt;b&gt;Salta solo per i video HD&lt;/b&gt;: il filtro loop viene saltato solo su video la cui altezza è maggiore o uguale a %1.</translation>
     </message>
     <message>
         <location filename="../prefperformance.cpp" line="378"/>
@@ -9192,7 +9191,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefperformance.ui" line="485"/>
         <source>Cache for &amp;audio CDs:</source>
-        <translation>Cache per i CD &amp;audio:</translation>
+        <translation>Cache per &amp;i CD audio:</translation>
     </message>
     <message>
         <location filename="../prefperformance.cpp" line="421"/>
@@ -9222,7 +9221,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefperformance.ui" line="159"/>
         <source>&amp;Threads for decoding (MPEG-1/2 and H.264 only):</source>
-        <translation>Numero di &amp;thread per la decodifica (solo MPEG-1/2 e H.264):</translation>
+        <translation>&amp;Numero di thread per la decodifica (solo MPEG-1/2 e H.264):</translation>
     </message>
     <message>
         <location filename="../prefperformance.cpp" line="377"/>
@@ -9450,7 +9449,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefplaylist.ui" line="101"/>
         <source>Add files from &amp;folder:</source>
-        <translation>Aggiungi file da cartella&amp;:</translation>
+        <translation>Aggiungi file da &amp;cartella:</translation>
     </message>
     <message>
         <location filename="../prefplaylist.ui" line="36"/>
@@ -9465,7 +9464,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefplaylist.ui" line="43"/>
         <source>S&amp;tart playback after loading a playlist</source>
-        <translation>A&amp;vvia riproduzione dopo aver caricato una scaletta</translation>
+        <translation>Avvia riproduzione dopo aver caricato &amp;una scaletta</translation>
     </message>
     <message>
         <location filename="../prefplaylist.ui" line="50"/>
@@ -9485,7 +9484,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefplaylist.ui" line="73"/>
         <source>&amp;Add files to the playlist automatically</source>
-        <translation>&amp;Aggiungi automaticamente file alla scaletta</translation>
+        <translation>Aggiungi automaticamente file alla &amp;scaletta</translation>
     </message>
     <message>
         <location filename="../prefplaylist.ui" line="133"/>
@@ -9505,7 +9504,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefplaylist.ui" line="164"/>
         <source>The playlist window is &amp;dockable</source>
-        <translation>La finestra della playlist è &amp;agganciabile</translation>
+        <translation>La finestra &amp;della playlist è agganciabile</translation>
     </message>
     <message>
         <location filename="../prefplaylist.ui" line="185"/>
@@ -9560,7 +9559,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefsubtitles.ui" line="230"/>
         <source>Use the &amp;ASS library</source>
-        <translation>Usa la libreria &amp;ASS</translation>
+        <translation>Usa la &amp;libreria ASS</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.ui" line="244"/>
@@ -9652,7 +9651,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefsubtitles.cpp" line="408"/>
         <source>If there are one or more subtitle tracks available, one of them will be automatically selected, usually the first one, although if one of them matches the user&apos;s preferred language that one will be used instead.</source>
-        <translation>Se ci sono una o più tracce di sottotitoli disponibili, una di esse sarà selezionata automaticamente, normalmente la prima. a meno che una di esse non corrisponda alla lingua preferita dall&apos;utente, nel qual caso sarà usata quella.</translation>
+        <translation>Se ci sono una o più tracce di sottotitoli disponibili, una di esse sarà selezionata automaticamente, normalmente la prima, a meno che una di esse non corrisponda alla lingua preferita dall&apos;utente, nel qual caso sarà usata quella.</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.cpp" line="414"/>
@@ -9712,7 +9711,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefsubtitles.cpp" line="445"/>
         <source>If this option is enabled the Windows system fonts will be available for subtitles. There&apos;s an inconvenience: a font cache have to be created which can take some time.</source>
-        <translation>Se questa opzione è abilitata sarà disponibile per i sottotitoli il sistema dei font di Windows. C&apos;è un inconveniente: deve essere creata una cache dei font, che può richiedere un certo tempo.</translation>
+        <translation>Se questa opzione è abilitata saranno disponibili per i sottotitoli i font di sistema di Windows. C&apos;è un inconveniente: deve essere creata una cache dei font, che può richiedere un certo tempo.</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.cpp" line="448"/>
@@ -9852,12 +9851,12 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefsubtitles.ui" line="543"/>
         <source>L&amp;eft:</source>
-        <translation>&amp;Sinistro:</translation>
+        <translation>Si&amp;nistro:</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.ui" line="563"/>
         <source>&amp;Right:</source>
-        <translation>&amp;Destro:</translation>
+        <translation>D&amp;estro:</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.ui" line="583"/>
@@ -9872,7 +9871,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefsubtitles.ui" line="628"/>
         <source>&amp;Horizontal:</source>
-        <translation>&amp;Orizzontale:</translation>
+        <translation>Ori&amp;zzontale:</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.ui" line="644"/>
@@ -9892,7 +9891,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefsubtitles.ui" line="730"/>
         <source>&amp;Outline:</source>
-        <translation>C&amp;ontorno:</translation>
+        <translation>&amp;Contorno:</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.ui" line="750"/>
@@ -9902,12 +9901,12 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefsubtitles.ui" line="790"/>
         <source>A&amp;pply style to ASS files too</source>
-        <translation>A&amp;pplica stile anche ai file ASS</translation>
+        <translation>Applica stile anc&amp;he ai file ASS</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.ui" line="839"/>
         <source>Use custo&amp;m style</source>
-        <translation>Usa stile personali&amp;zzato</translation>
+        <translation>&amp;Usa stile personalizzato</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.cpp" line="468"/>
@@ -9970,7 +9969,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefsubtitles.cpp" line="438"/>
         <source>You should normally not disable this option. Do it only if your %1 is compiled without freetype support. &lt;b&gt;Disabling this option could make subtitles not to work at all!&lt;/b&gt;</source>
-        <translation>Normalmente non dovresti disabilitare questa opzione. Fallo solo se %1 è compilato senza supporto freenode. &lt;b&gt;Disabilitare questa opzione potrebbe far sì che i sottotitoli non funzionino affatto!&lt;/b&gt;</translation>
+        <translation>Normalmente non dovresti disabilitare questa opzione. Fallo solo se %1 è compilato senza supporto FreeType. &lt;b&gt;Disabilitare questa opzione potrebbe far sì che i sottotitoli non funzionino affatto!&lt;/b&gt;</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.cpp" line="514"/>
@@ -10015,7 +10014,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefsubtitles.ui" line="298"/>
         <source>Defa&amp;ult scale:</source>
-        <translation>&amp;Dimensione predefinita:</translation>
+        <translation>Dimensione prede&amp;finita:</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.ui" line="337"/>
@@ -10075,7 +10074,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefsubtitles.ui" line="813"/>
         <source>Custo&amp;mize...</source>
-        <translation>Perso&amp;nalizza...</translation>
+        <translation>&amp;Personalizza...</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.cpp" line="522"/>
@@ -10161,12 +10160,12 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../prefupdates.ui" line="24"/>
         <source>U&amp;pdates</source>
-        <translation>&amp;Aggiornamenti</translation>
+        <translation>Aggio&amp;rnamenti</translation>
     </message>
     <message>
         <location filename="../prefupdates.ui" line="30"/>
         <source>Check for &amp;updates</source>
-        <translation>Controlla gli &amp;aggiornamenti</translation>
+        <translation>&amp;Controlla gli aggiornamenti</translation>
     </message>
     <message>
         <location filename="../prefupdates.ui" line="62"/>
@@ -10267,7 +10266,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../clhelp.cpp" line="135"/>
         <source>tries to make a connection to another running instance and send to it the specified action. Example: -send-action pause The rest of options (if any) will be ignored and the application will exit. It will return 0 on success or -1 on failure.</source>
-        <translation>prova a stabilire una connessione ad un altra istanza e a mandare il comando specificato. Esempio: -send-action pause Tutto il resto (se presente) verrà ignorato e l&apos;applicazione terminerà. Ritorna 0 in caso di successo o -1 in caso di fallimento.</translation>
+        <translation>prova a stabilire una connessione a un&apos;altra istanza e a mandare il comando specificato. Esempio: -send-action pause Tutto il resto (se presente) verrà ignorato e l&apos;applicazione terminerà. Ritorna 0 in caso di successo o -1 in caso di fallimento.</translation>
     </message>
     <message>
         <location filename="../clhelp.cpp" line="142"/>
@@ -10283,7 +10282,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../clhelp.cpp" line="186"/>
         <source>if there&apos;s another instance running, the media will be added to that instance&apos;s playlist. If there&apos;s no other instance, this option will be ignored and the files will be opened in a new instance.</source>
-        <translation>Se è presente un altra istanza, il file sarà aggiunto alla playlist di quella istanza, altrimenti questa opzione verrà ignorata e il file verrà aperto in una nuova istanza.</translation>
+        <translation>Se è presente un&apos;altra istanza, il file sarà aggiunto alla playlist di quella istanza, altrimenti questa opzione verrà ignorata e il file verrà aperto in una nuova istanza.</translation>
     </message>
     <message>
         <location filename="../clhelp.cpp" line="153"/>
@@ -10313,7 +10312,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../clhelp.cpp" line="114"/>
         <source>Restores the old associations and cleans up the registry.</source>
-        <translation>Ristabilisce la vecchie associazioni e ripulisce il registro.</translation>
+        <translation>Ristabilisce le vecchie associazioni e ripulisce il registro.</translation>
     </message>
     <message>
         <location filename="../clhelp.cpp" line="106"/>
@@ -10541,7 +10540,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../shortcutgetter.cpp" line="294"/>
         <source>Press the key combination you want to assign</source>
-        <translation>Esegui la combinazione che vuoi assegnare</translation>
+        <translation>Premi la combinazione di tasti che vuoi assegnare</translation>
     </message>
     <message>
         <location filename="../shortcutgetter.cpp" line="280"/>
@@ -10602,12 +10601,12 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../skingui/skingui.cpp" line="397"/>
         <source>&amp;Main toolbar</source>
-        <translation>Barra strumenti &amp;principale</translation>
+        <translation>&amp;Barra strumenti principale</translation>
     </message>
     <message>
         <location filename="../skingui/skingui.cpp" line="401"/>
         <source>Edit main &amp;toolbar</source>
-        <translation>M&amp;odifica barra strumenti principale</translation>
+        <translation>Modifica barra strumenti &amp;principale</translation>
     </message>
     <message>
         <location filename="../skingui/skingui.cpp" line="403"/>
@@ -10617,7 +10616,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../skingui/skingui.cpp" line="407"/>
         <source>&amp;Video info</source>
-        <translation>Info &amp;video</translation>
+        <translation>&amp;Info video</translation>
     </message>
     <message>
         <location filename="../skingui/skingui.cpp" line="408"/>
@@ -10857,7 +10856,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../toolbareditor.ui" line="87"/>
         <source>&amp;Up</source>
-        <translation>&amp;Alto</translation>
+        <translation>A&amp;lto</translation>
     </message>
     <message>
         <location filename="../toolbareditor.ui" line="113"/>
@@ -11066,7 +11065,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../videoequalizer.ui" line="330"/>
         <source>&amp;Close</source>
-        <translation>&amp;Chiudi</translation>
+        <translation>C&amp;hiudi</translation>
     </message>
     <message>
         <location filename="../videoequalizer.cpp" line="101"/>
@@ -11240,7 +11239,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../videopreview/videopreview.cpp" line="541"/>
         <source>Audio rate: %1</source>
-        <translation>Bitrate audio: %1</translation>
+        <translation>Frequenza audio: %1</translation>
     </message>
 </context>
 <context>
@@ -11273,7 +11272,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../videopreview/videopreviewconfigdialog.ui" line="136"/>
         <source>&amp;Aspect ratio:</source>
-        <translation>Rapporto d&apos;&amp;aspetto:</translation>
+        <translation>Ra&amp;pporto d&apos;aspetto:</translation>
     </message>
     <message>
         <location filename="../videopreview/videopreviewconfigdialog.ui" line="200"/>
@@ -11364,7 +11363,7 @@ Il nome del file playlist deve terminare con un suffisso specifico che è pls, x
     <message>
         <location filename="../videopreview/videopreviewconfigdialog.ui" line="291"/>
         <source>Remember folder used to &amp;save the preview</source>
-        <translation>Ricorda la cartella usata per &amp;salvare l&apos;anteprima</translation>
+        <translation>Ricorda la cartella &amp;usata per salvare l&apos;anteprima</translation>
     </message>
 </context>
 <context>
