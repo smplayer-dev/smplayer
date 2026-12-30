@@ -100,7 +100,7 @@ bool HDPISupport::load() {
 	set->beginGroup("hdpisupport");
 	enabled = set->value("enabled", enabled).toBool();
 	auto_scale = set->value("auto_scale", auto_scale).toBool();
-	scale_factor = set->value("scale_factor", scale_factor).toDouble();
+	scale_factor = qMax(1.0, set->value("scale_factor", scale_factor).toDouble());
 	pixel_ratio = set->value("pixel_ratio", pixel_ratio).toInt();
 	set->endGroup();
 
