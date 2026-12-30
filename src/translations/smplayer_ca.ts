@@ -167,7 +167,7 @@
     <message>
         <location filename="../actionseditor.cpp" line="252"/>
         <source>&amp;Load</source>
-        <translation>&amp;Carrega</translation>
+        <translation>Carre&amp;ga</translation>
     </message>
     <message>
         <location filename="../actionseditor.cpp" line="510"/>
@@ -183,7 +183,7 @@
     <message>
         <location filename="../actionseditor.cpp" line="220"/>
         <source>Type to search</source>
-        <translation type="unfinished"></translation>
+        <translation>Escriviu per cercar</translation>
     </message>
     <message>
         <location filename="../actionseditor.cpp" line="519"/>
@@ -221,7 +221,7 @@ Voleu sobreescriure&apos;l?</translation>
     <message>
         <location filename="../actionseditor.cpp" line="256"/>
         <source>&amp;Change shortcut...</source>
-        <translation>&amp;Canvia la drecera...</translation>
+        <translation>Canvia la &amp;drecera...</translation>
     </message>
 </context>
 <context>
@@ -400,7 +400,7 @@ Voleu sobreescriure&apos;l?</translation>
     <message>
         <location filename="../basegui.cpp" line="2019"/>
         <source>&amp;Play</source>
-        <translation>Re&amp;produeix</translation>
+        <translation>&amp;Reprodueix</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="2020"/>
@@ -420,7 +420,7 @@ Voleu sobreescriure&apos;l?</translation>
     <message>
         <location filename="../basegui.cpp" line="2023"/>
         <source>&amp;Browse</source>
-        <translation>Na&amp;vega</translation>
+        <translation>&amp;Navega</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="2025"/>
@@ -465,7 +465,7 @@ Voleu sobreescriure&apos;l?</translation>
     <message>
         <location filename="../basegui.cpp" line="2040"/>
         <source>&amp;Recent files</source>
-        <translation>Fitxers &amp;recents</translation>
+        <translation>Fit&amp;xers recents</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1765"/>
@@ -541,7 +541,7 @@ Voleu sobreescriure&apos;l?</translation>
     <message>
         <location filename="../basegui.cpp" line="2080"/>
         <source>&amp;Aspect ratio</source>
-        <translation>Relació d&apos;&amp;aspecte</translation>
+        <translation>Relació d&apos;a&amp;specte</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="2119"/>
@@ -608,7 +608,7 @@ Voleu sobreescriure&apos;l?</translation>
     <message>
         <location filename="../basegui.cpp" line="2092"/>
         <source>S&amp;tay on top</source>
-        <translation>Man&amp;tén per sobre</translation>
+        <translation>Mantén per so&amp;bre</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1852"/>
@@ -649,7 +649,7 @@ Voleu sobreescriure&apos;l?</translation>
     <message>
         <location filename="../basegui.cpp" line="2172"/>
         <source>&amp;Left channel</source>
-        <translation>Canal &amp;esquera</translation>
+        <translation>&amp;Canal esquerre</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="2173"/>
@@ -664,7 +664,7 @@ Voleu sobreescriure&apos;l?</translation>
     <message>
         <location filename="../basegui.cpp" line="1842"/>
         <source>&amp;Mute</source>
-        <translation>Sile&amp;nci</translation>
+        <translation>Si&amp;lenci</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1843"/>
@@ -800,7 +800,7 @@ Voleu sobreescriure&apos;l?</translation>
     <message>
         <location filename="../basegui.cpp" line="1886"/>
         <source>D&amp;ownload subtitles from %1...</source>
-        <translation type="unfinished"></translation>
+        <translation>Bai&amp;xa subtítols d&apos;OpenSubtitles.com...</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1909"/>
@@ -810,7 +810,7 @@ Voleu sobreescriure&apos;l?</translation>
     <message>
         <location filename="../basegui.cpp" line="1937"/>
         <source>&amp;Donate / Share with your friends</source>
-        <translation>Feu un &amp;donatiu / compatiu amb els vostres amics</translation>
+        <translation>Feu un &amp;donatiu / compartiu amb els vostres amics</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="4385"/>
@@ -822,7 +822,7 @@ Voleu sobreescriure&apos;l?</translation>
         <source>The CDROM / DVD drives are not configured yet.
 The configuration dialog will be shown now, so you can do it.</source>
         <translation>Encara no s&apos;han configurat les unitats de CDROM / DVD.
-Ara se us apareixerà el diàleg de configuració, perquè pugueu fer-ho.</translation>
+Ara apareixerà el diàleg de configuració, perquè pugueu fer-ho.</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="4508"/>
@@ -924,7 +924,7 @@ Ara se us apareixerà el diàleg de configuració, perquè pugueu fer-ho.</trans
     <message>
         <location filename="../basegui.cpp" line="1825"/>
         <source>Move &amp;up</source>
-        <translation>Mou &amp;amunt</translation>
+        <translation>&amp;Mou amunt</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1826"/>
@@ -934,7 +934,7 @@ Ara se us apareixerà el diàleg de configuració, perquè pugueu fer-ho.</trans
     <message>
         <location filename="../basegui.cpp" line="1870"/>
         <source>&amp;Previous line in subtitles</source>
-        <translation>&amp;Anterior línia als subtítols </translation>
+        <translation>&amp;Anterior línia als subtítols</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1872"/>
@@ -980,7 +980,7 @@ Ara se us apareixerà el diàleg de configuració, perquè pugueu fer-ho.</trans
     <message>
         <location filename="../basegui.cpp" line="1771"/>
         <source>Fra&amp;me back step</source>
-        <translation type="unfinished"></translation>
+        <translation>Pas de fo&amp;tograma enrere</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1790"/>
@@ -1015,7 +1015,7 @@ Ara se us apareixerà el diàleg de configuració, perquè pugueu fer-ho.</trans
     <message>
         <location filename="../basegui.cpp" line="1833"/>
         <source>Debanding (&amp;gradfun)</source>
-        <translation type="unfinished"></translation>
+        <translation>Eliminació de &amp;bandes (gradfun)</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1856"/>
@@ -1035,17 +1035,17 @@ Ara se us apareixerà el diàleg de configuració, perquè pugueu fer-ho.</trans
     <message>
         <location filename="../basegui.cpp" line="1877"/>
         <source>Use custo&amp;m style</source>
-        <translation>Utilitza l&apos;estil perso&amp;nalitzat</translation>
+        <translation>Utilit&amp;za l&apos;estil personalitzat</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1882"/>
         <source>Secondary subtitle visibilit&amp;y</source>
-        <translation type="unfinished"></translation>
+        <translation>Visibilitat de&amp;ls subtítols secundaris</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1887"/>
         <source>Upload su&amp;btitles to %1...</source>
-        <translation type="unfinished"></translation>
+        <translation>Pu&amp;ja subtítols a OpenSubtitles.com...</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1896"/>
@@ -1071,17 +1071,17 @@ Ara se us apareixerà el diàleg de configuració, perquè pugueu fer-ho.</trans
     <message>
         <location filename="../basegui.cpp" line="1929"/>
         <source>Update &amp;YouTube support</source>
-        <translation type="unfinished"></translation>
+        <translation>Actualitza la compatibilitat amb &amp;YouTube</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1931"/>
         <source>Install / Update &amp;YouTube support</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Instal·la / actualitza la compatibilitat amb YouTube</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1935"/>
         <source>&amp;Open configuration folder</source>
-        <translation>&amp;Obre la carpeta de la configuració</translation>
+        <translation>Obre la &amp;carpeta de la configuració</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1939"/>
@@ -1217,12 +1217,12 @@ Ara se us apareixerà el diàleg de configuració, perquè pugueu fer-ho.</trans
     <message>
         <location filename="../basegui.cpp" line="2100"/>
         <source>De&amp;noise</source>
-        <translation type="unfinished"></translation>
+        <translation>Reducció de &amp;soroll</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="2103"/>
         <source>Blur/S&amp;harp</source>
-        <translation type="unfinished"></translation>
+        <translation>Desenfoca/e&amp;nfoca</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="2126"/>
@@ -1240,7 +1240,7 @@ Ara se us apareixerà el diàleg de configuració, perquè pugueu fer-ho.</trans
         <location filename="../basegui.cpp" line="2128"/>
         <source>&amp;Soft</source>
         <comment>denoise menu</comment>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Suau</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="2130"/>
@@ -1252,18 +1252,18 @@ Ara se us apareixerà el diàleg de configuració, perquè pugueu fer-ho.</trans
         <location filename="../basegui.cpp" line="2131"/>
         <source>&amp;Blur</source>
         <comment>unsharp menu</comment>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Desenfoca</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="2132"/>
         <source>&amp;Sharpen</source>
         <comment>unsharp menu</comment>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Enfoca</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="2139"/>
         <source>Rotate by 1&amp;80 degrees</source>
-        <translation type="unfinished"></translation>
+        <translation>Gira &amp;180 graus</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="2153"/>
@@ -1288,12 +1288,12 @@ Ara se us apareixerà el diàleg de configuració, perquè pugueu fer-ho.</trans
     <message>
         <location filename="../basegui.cpp" line="2175"/>
         <source>Re&amp;verse</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Inverteix</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="2179"/>
         <source>Prim&amp;ary track</source>
-        <translation>Pist&amp;a primària</translation>
+        <translation>Pista pri&amp;mària</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="2184"/>
@@ -1303,7 +1303,7 @@ Ara se us apareixerà el diàleg de configuració, perquè pugueu fer-ho.</trans
     <message>
         <location filename="../basegui.cpp" line="2187"/>
         <source>Secondary trac&amp;k</source>
-        <translation>Pista se&amp;cundària</translation>
+        <translation>&amp;Pista secundària</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="2189"/>
@@ -1353,7 +1353,7 @@ Ara se us apareixerà el diàleg de configuració, perquè pugueu fer-ho.</trans
     <message>
         <location filename="../basegui.cpp" line="3374"/>
         <source>You need to restart SMPlayer in order to apply the new preferences.</source>
-        <translation type="unfinished"></translation>
+        <translation>Heu de reiniciar SMPlayer per tal d&apos;aplicar les preferències noves.</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="4655"/>
@@ -1378,7 +1378,7 @@ Ara se us apareixerà el diàleg de configuració, perquè pugueu fer-ho.</trans
     <message>
         <location filename="../basegui.cpp" line="4669"/>
         <source>Please consider to support the SMPlayer project by sending a donation.</source>
-        <translation>Considereu fer un donatiu per a donar suport al projecte SMPlayer mitjançant l&apos;enviament d&apos;un donatiu.</translation>
+        <translation>Considereu donar suport al projecte SMPlayer amb l&apos;enviament d&apos;un donatiu.</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="4670"/>
@@ -1388,17 +1388,17 @@ Ara se us apareixerà el diàleg de configuració, perquè pugueu fer-ho.</trans
     <message>
         <location filename="../basegui.cpp" line="5195"/>
         <source>The youtube-dl process failed because of missing libraries.</source>
-        <translation type="unfinished"></translation>
+        <translation>El procés youtube-dl ha fallat perquè falten biblioteques.</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="5196"/>
         <source>You&apos;ll probably need to install %1.</source>
-        <translation type="unfinished"></translation>
+        <translation>Probablement haureu d&apos;instal·lar %1.</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="5198"/>
         <source>the Microsoft Visual C++ 2010 Redistributable Package</source>
-        <translation type="unfinished"></translation>
+        <translation>el paquet de redistribució de Microsoft Visual C++ 2010</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="6206"/>
@@ -1421,7 +1421,7 @@ Ara se us apareixerà el diàleg de configuració, perquè pugueu fer-ho.</trans
     <message>
         <location filename="../basegui.cpp" line="4674"/>
         <source>It&apos;s also possible to donate with cryptocurrencies.</source>
-        <translation type="unfinished"></translation>
+        <translation>També és possible fer donatius amb criptomonedes.</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="6238"/>
@@ -1529,7 +1529,7 @@ Ara se us apareixerà el diàleg de configuració, perquè pugueu fer-ho.</trans
     <message>
         <location filename="../basegui.cpp" line="1848"/>
         <source>&amp;Load external file...</source>
-        <translation>&amp;Carrega el fitxer extern...</translation>
+        <translation>Carrega el fitxer e&amp;xtern...</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="2124"/>
@@ -1549,12 +1549,12 @@ Ara se us apareixerà el diàleg de configuració, perquè pugueu fer-ho.</trans
     <message>
         <location filename="../basegui.cpp" line="1960"/>
         <source>&amp;Next</source>
-        <translation>&amp;Següent</translation>
+        <translation>Se&amp;güent</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1961"/>
         <source>Pre&amp;vious</source>
-        <translation>&amp;Anterior</translation>
+        <translation>A&amp;nterior</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1854"/>
@@ -1564,7 +1564,7 @@ Ara se us apareixerà el diàleg de configuració, perquè pugueu fer-ho.</trans
     <message>
         <location filename="../basegui.cpp" line="1734"/>
         <source>&amp;Audio CD</source>
-        <translation>CD d&apos;&amp;àudio</translation>
+        <translation>CD d&apos;à&amp;udio</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1995"/>
@@ -1629,7 +1629,7 @@ Ara se us apareixerà el diàleg de configuració, perquè pugueu fer-ho.</trans
     <message>
         <location filename="../basegui.cpp" line="6272"/>
         <source>See the log for more info.</source>
-        <translation>Mireu al registre per més informació.</translation>
+        <translation>Consulteu el registre per a més informació.</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="2089"/>
@@ -1699,7 +1699,7 @@ Ara se us apareixerà el diàleg de configuració, perquè pugueu fer-ho.</trans
     <message>
         <location filename="../basegui.cpp" line="1795"/>
         <source>&amp;Speed +4%</source>
-        <translation>+4% de &amp;velocitat</translation>
+        <translation>+4% de ve&amp;locitat</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1796"/>
@@ -1752,7 +1752,7 @@ Ara se us apareixerà el diàleg de configuració, perquè pugueu fer-ho.</trans
     <message>
         <location filename="../basegui.cpp" line="5078"/>
         <source>The version of MPlayer (%1) installed on your system is obsolete. SMPlayer can&apos;t work well with it: some options won&apos;t work, subtitle selection may fail...</source>
-        <translation type="unfinished"></translation>
+        <translation>La versió de MPlayer (%1) instal·lada al vostre sistema és obsoleta. SMPlayer no pot funcionar bé amb ella: algunes opcions no funcionaran, la selecció de subtítols pot fallar...</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="5083"/>
@@ -1842,7 +1842,7 @@ Ara se us apareixerà el diàleg de configuració, perquè pugueu fer-ho.</trans
     <message>
         <location filename="../basegui.cpp" line="1847"/>
         <source>Set dela&amp;y...</source>
-        <translation>Es&amp;tableix el retard...</translation>
+        <translation>Estableix el &amp;retard...</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1864"/>
@@ -1892,7 +1892,7 @@ Ara se us apareixerà el diàleg de configuració, perquè pugueu fer-ho.</trans
     <message>
         <location filename="../basegui.cpp" line="1880"/>
         <source>Subtitle &amp;visibility</source>
-        <translation>&amp;Visibilitat dels subtítols</translation>
+        <translation>Visibilitat dels subtít&amp;ols</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="2000"/>
@@ -1908,7 +1908,7 @@ Ara se us apareixerà el diàleg de configuració, perquè pugueu fer-ho.</trans
     <message>
         <location filename="../basegui.cpp" line="2052"/>
         <source>&amp;TV</source>
-        <translation>&amp;TV</translation>
+        <translation>T&amp;V</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="2055"/>
@@ -1918,27 +1918,27 @@ Ara se us apareixerà el diàleg de configuració, perquè pugueu fer-ho.</trans
     <message>
         <location filename="../basegui.cpp" line="2011"/>
         <source>Subtitles onl&amp;y</source>
-        <translation>Única&amp;ment els subtítols</translation>
+        <translation>Únicament els &amp;subtítols</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="2012"/>
         <source>Volume + &amp;Seek</source>
-        <translation type="unfinished"></translation>
+        <translation>Volum + &amp;cerca</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="2013"/>
         <source>Volume + Seek + &amp;Timer</source>
-        <translation type="unfinished"></translation>
+        <translation>Volum + cerca + &amp;temporitzador</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="2014"/>
         <source>Volume + Seek + Timer + T&amp;otal time</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Volum + cerca + temporitzador + temps total</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1671"/>
         <source>Video filters are disabled when using vdpau</source>
-        <translation type="unfinished"></translation>
+        <translation>Els filtres de vídeo estan inhabilitats quan s&apos;utilitza vdpau</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1813"/>
@@ -1948,7 +1948,7 @@ Ara se us apareixerà el diàleg de configuració, perquè pugueu fer-ho.</trans
     <message>
         <location filename="../basegui.cpp" line="2077"/>
         <source>Zoo&amp;m</source>
-        <translation>Zoo&amp;m</translation>
+        <translation>&amp;Zoom</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1781"/>
@@ -1968,17 +1968,17 @@ Ara se us apareixerà el diàleg de configuració, perquè pugueu fer-ho.</trans
     <message>
         <location filename="../basegui.cpp" line="2063"/>
         <source>&amp;A-B section</source>
-        <translation>Secció &amp;A-B</translation>
+        <translation>Secció A-&amp;B</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="2006"/>
         <source>Toggle deinterlacing</source>
-        <translation type="unfinished"></translation>
+        <translation>Commuta el desentrellaçament</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="2192"/>
         <source>&amp;Closed captions</source>
-        <translation type="unfinished"></translation>
+        <translation>Su&amp;btítols tancats</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="2044"/>
@@ -2011,17 +2011,17 @@ Ara se us apareixerà el diàleg de configuració, perquè pugueu fer-ho.</trans
     <message>
         <location filename="../baseguiplus.cpp" line="405"/>
         <source>&amp;Cast to</source>
-        <translation type="unfinished"></translation>
+        <translation>En&amp;via a</translation>
     </message>
     <message>
         <location filename="../baseguiplus.cpp" line="408"/>
         <source>&amp;Chromecast</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Chromecast</translation>
     </message>
     <message>
         <location filename="../baseguiplus.cpp" line="410"/>
         <source>&amp;Smartphone/tablet</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Telèfon intel·ligent/tauleta</translation>
     </message>
     <message>
         <location filename="../baseguiplus.cpp" line="415"/>
@@ -2046,12 +2046,12 @@ Ara se us apareixerà el diàleg de configuració, perquè pugueu fer-ho.</trans
     <message>
         <location filename="../baseguiplus.cpp" line="462"/>
         <source>&amp;Hide</source>
-        <translation>&amp;Oculta</translation>
+        <translation>O&amp;culta</translation>
     </message>
     <message>
         <location filename="../baseguiplus.cpp" line="464"/>
         <source>&amp;Restore</source>
-        <translation>&amp;Restaura</translation>
+        <translation>Res&amp;taura</translation>
     </message>
     <message>
         <location filename="../baseguiplus.cpp" line="988"/>
@@ -2156,7 +2156,7 @@ Ara se us apareixerà el diàleg de configuració, perquè pugueu fer-ho.</trans
     <message>
         <location filename="../baseguiplus.cpp" line="1168"/>
         <source>SMPlayer external screen output</source>
-        <translation type="unfinished"></translation>
+        <translation>Sortida de SMPlayer a la pantalla externa</translation>
     </message>
     <message>
         <location filename="../baseguiplus.cpp" line="1217"/>
@@ -2202,12 +2202,12 @@ Ara se us apareixerà el diàleg de configuració, perquè pugueu fer-ho.</trans
     <message>
         <location filename="../chromecast.cpp" line="92"/>
         <source>The SMPlayer web server is running</source>
-        <translation type="unfinished"></translation>
+        <translation>El servidor web de SMPlayer s&apos;està executant</translation>
     </message>
     <message>
         <location filename="../chromecast.cpp" line="94"/>
         <source>&amp;Stop the SMPlayer web server</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Atura el servidor web de SMPlayer</translation>
     </message>
 </context>
 <context>
@@ -2215,104 +2215,104 @@ Ara se us apareixerà el diàleg de configuració, perquè pugueu fer-ho.</trans
     <message>
         <location filename="../youtube/codedownloader.cpp" line="53"/>
         <source>Downloading...</source>
-        <translation type="unfinished">S&apos;està baixant...</translation>
+        <translation>S&apos;està baixant...</translation>
     </message>
     <message>
         <location filename="../youtube/codedownloader.cpp" line="80"/>
         <source>Connecting to %1</source>
-        <translation type="unfinished">S&apos;està connectant a %1</translation>
+        <translation>S&apos;està connectant a %1</translation>
     </message>
     <message>
         <location filename="../youtube/codedownloader.cpp" line="149"/>
         <source>The YouTube code has been installed successfully.</source>
-        <translation type="unfinished"></translation>
+        <translation>El codi de YouTube s&apos;ha instal·lat correctament.</translation>
     </message>
     <message>
         <location filename="../youtube/codedownloader.cpp" line="150"/>
         <source>Installed version: %1</source>
-        <translation type="unfinished">Versió instal·lada: %1</translation>
+        <translation>Versió instal·lada: %1</translation>
     </message>
     <message>
         <location filename="../youtube/codedownloader.cpp" line="151"/>
         <source>Success</source>
-        <translation type="unfinished"></translation>
+        <translation>Èxit</translation>
     </message>
     <message>
         <location filename="../youtube/codedownloader.cpp" line="156"/>
         <location filename="../youtube/codedownloader.cpp" line="161"/>
         <source>Error</source>
-        <translation type="unfinished">Error</translation>
+        <translation>Error</translation>
     </message>
     <message>
         <location filename="../youtube/codedownloader.cpp" line="156"/>
         <source>It&apos;s not possible to save %1.</source>
-        <translation type="unfinished"></translation>
+        <translation>No és possible desar %1.</translation>
     </message>
     <message>
         <location filename="../youtube/codedownloader.cpp" line="161"/>
         <source>An error happened while downloading the file:&lt;br&gt;%1</source>
-        <translation type="unfinished"></translation>
+        <translation>S&apos;ha produït un error mentre es baixava el fitxer:&lt;br&gt;%1</translation>
     </message>
     <message>
         <location filename="../youtube/codedownloader.cpp" line="173"/>
         <source>It wasn&apos;t possible to find the URL for this video.</source>
-        <translation type="unfinished"></translation>
+        <translation>No ha estat possible trobar l&apos;adreça URL d&apos;aquest vídeo.</translation>
     </message>
     <message>
         <location filename="../youtube/codedownloader.cpp" line="169"/>
         <source>%1 failed to communicate with the external YouTube application. Either it&apos;s not installed or it doesn&apos;t work correctly.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 no s&apos;ha pogut comunicar amb l&apos;aplicació externa de YouTube. O bé no està instal·lada, o bé no funciona correctament.</translation>
     </message>
     <message>
         <location filename="../youtube/codedownloader.cpp" line="174"/>
         <source>Maybe you need to update the YouTube code.</source>
-        <translation type="unfinished"></translation>
+        <translation>Potser heu d&apos;actualitzar el codi de YouTube.</translation>
     </message>
     <message>
         <location filename="../youtube/codedownloader.cpp" line="179"/>
         <source>In order to play YouTube videos, %1 needs an external application called youtube-dl.</source>
-        <translation type="unfinished"></translation>
+        <translation>Per tal de reproduir vídeos de YouTube, %1 necessita una aplicació externa anomenada youtube-dl.</translation>
     </message>
     <message>
         <location filename="../youtube/codedownloader.cpp" line="180"/>
         <source>This component needs to be updated frequently.</source>
-        <translation type="unfinished"></translation>
+        <translation>Aquest component s&apos;ha d&apos;actualitzar sovint.</translation>
     </message>
     <message>
         <location filename="../youtube/codedownloader.cpp" line="181"/>
         <source>You can update it just by reinstalling SMPlayer. The installer will download and install the very latest version.</source>
-        <translation type="unfinished"></translation>
+        <translation>Podeu actualitzar-lo només reinstal·lant SMPlayer. L&apos;instal·lador baixarà i instal·larà la versió més recent.</translation>
     </message>
     <message>
         <location filename="../youtube/codedownloader.cpp" line="183"/>
         <source>Install / Update YouTube support</source>
-        <translation type="unfinished"></translation>
+        <translation>Instal·la / actualitza la compatibilitat amb YouTube</translation>
     </message>
     <message>
         <location filename="../youtube/codedownloader.cpp" line="249"/>
         <source>In order to play YouTube videos, %1 needs the help of an external application.</source>
-        <translation type="unfinished"></translation>
+        <translation>Per tal de reproduir vídeos de YouTube, %1 necessita l&apos;ajuda d&apos;una aplicació externa.</translation>
     </message>
     <message>
         <location filename="../youtube/codedownloader.cpp" line="250"/>
         <source>%1 can download and install this application for you.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 pot baixar i instal·lar aquesta aplicació per vosaltres.</translation>
     </message>
     <message>
         <location filename="../youtube/codedownloader.cpp" line="251"/>
         <source>It will be downloaded from the official website and installed as %1.</source>
-        <translation type="unfinished"></translation>
+        <translation>Es baixarà del lloc web oficial i s&apos;instal·larà com a %1.</translation>
     </message>
     <message>
         <location filename="../youtube/codedownloader.cpp" line="252"/>
         <source>Would you like to proceed?</source>
-        <translation type="unfinished"></translation>
+        <translation>Voleu continuar?</translation>
     </message>
     <message>
         <location filename="../youtube/codedownloader.cpp" line="256"/>
         <location filename="../youtube/codedownloader.cpp" line="259"/>
         <source>Install YouTube support?</source>
-        <translation type="unfinished"></translation>
+        <translation>Voleu instal·lar la compatibilitat amb YouTube?</translation>
     </message>
 </context>
 <context>
@@ -2401,7 +2401,7 @@ Ara se us apareixerà el diàleg de configuració, perquè pugueu fer-ho.</trans
     <message>
         <location filename="../core.cpp" line="4362"/>
         <source>Mouse wheel seeks now</source>
-        <translation type="unfinished"></translation>
+        <translation>La roda del ratolí ara fa la cerca</translation>
     </message>
     <message>
         <location filename="../core.cpp" line="4365"/>
@@ -2489,7 +2489,7 @@ Ara se us apareixerà el diàleg de configuració, perquè pugueu fer-ho.</trans
     <message>
         <location filename="../defaultgui.cpp" line="680"/>
         <source>Ready</source>
-        <translation type="unfinished"></translation>
+        <translation>Preparat</translation>
     </message>
     <message>
         <location filename="../defaultgui.cpp" line="720"/>
@@ -2509,12 +2509,12 @@ Ara se us apareixerà el diàleg de configuració, perquè pugueu fer-ho.</trans
     <message>
         <location filename="../defaultgui.cpp" line="704"/>
         <source>Status&amp;bar</source>
-        <translation>&amp;Barra d&apos;estat</translation>
+        <translation>Barra d&apos;&amp;estat</translation>
     </message>
     <message>
         <location filename="../defaultgui.cpp" line="267"/>
         <source>Time format</source>
-        <translation type="unfinished"></translation>
+        <translation>Format del temps</translation>
     </message>
     <message>
         <location filename="../defaultgui.cpp" line="718"/>
@@ -2539,12 +2539,12 @@ Ara se us apareixerà el diàleg de configuració, perquè pugueu fer-ho.</trans
     <message>
         <location filename="../defaultgui.cpp" line="724"/>
         <source>Display &amp;total time</source>
-        <translation type="unfinished"></translation>
+        <translation>Mostra el &amp;temps total</translation>
     </message>
     <message>
         <location filename="../defaultgui.cpp" line="725"/>
         <source>Display &amp;remaining time</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Mostra el temps restant</translation>
     </message>
     <message>
         <location filename="../defaultgui.cpp" line="728"/>
@@ -2658,7 +2658,7 @@ Ara se us apareixerà el diàleg de configuració, perquè pugueu fer-ho.</trans
     <message>
         <location filename="../favoriteeditor.cpp" line="119"/>
         <source>You can edit, delete, sort or add new items. Double click on a cell to edit its contents.</source>
-        <translation>Podeu editar, suprimir, ordenar o afegir elements nous. Feu doble clic a una cel·la per editar el seu contingut.</translation>
+        <translation>Podeu editar, suprimir, ordenar o afegir elements nous. Feu doble clic a una cel·la per editar-ne el contingut.</translation>
     </message>
     <message>
         <location filename="../favoriteeditor.cpp" line="354"/>
@@ -2718,7 +2718,7 @@ Ara se us apareixerà el diàleg de configuració, perquè pugueu fer-ho.</trans
         <location filename="../favorites.cpp" line="386"/>
         <location filename="../favorites.cpp" line="390"/>
         <source>Enter the number of the item in the list to jump:</source>
-        <translation>Introduïu el número de l&apos;ítem en aquesta llista a saltar:</translation>
+        <translation>Introduïu el número de l&apos;element de la llista al qual voleu saltar:</translation>
     </message>
     <message>
         <location filename="../favorites.cpp" line="92"/>
@@ -2835,12 +2835,12 @@ Exemple: extrastereo,karaoke</translation>
     <message>
         <location filename="../filepropertiesdialog.ui" line="287"/>
         <source>&amp;Options:</source>
-        <translation>&amp;Opcions:</translation>
+        <translation>Opcio&amp;ns:</translation>
     </message>
     <message>
         <location filename="../filepropertiesdialog.ui" line="347"/>
         <source>V&amp;ideo filters:</source>
-        <translation>Filtres de &amp;vídeo:</translation>
+        <translation>Fi&amp;ltres de vídeo:</translation>
     </message>
     <message>
         <location filename="../filepropertiesdialog.ui" line="406"/>
@@ -2893,7 +2893,7 @@ Exemple: extrastereo,karaoke</translation>
     <message>
         <location filename="../findsubtitles/findsubtitlesconfigdialog.cpp" line="28"/>
         <source>Hash</source>
-        <translation type="unfinished"></translation>
+        <translation>Resum (hash)</translation>
     </message>
     <message>
         <location filename="../findsubtitles/findsubtitlesconfigdialog.cpp" line="29"/>
@@ -2903,7 +2903,7 @@ Exemple: extrastereo,karaoke</translation>
     <message>
         <location filename="../findsubtitles/findsubtitlesconfigdialog.cpp" line="30"/>
         <source>Hash and filename</source>
-        <translation type="unfinished"></translation>
+        <translation>Resum (hash) i nom de fitxer</translation>
     </message>
     <message>
         <location filename="../findsubtitles/findsubtitlesconfigdialog.cpp" line="33"/>
@@ -2938,7 +2938,7 @@ Exemple: extrastereo,karaoke</translation>
     <message>
         <location filename="../findsubtitles/findsubtitlesconfigdialog.cpp" line="41"/>
         <source>The password for the proxy. &lt;b&gt;Warning:&lt;/b&gt; the password will be saved as plain text in the configuration file.</source>
-        <translation type="unfinished">La contrasenya del servidor intermediari. &lt;b&gt;Avís:&lt;/b&gt; la contrasenya es desarà com a text sense format al fitxer de configuració.</translation>
+        <translation>La contrasenya del servidor intermediari. &lt;b&gt;Avís:&lt;/b&gt; la contrasenya es desarà com a text sense format al fitxer de configuració.</translation>
     </message>
     <message>
         <location filename="../findsubtitles/findsubtitlesconfigdialog.cpp" line="43"/>
@@ -2978,7 +2978,7 @@ Exemple: extrastereo,karaoke</translation>
     <message>
         <location filename="../findsubtitles/findsubtitlesconfigdialog.ui" line="66"/>
         <source>Opensubtitles Credentials</source>
-        <translation type="unfinished"></translation>
+        <translation>Credencials d&apos;Opensubtitles</translation>
     </message>
     <message>
         <location filename="../findsubtitles/findsubtitlesconfigdialog.ui" line="119"/>
@@ -3015,7 +3015,7 @@ Exemple: extrastereo,karaoke</translation>
     <message>
         <location filename="../findsubtitles/findsubtitlesconfigdialog.ui" line="56"/>
         <source>A&amp;ppend language code to the subtitle filename</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Afegeix el codi d&apos;idioma al nom del fitxer de subtítols</translation>
     </message>
     <message>
         <location filename="../findsubtitles/findsubtitlesconfigdialog.ui" line="252"/>
@@ -3048,12 +3048,12 @@ Exemple: extrastereo,karaoke</translation>
     <message>
         <location filename="../findsubtitles/findsubtitleswindow.cpp" line="243"/>
         <source>Spanish</source>
-        <translation type="unfinished">Espanyol</translation>
+        <translation>Espanyol</translation>
     </message>
     <message>
         <location filename="../findsubtitles/findsubtitleswindow.cpp" line="247"/>
         <source>Portuguese</source>
-        <translation type="unfinished"></translation>
+        <translation>Portuguès</translation>
     </message>
     <message>
         <location filename="../findsubtitles/findsubtitleswindow.cpp" line="266"/>
@@ -3068,7 +3068,7 @@ Exemple: extrastereo,karaoke</translation>
     <message>
         <location filename="../findsubtitles/findsubtitleswindow.cpp" line="298"/>
         <source>Subtitles service powered by %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Servei de subtítols proporcionat per %1</translation>
     </message>
     <message>
         <location filename="../findsubtitles/findsubtitleswindow.cpp" line="397"/>
@@ -3088,29 +3088,29 @@ Exemple: extrastereo,karaoke</translation>
     <message>
         <location filename="../findsubtitles/findsubtitleswindow.cpp" line="415"/>
         <source>File URL not found</source>
-        <translation type="unfinished"></translation>
+        <translation>No s&apos;ha trobat l&apos;adreça URL del fitxer</translation>
     </message>
     <message>
         <location filename="../findsubtitles/findsubtitleswindow.cpp" line="421"/>
         <source>Error: daily quota exceeded</source>
-        <translation type="unfinished"></translation>
+        <translation>Error: s&apos;ha superat la quota diària</translation>
     </message>
     <message>
         <location filename="../findsubtitles/findsubtitleswindow.cpp" line="523"/>
         <location filename="../findsubtitles/findsubtitleswindow.cpp" line="550"/>
         <source>Remaining downloads: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Baixades restants: %1</translation>
     </message>
     <message>
         <location filename="../findsubtitles/findsubtitleswindow.cpp" line="612"/>
         <location filename="../findsubtitles/findsubtitleswindow.cpp" line="614"/>
         <source>Save File</source>
-        <translation type="unfinished"></translation>
+        <translation>Desa el fitxer</translation>
     </message>
     <message>
         <location filename="../findsubtitles/findsubtitleswindow.cpp" line="699"/>
         <source>Error fixing the subtitle lines</source>
-        <translation type="unfinished"></translation>
+        <translation>Error en corregir les línies dels subtítols</translation>
     </message>
     <message>
         <location filename="../findsubtitles/findsubtitleswindow.ui" line="136"/>
@@ -3166,17 +3166,17 @@ Exemple: extrastereo,karaoke</translation>
     <message>
         <location filename="../findsubtitles/findsubtitleswindow.ui" line="49"/>
         <source>Search for &amp;title:</source>
-        <translation type="unfinished"></translation>
+        <translation>Cerca el &amp;títol:</translation>
     </message>
     <message>
         <location filename="../findsubtitles/findsubtitleswindow.ui" line="59"/>
         <source>Type here a movie or TV show title</source>
-        <translation type="unfinished"></translation>
+        <translation>Escriviu aquí el títol d&apos;una pel·lícula o d&apos;un programa de televisió</translation>
     </message>
     <message>
         <location filename="../findsubtitles/findsubtitleswindow.ui" line="66"/>
         <source>&amp;Search</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Cerca</translation>
     </message>
     <message>
         <location filename="../findsubtitles/findsubtitleswindow.ui" line="86"/>
@@ -3203,7 +3203,9 @@ Exemple: extrastereo,karaoke</translation>
         <source>It wasn&apos;t possible to save the downloaded
 file in folder %1
 Please check the permissions of that folder.</source>
-        <translation type="unfinished"></translation>
+        <translation>No ha estat possible desar el fitxer
+baixat a la carpeta %1
+Comproveu els permisos d&apos;aquesta carpeta.</translation>
     </message>
     <message>
         <location filename="../findsubtitles/findsubtitleswindow.cpp" line="389"/>
@@ -3227,7 +3229,7 @@ Please check the permissions of that folder.</source>
     <message>
         <location filename="../fontcache.cpp" line="28"/>
         <source>Creating a font cache...</source>
-        <translation>S&apos;està creat la memòria cau de les lletres...</translation>
+        <translation>S&apos;està creant la memòria cau de les lletres...</translation>
     </message>
 </context>
 <context>
@@ -3235,57 +3237,57 @@ Please check the permissions of that folder.</source>
     <message>
         <location filename="../globalshortcuts/globalshortcutsdialog.ui" line="23"/>
         <source>Select the multimedia keys that SMPlayer will capture.</source>
-        <translation type="unfinished"></translation>
+        <translation>Seleccioneu les tecles multimèdia que capturarà SMPlayer.</translation>
     </message>
     <message>
         <location filename="../globalshortcuts/globalshortcutsdialog.ui" line="35"/>
         <source>Media &amp;Play</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Reproducció multimèdia</translation>
     </message>
     <message>
         <location filename="../globalshortcuts/globalshortcutsdialog.ui" line="42"/>
         <source>Media &amp;Stop</source>
-        <translation type="unfinished"></translation>
+        <translation>A&amp;turada multimèdia</translation>
     </message>
     <message>
         <location filename="../globalshortcuts/globalshortcutsdialog.ui" line="49"/>
         <source>Media Pre&amp;vious</source>
-        <translation type="unfinished"></translation>
+        <translation>Multimèdia a&amp;nterior</translation>
     </message>
     <message>
         <location filename="../globalshortcuts/globalshortcutsdialog.ui" line="56"/>
         <source>Media &amp;Next</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Multimèdia següent</translation>
     </message>
     <message>
         <location filename="../globalshortcuts/globalshortcutsdialog.ui" line="63"/>
         <source>Media P&amp;ause</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Pausa multimèdia</translation>
     </message>
     <message>
         <location filename="../globalshortcuts/globalshortcutsdialog.ui" line="97"/>
         <source>Media &amp;Record</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Enregistrament multimèdia</translation>
     </message>
     <message>
         <location filename="../globalshortcuts/globalshortcutsdialog.ui" line="104"/>
         <source>Volume &amp;Mute</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Silencia el volum</translation>
     </message>
     <message>
         <location filename="../globalshortcuts/globalshortcutsdialog.ui" line="111"/>
         <source>Volume &amp;Down</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Abaixa el volum</translation>
     </message>
     <message>
         <location filename="../globalshortcuts/globalshortcutsdialog.ui" line="118"/>
         <source>Volume &amp;Up</source>
-        <translation type="unfinished"></translation>
+        <translation>Apuja el &amp;volum</translation>
     </message>
     <message>
         <location filename="../globalshortcuts/globalshortcutsdialog.cpp" line="26"/>
         <source>Global Shortcuts</source>
-        <translation type="unfinished"></translation>
+        <translation>Dreceres globals</translation>
     </message>
 </context>
 <context>
@@ -3366,7 +3368,7 @@ Please check the permissions of that folder.</source>
     <message>
         <location filename="../infofile.cpp" line="115"/>
         <source>Comment</source>
-        <translation>Comment</translation>
+        <translation>Comentari</translation>
     </message>
     <message>
         <location filename="../infofile.cpp" line="116"/>
@@ -3420,7 +3422,7 @@ Please check the permissions of that folder.</source>
     <message>
         <location filename="../infofile.cpp" line="140"/>
         <source>Video Streams</source>
-        <translation type="unfinished"></translation>
+        <translation>Fluxos de vídeo</translation>
     </message>
     <message>
         <location filename="../infofile.cpp" line="159"/>
@@ -3491,7 +3493,7 @@ Please check the permissions of that folder.</source>
     <message>
         <location filename="../infofile.cpp" line="128"/>
         <source>Initial Video Stream</source>
-        <translation type="unfinished"></translation>
+        <translation>Flux de vídeo inicial</translation>
     </message>
     <message>
         <location filename="../infofile.cpp" line="190"/>
@@ -3870,7 +3872,7 @@ Please check the permissions of that folder.</source>
         <location filename="../languages.cpp" line="88"/>
         <location filename="../languages.cpp" line="382"/>
         <source>Interlingua</source>
-        <translation>Interlingue</translation>
+        <translation>Interlingua</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="89"/>
@@ -3966,7 +3968,7 @@ Please check the permissions of that folder.</source>
     <message>
         <location filename="../languages.cpp" line="119"/>
         <source>Lingala</source>
-        <translation type="unfinished"></translation>
+        <translation>Lingala</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="121"/>
@@ -3980,17 +3982,17 @@ Please check the permissions of that folder.</source>
         <location filename="../languages.cpp" line="342"/>
         <location filename="../languages.cpp" line="384"/>
         <source>Latvian</source>
-        <translation type="unfinished"></translation>
+        <translation>Letó</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="124"/>
         <source>Malagasy</source>
-        <translation type="unfinished"></translation>
+        <translation>Malgaix</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="126"/>
         <source>Maori</source>
-        <translation type="unfinished"></translation>
+        <translation>Maori</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="127"/>
@@ -4002,107 +4004,107 @@ Please check the permissions of that folder.</source>
         <location filename="../languages.cpp" line="128"/>
         <location filename="../languages.cpp" line="386"/>
         <source>Malayalam</source>
-        <translation type="unfinished"></translation>
+        <translation>Malaiàlam</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="129"/>
         <location filename="../languages.cpp" line="441"/>
         <source>Mongolian</source>
-        <translation type="unfinished"></translation>
+        <translation>Mongol</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="130"/>
         <source>Moldavian</source>
-        <translation type="unfinished"></translation>
+        <translation>Moldau</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="131"/>
         <location filename="../languages.cpp" line="393"/>
         <source>Marathi</source>
-        <translation type="unfinished"></translation>
+        <translation>Marathi</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="132"/>
         <location filename="../languages.cpp" line="439"/>
         <source>Malay</source>
-        <translation type="unfinished"></translation>
+        <translation>Malai</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="133"/>
         <source>Maltese</source>
-        <translation type="unfinished"></translation>
+        <translation>Maltès</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="134"/>
         <location filename="../languages.cpp" line="357"/>
         <source>Burmese</source>
-        <translation type="unfinished"></translation>
+        <translation>Birmà</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="135"/>
         <source>Nauru</source>
-        <translation type="unfinished"></translation>
+        <translation>Nauruà</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="142"/>
         <location filename="../languages.cpp" line="442"/>
         <source>Nepali</source>
-        <translation type="unfinished"></translation>
+        <translation>Nepalès</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="144"/>
         <location filename="../languages.cpp" line="231"/>
         <location filename="../languages.cpp" line="431"/>
         <source>Dutch</source>
-        <translation type="unfinished"></translation>
+        <translation>Neerlandès</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="145"/>
         <source>Norwegian Nynorsk</source>
-        <translation type="unfinished"></translation>
+        <translation>Noruec nynorsk</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="146"/>
         <location filename="../languages.cpp" line="232"/>
         <location filename="../languages.cpp" line="395"/>
         <source>Norwegian</source>
-        <translation type="unfinished"></translation>
+        <translation>Noruec</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="150"/>
         <location filename="../languages.cpp" line="396"/>
         <source>Occitan</source>
-        <translation type="unfinished"></translation>
+        <translation>Occità</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="153"/>
         <source>Oriya</source>
-        <translation type="unfinished"></translation>
+        <translation>Oriya</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="157"/>
         <location filename="../languages.cpp" line="343"/>
         <location filename="../languages.cpp" line="398"/>
         <source>Polish</source>
-        <translation type="unfinished"></translation>
+        <translation>Polonès</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="159"/>
         <location filename="../languages.cpp" line="233"/>
         <location filename="../languages.cpp" line="399"/>
         <source>Portuguese</source>
-        <translation type="unfinished"></translation>
+        <translation>Portuguès</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="160"/>
         <source>Quechua</source>
-        <translation type="unfinished"></translation>
+        <translation>Quítxua</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="163"/>
         <location filename="../languages.cpp" line="422"/>
         <source>Romanian</source>
-        <translation type="unfinished"></translation>
+        <translation>Romanès</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="164"/>
@@ -4111,52 +4113,52 @@ Please check the permissions of that folder.</source>
         <location filename="../languages.cpp" line="344"/>
         <location filename="../languages.cpp" line="401"/>
         <source>Russian</source>
-        <translation type="unfinished"></translation>
+        <translation>Rus</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="165"/>
         <source>Kinyarwanda</source>
-        <translation type="unfinished"></translation>
+        <translation>Ruandès</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="166"/>
         <source>Sanskrit</source>
-        <translation type="unfinished"></translation>
+        <translation>Sànscrit</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="168"/>
         <location filename="../languages.cpp" line="409"/>
         <source>Sindhi</source>
-        <translation type="unfinished"></translation>
+        <translation>Sindi</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="172"/>
         <location filename="../languages.cpp" line="345"/>
         <location filename="../languages.cpp" line="403"/>
         <source>Slovak</source>
-        <translation type="unfinished"></translation>
+        <translation>Eslovac</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="174"/>
         <source>Samoan</source>
-        <translation type="unfinished"></translation>
+        <translation>Samoà</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="175"/>
         <source>Shona</source>
-        <translation type="unfinished"></translation>
+        <translation>Shona</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="176"/>
         <location filename="../languages.cpp" line="446"/>
         <source>Somali</source>
-        <translation type="unfinished"></translation>
+        <translation>Somali</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="177"/>
         <location filename="../languages.cpp" line="425"/>
         <source>Albanian</source>
-        <translation type="unfinished"></translation>
+        <translation>Albanès</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="178"/>
@@ -4167,7 +4169,7 @@ Please check the permissions of that folder.</source>
     <message>
         <location filename="../languages.cpp" line="181"/>
         <source>Sundanese</source>
-        <translation type="unfinished"></translation>
+        <translation>Sundanès</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="182"/>
@@ -4180,80 +4182,80 @@ Please check the permissions of that folder.</source>
         <location filename="../languages.cpp" line="183"/>
         <location filename="../languages.cpp" line="411"/>
         <source>Swahili</source>
-        <translation type="unfinished"></translation>
+        <translation>Suahili</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="184"/>
         <location filename="../languages.cpp" line="406"/>
         <source>Tamil</source>
-        <translation type="unfinished"></translation>
+        <translation>Tàmil</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="185"/>
         <location filename="../languages.cpp" line="414"/>
         <source>Telugu</source>
-        <translation type="unfinished"></translation>
+        <translation>Telugu</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="186"/>
         <source>Tajik</source>
-        <translation type="unfinished"></translation>
+        <translation>Tadjik</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="187"/>
         <location filename="../languages.cpp" line="415"/>
         <source>Thai</source>
-        <translation type="unfinished"></translation>
+        <translation>Tai</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="188"/>
         <source>Tigrinya</source>
-        <translation type="unfinished"></translation>
+        <translation>Tigrinya</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="189"/>
         <location filename="../languages.cpp" line="416"/>
         <source>Turkmen</source>
-        <translation type="unfinished"></translation>
+        <translation>Turcman</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="190"/>
         <location filename="../languages.cpp" line="447"/>
         <source>Tagalog</source>
-        <translation type="unfinished"></translation>
+        <translation>Tagal</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="192"/>
         <source>Tonga</source>
-        <translation type="unfinished"></translation>
+        <translation>Tongalès</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="193"/>
         <location filename="../languages.cpp" line="312"/>
         <location filename="../languages.cpp" line="417"/>
         <source>Turkish</source>
-        <translation type="unfinished"></translation>
+        <translation>Turc</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="194"/>
         <source>Tsonga</source>
-        <translation type="unfinished"></translation>
+        <translation>Tsonga</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="195"/>
         <location filename="../languages.cpp" line="413"/>
         <source>Tatar</source>
-        <translation type="unfinished"></translation>
+        <translation>Tàtar</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="196"/>
         <source>Twi</source>
-        <translation type="unfinished"></translation>
+        <translation>Twi</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="198"/>
         <source>Uighur</source>
-        <translation type="unfinished"></translation>
+        <translation>Uigur</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="199"/>
@@ -4266,44 +4268,44 @@ Please check the permissions of that folder.</source>
         <location filename="../languages.cpp" line="200"/>
         <location filename="../languages.cpp" line="448"/>
         <source>Urdu</source>
-        <translation type="unfinished"></translation>
+        <translation>Urdú</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="201"/>
         <location filename="../languages.cpp" line="419"/>
         <source>Uzbek</source>
-        <translation type="unfinished"></translation>
+        <translation>Uzbek</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="203"/>
         <location filename="../languages.cpp" line="420"/>
         <source>Vietnamese</source>
-        <translation type="unfinished"></translation>
+        <translation>Vietnamita</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="210"/>
         <source>Wolof</source>
-        <translation type="unfinished"></translation>
+        <translation>Wòlof</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="211"/>
         <source>Xhosa</source>
-        <translation type="unfinished"></translation>
+        <translation>Xosa</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="212"/>
         <source>Yiddish</source>
-        <translation type="unfinished"></translation>
+        <translation>Ídix</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="213"/>
         <source>Yoruba</source>
-        <translation type="unfinished"></translation>
+        <translation>Ioruba</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="214"/>
         <source>Zhuang</source>
-        <translation type="unfinished"></translation>
+        <translation>Zhuang</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="215"/>
@@ -4315,12 +4317,12 @@ Please check the permissions of that folder.</source>
     <message>
         <location filename="../languages.cpp" line="216"/>
         <source>Zulu</source>
-        <translation type="unfinished"></translation>
+        <translation>Zulu</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="245"/>
         <source>Arabic - Syria</source>
-        <translation type="unfinished"></translation>
+        <translation>Àrab - Síria</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="302"/>
@@ -4380,17 +4382,17 @@ Please check the permissions of that folder.</source>
     <message>
         <location filename="../languages.cpp" line="315"/>
         <source>South-Eastern European</source>
-        <translation type="unfinished"></translation>
+        <translation>Europa del sud-est</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="316"/>
         <source>Hebrew charsets</source>
-        <translation type="unfinished"></translation>
+        <translation>Codis de caràcters hebreus</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="318"/>
         <source>Ukrainian, Belarusian</source>
-        <translation type="unfinished"></translation>
+        <translation>Ucraïnès, bielorús</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="319"/>
@@ -4420,451 +4422,451 @@ Please check the permissions of that folder.</source>
     <message>
         <location filename="../languages.cpp" line="324"/>
         <source>Cyrillic Windows</source>
-        <translation>Finestres ciríl·liques</translation>
+        <translation>Ciríl·lic (Windows)</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="325"/>
         <source>Slavic/Central European Windows</source>
-        <translation>Finestres eslaves/de l&apos;Europa Central</translation>
+        <translation>Llengües eslaves/de l&apos;Europa central (Windows)</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="326"/>
         <source>Arabic Windows</source>
-        <translation>Finestres aràbigues</translation>
+        <translation>Àrab (Windows)</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="362"/>
         <source>Asturian</source>
-        <translation type="unfinished"></translation>
+        <translation>Asturià</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="368"/>
         <source>Chinese (simplified)</source>
-        <translation type="unfinished"></translation>
+        <translation>Xinès (simplificat)</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="404"/>
         <source>Slovenian</source>
-        <translation type="unfinished"></translation>
+        <translation>Eslovè</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="405"/>
         <source>Syriac</source>
-        <translation type="unfinished"></translation>
+        <translation>Siríac</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="407"/>
         <source>Montenegrin</source>
-        <translation type="unfinished"></translation>
+        <translation>Montenegrí</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="408"/>
         <source>Chinese bilingual</source>
-        <translation type="unfinished"></translation>
+        <translation>Xinès bilingüe</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="423"/>
         <source>Portuguese (BR)</source>
-        <translation type="unfinished"></translation>
+        <translation>Portuguès (BR)</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="424"/>
         <source>Chinese (traditional)</source>
-        <translation type="unfinished"></translation>
+        <translation>Xinès (tradicional)</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="440"/>
         <source>Manipuri</source>
-        <translation type="unfinished"></translation>
+        <translation>Manipurí</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="443"/>
         <source>Odia</source>
-        <translation type="unfinished"></translation>
+        <translation>Odia</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="444"/>
         <source>Sinhalese</source>
-        <translation type="unfinished"></translation>
+        <translation>Singalès</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="445"/>
         <source>Northern Sami</source>
-        <translation type="unfinished"></translation>
+        <translation>Sami septentrional</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="449"/>
         <source>Portuguese (MZ)</source>
-        <translation type="unfinished"></translation>
+        <translation>Portuguès (MZ)</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="450"/>
         <source>Spanish (LA)</source>
-        <translation type="unfinished"></translation>
+        <translation>Espanyol (LA)</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="451"/>
         <source>Extremaduran</source>
-        <translation type="unfinished"></translation>
+        <translation>Extremeny</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="452"/>
         <source>Dari</source>
-        <translation type="unfinished"></translation>
+        <translation>Dari</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="453"/>
         <source>Spanish (EU)</source>
-        <translation type="unfinished"></translation>
+        <translation>Espanyol (EU)</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="454"/>
         <source>Santali</source>
-        <translation type="unfinished"></translation>
+        <translation>Santali</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="455"/>
         <source>Toki Pona</source>
-        <translation type="unfinished"></translation>
+        <translation>Toki Pona</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="26"/>
         <source>Avestan</source>
-        <translation type="unfinished"></translation>
+        <translation>Avèstic</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="28"/>
         <source>Akan</source>
-        <translation type="unfinished"></translation>
+        <translation>Àkan</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="30"/>
         <location filename="../languages.cpp" line="426"/>
         <source>Aragonese</source>
-        <translation type="unfinished"></translation>
+        <translation>Aragonès</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="33"/>
         <source>Avaric</source>
-        <translation type="unfinished"></translation>
+        <translation>Àvar</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="37"/>
         <location filename="../languages.cpp" line="335"/>
         <location filename="../languages.cpp" line="356"/>
         <source>Belarusian</source>
-        <translation type="unfinished"></translation>
+        <translation>Bielorús</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="41"/>
         <source>Bambara</source>
-        <translation type="unfinished"></translation>
+        <translation>Bambara</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="45"/>
         <location filename="../languages.cpp" line="428"/>
         <source>Bosnian</source>
-        <translation type="unfinished"></translation>
+        <translation>Bosnià</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="47"/>
         <source>Chechen</source>
-        <translation type="unfinished"></translation>
+        <translation>Txetxè</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="49"/>
         <source>Cree</source>
-        <translation type="unfinished"></translation>
+        <translation>Cree</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="51"/>
         <source>Church</source>
-        <translation type="unfinished"></translation>
+        <translation>Eslau eclesiàstic</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="52"/>
         <source>Chuvash</source>
-        <translation type="unfinished"></translation>
+        <translation>Txuvaix</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="56"/>
         <source>Divehi</source>
-        <translation type="unfinished"></translation>
+        <translation>Divehi</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="57"/>
         <source>Dzongkha</source>
-        <translation type="unfinished"></translation>
+        <translation>Dzongka</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="58"/>
         <source>Ewe</source>
-        <translation type="unfinished"></translation>
+        <translation>Ewe</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="66"/>
         <source>Fulah</source>
-        <translation type="unfinished"></translation>
+        <translation>Ful</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="68"/>
         <source>Fijian</source>
-        <translation type="unfinished"></translation>
+        <translation>Fijià</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="73"/>
         <location filename="../languages.cpp" line="372"/>
         <source>Gaelic</source>
-        <translation type="unfinished"></translation>
+        <translation>Gaèlic</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="77"/>
         <source>Manx</source>
-        <translation type="unfinished"></translation>
+        <translation>Manx</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="81"/>
         <source>Hiri</source>
-        <translation type="unfinished"></translation>
+        <translation>Hiri motu</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="83"/>
         <source>Haitian</source>
-        <translation type="unfinished"></translation>
+        <translation>Haitià</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="86"/>
         <source>Herero</source>
-        <translation type="unfinished"></translation>
+        <translation>Herero</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="87"/>
         <source>Chamorro</source>
-        <translation type="unfinished"></translation>
+        <translation>Chamorro</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="91"/>
         <location filename="../languages.cpp" line="380"/>
         <source>Igbo</source>
-        <translation type="unfinished"></translation>
+        <translation>Igbo</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="92"/>
         <source>Sichuan</source>
-        <translation type="unfinished"></translation>
+        <translation>Yi de Sichuan</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="93"/>
         <source>Inupiaq</source>
-        <translation type="unfinished"></translation>
+        <translation>Inupiaq</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="94"/>
         <source>Ido</source>
-        <translation type="unfinished"></translation>
+        <translation>Ido</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="101"/>
         <source>Kongo</source>
-        <translation type="unfinished"></translation>
+        <translation>Kongo</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="102"/>
         <source>Kikuyu</source>
-        <translation type="unfinished"></translation>
+        <translation>Kikuiu</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="103"/>
         <source>Kuanyama</source>
-        <translation type="unfinished"></translation>
+        <translation>Kwanyama</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="106"/>
         <location filename="../languages.cpp" line="389"/>
         <source>Khmer</source>
-        <translation type="unfinished"></translation>
+        <translation>Khmer</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="109"/>
         <source>Kanuri</source>
-        <translation type="unfinished"></translation>
+        <translation>Kanuri</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="112"/>
         <source>Komi</source>
-        <translation type="unfinished"></translation>
+        <translation>Komi</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="113"/>
         <source>Cornish</source>
-        <translation type="unfinished"></translation>
+        <translation>Còrnic</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="116"/>
         <location filename="../languages.cpp" line="438"/>
         <source>Luxembourgish</source>
-        <translation type="unfinished"></translation>
+        <translation>Luxemburguès</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="117"/>
         <source>Ganda</source>
-        <translation type="unfinished"></translation>
+        <translation>Ganda</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="118"/>
         <source>Limburgan</source>
-        <translation type="unfinished"></translation>
+        <translation>Limburguès</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="120"/>
         <source>Lao</source>
-        <translation type="unfinished"></translation>
+        <translation>Laosià</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="122"/>
         <source>Luba-Katanga</source>
-        <translation type="unfinished"></translation>
+        <translation>Luba-katanga</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="125"/>
         <source>Marshallese</source>
-        <translation type="unfinished"></translation>
+        <translation>Marshallès</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="137"/>
         <location filename="../languages.cpp" line="139"/>
         <source>Bokmål</source>
-        <translation type="unfinished"></translation>
+        <translation>Bokmål</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="141"/>
         <location filename="../languages.cpp" line="147"/>
         <source>Ndebele</source>
-        <translation type="unfinished"></translation>
+        <translation>Ndebele</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="143"/>
         <source>Ndonga</source>
-        <translation type="unfinished"></translation>
+        <translation>Ndonga</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="148"/>
         <location filename="../languages.cpp" line="394"/>
         <source>Navajo</source>
-        <translation type="unfinished"></translation>
+        <translation>Navaho</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="149"/>
         <source>Chichewa</source>
-        <translation type="unfinished"></translation>
+        <translation>Chichewa</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="151"/>
         <source>Ojibwa</source>
-        <translation type="unfinished"></translation>
+        <translation>Ojibwa</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="152"/>
         <source>Oromo</source>
-        <translation type="unfinished"></translation>
+        <translation>Oromo</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="154"/>
         <source>Ossetian</source>
-        <translation type="unfinished"></translation>
+        <translation>Osseta</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="155"/>
         <source>Panjabi</source>
-        <translation type="unfinished"></translation>
+        <translation>Panjabi</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="156"/>
         <source>Pali</source>
-        <translation type="unfinished"></translation>
+        <translation>Pali</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="158"/>
         <location filename="../languages.cpp" line="400"/>
         <source>Pushto</source>
-        <translation type="unfinished"></translation>
+        <translation>Paixtu</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="161"/>
         <source>Romansh</source>
-        <translation type="unfinished"></translation>
+        <translation>Romanx</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="162"/>
         <source>Rundi</source>
-        <translation type="unfinished"></translation>
+        <translation>Rundi</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="167"/>
         <source>Sardinian</source>
-        <translation type="unfinished"></translation>
+        <translation>Sard</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="169"/>
         <source>Sami</source>
-        <translation type="unfinished"></translation>
+        <translation>Sami</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="170"/>
         <source>Sango</source>
-        <translation type="unfinished"></translation>
+        <translation>Sango</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="171"/>
         <source>Sinhala</source>
-        <translation type="unfinished"></translation>
+        <translation>Singalès</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="173"/>
         <location filename="../languages.cpp" line="346"/>
         <source>Slovene</source>
-        <translation type="unfinished"></translation>
+        <translation>Eslovè</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="179"/>
         <source>Swati</source>
-        <translation type="unfinished"></translation>
+        <translation>Swazi</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="180"/>
         <source>Sotho</source>
-        <translation type="unfinished"></translation>
+        <translation>Sotho</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="191"/>
         <source>Tswana</source>
-        <translation type="unfinished"></translation>
+        <translation>Tswana</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="197"/>
         <source>Tahitian</source>
-        <translation type="unfinished"></translation>
+        <translation>Tahitià</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="202"/>
         <source>Venda</source>
-        <translation type="unfinished"></translation>
+        <translation>Venda</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="205"/>
         <location filename="../languages.cpp" line="207"/>
         <source>Volapük</source>
-        <translation type="unfinished"></translation>
+        <translation>Volapük</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="209"/>
         <source>Walloon</source>
-        <translation type="unfinished"></translation>
+        <translation>Való</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="327"/>
         <source>Modern Greek Windows</source>
-        <translation type="unfinished"></translation>
+        <translation>Grec modern (Windows)</translation>
     </message>
 </context>
 <context>
@@ -4930,7 +4932,7 @@ El voleu sobreescriure?</translation>
         <location filename="../mpvoptions.cpp" line="227"/>
         <location filename="../mpvprocess.h" line="215"/>
         <source>the &apos;%1&apos; filter is not supported by mpv</source>
-        <translation type="unfinished"></translation>
+        <translation>el filtre «%1» no és compatible amb mpv</translation>
     </message>
     <message>
         <location filename="../mpvoptions.cpp" line="978"/>
@@ -4960,7 +4962,7 @@ El voleu sobreescriure?</translation>
         <location filename="../mpvoptions.cpp" line="983"/>
         <location filename="../mpvprocess.h" line="220"/>
         <source>Estimated:</source>
-        <translation>Aproximació:</translation>
+        <translation>Estimació:</translation>
     </message>
     <message>
         <location filename="../mpvoptions.cpp" line="985"/>
@@ -5009,12 +5011,12 @@ El voleu sobreescriure?</translation>
     <message>
         <location filename="../mpvoptions.cpp" line="999"/>
         <source>Cache (in seconds):</source>
-        <translation type="unfinished"></translation>
+        <translation>Memòria cau (en segons):</translation>
     </message>
     <message>
         <location filename="../mpvoptions.cpp" line="1000"/>
         <source>Cache speed:</source>
-        <translation type="unfinished"></translation>
+        <translation>Velocitat de la memòria cau:</translation>
     </message>
     <message>
         <location filename="../mpvprocess.h" line="229"/>
@@ -5068,7 +5070,7 @@ El voleu sobreescriure?</translation>
     <message>
         <location filename="../mpcgui/mpcgui.cpp" line="151"/>
         <source>Seek bar</source>
-        <translation type="unfinished"></translation>
+        <translation>Barra de cerca</translation>
     </message>
     <message>
         <location filename="../mpcgui/mpcgui.cpp" line="463"/>
@@ -5091,7 +5093,7 @@ El voleu sobreescriure?</translation>
         <location filename="../mplayeroptions.cpp" line="442"/>
         <location filename="../mplayeroptions.cpp" line="519"/>
         <source>This option is not supported by MPlayer</source>
-        <translation type="unfinished"></translation>
+        <translation>MPlayer no admet aquesta opció</translation>
     </message>
 </context>
 <context>
@@ -5112,17 +5114,17 @@ El voleu sobreescriure?</translation>
     <message>
         <location filename="../qrcode/openwithdevicedialog.ui" line="14"/>
         <source>Play on device</source>
-        <translation type="unfinished"></translation>
+        <translation>Reprodueix al dispositiu</translation>
     </message>
     <message>
         <location filename="../qrcode/openwithdevicedialog.ui" line="20"/>
         <source>To play this video in a smartphone or tablet, scan the following QR code with your device:</source>
-        <translation type="unfinished"></translation>
+        <translation>Per reproduir aquest vídeo en un telèfon intel·ligent o una tauleta, escanegeu el codi QR següent amb el dispositiu:</translation>
     </message>
     <message>
         <location filename="../qrcode/openwithdevicedialog.ui" line="46"/>
         <source>Or open this URL in your device&apos;s media player:</source>
-        <translation type="unfinished"></translation>
+        <translation>O bé obriu aquesta adreça URL al reproductor multimèdia del dispositiu:</translation>
     </message>
 </context>
 <context>
@@ -5233,7 +5235,7 @@ El voleu sobreescriure?</translation>
     <message>
         <location filename="../playlist.cpp" line="779"/>
         <source>Load playlist from &amp;URL...</source>
-        <translation>Carrega la llista de reproducció de l&apos;adreça URL...</translation>
+        <translation>Carrega la &amp;llista de reproducció de l&apos;adreça URL...</translation>
     </message>
     <message>
         <location filename="../playlist.cpp" line="820"/>
@@ -5243,7 +5245,7 @@ El voleu sobreescriure?</translation>
     <message>
         <location filename="../playlist.cpp" line="822"/>
         <source>Open stream in &amp;a web browser</source>
-        <translation type="unfinished"></translation>
+        <translation>Obre la &amp;transmissió en un navegador web</translation>
     </message>
     <message>
         <location filename="../playlist.cpp" line="838"/>
@@ -5278,7 +5280,7 @@ El voleu sobreescriure?</translation>
     <message>
         <location filename="../playlist.cpp" line="775"/>
         <source>Shuffle order</source>
-        <translation type="unfinished"></translation>
+        <translation>Ordre aleatori</translation>
     </message>
     <message>
         <location filename="../playlist.cpp" line="780"/>
@@ -5298,7 +5300,7 @@ El voleu sobreescriure?</translation>
     <message>
         <location filename="../playlist.cpp" line="786"/>
         <source>Pau&amp;se</source>
-        <translation type="unfinished"></translation>
+        <translation>Pau&amp;sa</translation>
     </message>
     <message>
         <location filename="../playlist.cpp" line="788"/>
@@ -5405,18 +5407,19 @@ El voleu sobreescriure?</translation>
     <message>
         <location filename="../playlist.cpp" line="831"/>
         <source>Show shuffle column</source>
-        <translation type="unfinished"></translation>
+        <translation>Mostra la columna de l&apos;ordre aleatori</translation>
     </message>
     <message>
         <location filename="../playlist.cpp" line="1522"/>
         <source>Wrong playlist</source>
-        <translation type="unfinished"></translation>
+        <translation>Llista de reproducció incorrecta</translation>
     </message>
     <message>
         <location filename="../playlist.cpp" line="1523"/>
         <source>It wasn&apos;t possible to load &apos;%1&apos;.
 Playlist file name must end with a specific suffix which is pls, xspf or m3u. &apos;%2&apos; is not supported. Please, choose once again!</source>
-        <translation type="unfinished"></translation>
+        <translation>No ha estat possible carregar «%1».
+El nom del fitxer de la llista de reproducció ha d&apos;acabar amb un sufix específic: pls, xspf o m3u. «%2» no és compatible. Torneu a triar!</translation>
     </message>
     <message>
         <location filename="../playlist.cpp" line="1664"/>
@@ -5431,12 +5434,12 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../playlist.cpp" line="2183"/>
         <source>You&apos;re about to DELETE the file &apos;%1&apos; from your drive.</source>
-        <translation type="unfinished"></translation>
+        <translation>Esteu a punt de SUPRIMIR el fitxer «%1» de la vostra unitat.</translation>
     </message>
     <message>
         <location filename="../playlist.cpp" line="2184"/>
         <source>This action cannot be undone. Are you sure you want to proceed?</source>
-        <translation type="unfinished"></translation>
+        <translation>Aquesta acció no es pot desfer. Segur que voleu continuar?</translation>
     </message>
     <message>
         <location filename="../playlist.cpp" line="2205"/>
@@ -5446,7 +5449,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../playlist.cpp" line="2206"/>
         <source>It wasn&apos;t possible to delete &apos;%1&apos;</source>
-        <translation type="unfinished"></translation>
+        <translation>No ha estat possible suprimir «%1»</translation>
     </message>
     <message>
         <location filename="../playlist.cpp" line="2211"/>
@@ -5456,7 +5459,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../playlist.cpp" line="2212"/>
         <source>It&apos;s not possible to delete &apos;%1&apos; from the filesystem.</source>
-        <translation type="unfinished"></translation>
+        <translation>No és possible suprimir «%1» del sistema de fitxers.</translation>
     </message>
     <message>
         <location filename="../playlist.cpp" line="2709"/>
@@ -5545,17 +5548,17 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefadvanced.ui" line="256"/>
         <source>Display the name o&amp;f the media in the window title</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Mostra el nom del mitjà al títol de la finestra</translation>
     </message>
     <message>
         <location filename="../prefadvanced.ui" line="280"/>
         <source>Color&amp;key:</source>
-        <translation type="unfinished"></translation>
+        <translation>Color c&amp;lau:</translation>
     </message>
     <message>
         <location filename="../prefadvanced.ui" line="387"/>
         <source>&amp;Options:</source>
-        <translation>&amp;Opcions:</translation>
+        <translation>Opc&amp;ions:</translation>
     </message>
     <message>
         <location filename="../prefadvanced.ui" line="422"/>
@@ -5565,7 +5568,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefadvanced.ui" line="506"/>
         <source>Use the stop-screensa&amp;ver option</source>
-        <translation type="unfinished"></translation>
+        <translation>Utilitza l&apos;opció &amp;stop-screensaver</translation>
     </message>
     <message>
         <location filename="../prefadvanced.ui" line="665"/>
@@ -5585,7 +5588,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefadvanced.ui" line="303"/>
         <source>C&amp;hange...</source>
-        <translation>&amp;Canvia...</translation>
+        <translation>Ca&amp;nvia...</translation>
     </message>
     <message>
         <location filename="../prefadvanced.cpp" line="579"/>
@@ -5615,22 +5618,22 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefadvanced.cpp" line="559"/>
         <source>This option may be needed to play playlist files (m3u, pls...). However it can involve a security risk when playing internet sources because the way MPlayer parses and uses playlist files is not safe against maliciously constructed files.</source>
-        <translation type="unfinished"></translation>
+        <translation>Aquesta opció pot ser necessària per reproduir fitxers de llistes de reproducció (m3u, pls...). Tanmateix, pot implicar un risc de seguretat en reproduir fonts d&apos;Internet, ja que la manera com MPlayer analitza i utilitza les llistes de reproducció no és segura davant fitxers creats amb males intencions.</translation>
     </message>
     <message>
         <location filename="../prefadvanced.cpp" line="510"/>
         <source>Limitation: the actions are run only when a file is opened and not when the %1 process is restarted (e.g. you select an audio or video filter).</source>
-        <translation type="unfinished"></translation>
+        <translation>Limitació: les accions només s&apos;executen quan s&apos;obre un fitxer i no quan es reinicia el procés %1 (p. ex. quan seleccioneu un filtre d&apos;àudio o de vídeo).</translation>
     </message>
     <message>
         <location filename="../prefadvanced.cpp" line="522"/>
         <source>Colorkey</source>
-        <translation>Codis de colors</translation>
+        <translation>Color clau</translation>
     </message>
     <message>
         <location filename="../prefadvanced.cpp" line="523"/>
         <source>If you see parts of the video over any other window, you can change the colorkey to fix it. Try to select a color close to black.</source>
-        <translation>Si veieu parts del vídeo sobre una altra finestra, podeu canviar els codis de colors per arreglar-ho. Intenteu seleccionar un color que tendeixi al negre.</translation>
+        <translation>Si veieu parts del vídeo sobre una altra finestra, podeu canviar el color clau per arreglar-ho. Intenteu seleccionar un color que tendeixi al negre.</translation>
     </message>
     <message>
         <location filename="../prefadvanced.cpp" line="531"/>
@@ -5710,7 +5713,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefadvanced.cpp" line="583"/>
         <source>If this option is checked, SMPlayer will store the debugging messages that SMPlayer outputs (you can see the log in &lt;b&gt;Options -&gt; View logs -&gt; SMPlayer&lt;/b&gt;). This information can be very useful for the developer in case you find a bug.</source>
-        <translation type="unfinished"></translation>
+        <translation>Si marqueu aquesta opció, SMPlayer emmagatzemarà els missatges de depuració que genera (podeu veure el registre a &lt;b&gt;Opcions -&gt; Visualitza els registres -&gt; SMPlayer&lt;/b&gt;). Aquesta informació pot ser molt útil per al desenvolupador en cas que trobeu un error.</translation>
     </message>
     <message>
         <location filename="../prefadvanced.cpp" line="595"/>
@@ -5720,7 +5723,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefadvanced.cpp" line="596"/>
         <source>If checked, SMPlayer will store the output of %1 (you can see it in &lt;b&gt;Options -&gt; View logs -&gt; %1&lt;/b&gt;). In case of problems this log can contain important information, so it&apos;s recommended to keep this option checked.</source>
-        <translation type="unfinished"></translation>
+        <translation>Si està marcada, SMPlayer emmagatzemarà la sortida de %1 (podeu veure-la a &lt;b&gt;Opcions -&gt; Visualitza els registres -&gt; %1&lt;/b&gt;). En cas de problemes, aquest registre pot contenir informació important, per això es recomana mantenir aquesta opció marcada.</translation>
     </message>
     <message>
         <location filename="../prefadvanced.cpp" line="601"/>
@@ -5730,12 +5733,12 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefadvanced.cpp" line="602"/>
         <source>If this option is checked, the %1 log will be saved to the specified file every time a new file starts to play. It&apos;s intended for external applications, so they can get info about the file you&apos;re playing.</source>
-        <translation type="unfinished"></translation>
+        <translation>Si marqueu aquesta opció, el registre de %1 es desarà al fitxer especificat cada vegada que comenci a reproduir-se un fitxer nou. Està pensada per a aplicacions externes, perquè puguin obtenir informació sobre el fitxer que esteu reproduint.</translation>
     </message>
     <message>
         <location filename="../prefadvanced.cpp" line="607"/>
         <source>Autosave %1 log filename</source>
-        <translation type="unfinished"></translation>
+        <translation>Nom del fitxer per al desament automàtic del registre de %1</translation>
     </message>
     <message>
         <location filename="../prefadvanced.cpp" line="608"/>
@@ -5745,12 +5748,12 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefadvanced.cpp" line="614"/>
         <source>This option allows to filter the SMPlayer messages that will be stored in the log. Here you can write any regular expression.&lt;br&gt;For instance: &lt;i&gt;^Core::.*&lt;/i&gt; will display only the lines starting with &lt;i&gt;Core::&lt;/i&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>Aquesta opció permet filtrar els missatges de SMPlayer que s&apos;emmagatzemaran al registre. Aquí podeu escriure qualsevol expressió regular.&lt;br&gt;Per exemple: &lt;i&gt;^Core::.*&lt;/i&gt; només mostrarà les línies que comencin per &lt;i&gt;Core::&lt;/i&gt;</translation>
     </message>
     <message>
         <location filename="../prefadvanced.cpp" line="492"/>
         <source>Correct pts</source>
-        <translation type="unfinished"></translation>
+        <translation>Corregeix els PTS</translation>
     </message>
     <message>
         <location filename="../prefadvanced.cpp" line="100"/>
@@ -5760,7 +5763,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefadvanced.cpp" line="101"/>
         <source>&amp;Pass short filenames (8+3) to %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Passa els noms de &amp;fitxer curts (8+3) a %1</translation>
     </message>
     <message>
         <location filename="../prefadvanced.cpp" line="533"/>
@@ -5770,12 +5773,12 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefadvanced.cpp" line="107"/>
         <source>Log %1 &amp;output</source>
-        <translation>Registra la sortida de %1</translation>
+        <translation>Registra &amp;la sortida de %1</translation>
     </message>
     <message>
         <location filename="../prefadvanced.cpp" line="102"/>
         <source>Notify %1 crash&amp;es</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Notifica les fallades de %1</translation>
     </message>
     <message>
         <location filename="../prefadvanced.cpp" line="105"/>
@@ -5785,17 +5788,17 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefadvanced.cpp" line="108"/>
         <source>A&amp;utosave %1 log to file</source>
-        <translation>Desament automàtic del registre %1 al fitxer</translation>
+        <translation>Desament automàtic del &amp;registre %1 al fitxer</translation>
     </message>
     <message>
         <location filename="../prefadvanced.cpp" line="110"/>
         <source>Pa&amp;ss the %1 option to MPlayer (security risk)</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Passa l&apos;opció %1 a MPlayer (risc de seguretat)</translation>
     </message>
     <message>
         <location filename="../prefadvanced.cpp" line="487"/>
         <source>Unchecking this option may reduce flickering, but it can also produce strange artifacts under certain circumstances.</source>
-        <translation type="unfinished"></translation>
+        <translation>Si desmarqueu aquesta opció es pot reduir el parpelleig, però també es poden produir defectes estranys en determinades circumstàncies.</translation>
     </message>
     <message>
         <location filename="../prefadvanced.cpp" line="514"/>
@@ -5805,17 +5808,17 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefadvanced.cpp" line="515"/>
         <source>Set the position of the screen where the OSD bar is displayed. 0 is top, 100 bottom.</source>
-        <translation type="unfinished"></translation>
+        <translation>Estableix la posició de la pantalla on es mostra la barra OSD. 0 és a dalt i 100 a baix.</translation>
     </message>
     <message>
         <location filename="../prefadvanced.cpp" line="517"/>
         <source>Display the name of the media in the window title</source>
-        <translation type="unfinished"></translation>
+        <translation>Mostra el nom del mitjà al títol de la finestra</translation>
     </message>
     <message>
         <location filename="../prefadvanced.cpp" line="518"/>
         <source>If this option is enabled the media title from information tags will be displayed in the window title instead of the filename.</source>
-        <translation type="unfinished"></translation>
+        <translation>Si aquesta opció està habilitada, al títol de la finestra es mostrarà el títol del mitjà obtingut de les etiquetes d&apos;informació en lloc del nom del fitxer.</translation>
     </message>
     <message>
         <location filename="../prefadvanced.cpp" line="543"/>
@@ -5825,37 +5828,37 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefadvanced.cpp" line="544"/>
         <source>If you check this option, the %1 video window won&apos;t be embedded in SMPlayer&apos;s main window but instead it will use its own window. Note that mouse and keyboard events will be handled directly by %1, that means key shortcuts and mouse clicks probably won&apos;t work as expected when the %1 window has the focus.</source>
-        <translation type="unfinished"></translation>
+        <translation>Si marqueu aquesta opció, la finestra de vídeo de %1 no s&apos;incrustarà a la finestra principal de SMPlayer, sinó que utilitzarà la seva pròpia finestra. Tingueu en compte que %1 gestionarà directament els esdeveniments del ratolí i del teclat; per tant, les tecles de drecera i els clics del ratolí probablement no funcionaran com s&apos;espera quan la finestra de %1 tingui el focus.</translation>
     </message>
     <message>
         <location filename="../prefadvanced.cpp" line="552"/>
         <source>Notify %1 crashes</source>
-        <translation type="unfinished"></translation>
+        <translation>Notifica les fallades de %1</translation>
     </message>
     <message>
         <location filename="../prefadvanced.cpp" line="553"/>
         <source>If this option is checked, a popup window will be displayed to inform about %1 crashes. Otherwise those failures will be silently ignored.</source>
-        <translation type="unfinished"></translation>
+        <translation>Si marqueu aquesta opció, apareixerà una finestra emergent per informar de les fallades de %1. En cas contrari, aquestes fallades s&apos;ignoraran silenciosament.</translation>
     </message>
     <message>
         <location filename="../prefadvanced.cpp" line="566"/>
         <source>Pass short filenames (8+3) to %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Passa els noms de fitxer curts (8+3) a %1</translation>
     </message>
     <message>
         <location filename="../prefadvanced.cpp" line="567"/>
         <source>If this option is checked, SMPlayer will pass to %1 the short version of the filenames.</source>
-        <translation type="unfinished"></translation>
+        <translation>Si marqueu aquesta opció, SMPlayer passarà a %1 la versió curta dels noms de fitxer.</translation>
     </message>
     <message>
         <location filename="../prefadvanced.cpp" line="558"/>
         <source>Pass the %1 option to MPlayer (security risk)</source>
-        <translation type="unfinished"></translation>
+        <translation>Passa l&apos;opció %1 a MPlayer (risc de seguretat)</translation>
     </message>
     <message>
         <location filename="../prefadvanced.cpp" line="493"/>
         <source>Switches %1 to an experimental mode where timestamps for video frames are calculated differently and video filters which add new frames or modify timestamps of existing ones are supported. The more accurate timestamps can be visible for example when playing subtitles timed to scene changes with the SSA/ASS library enabled. Without correct pts the subtitle timing will typically be off by some frames. This option does not work correctly with some demuxers and codecs.</source>
-        <translation type="unfinished"></translation>
+        <translation>Canvia %1 a un mode experimental en què les marques de temps dels fotogrames de vídeo es calculen de manera diferent i s&apos;admeten els filtres de vídeo que afegeixen fotogrames nous o modifiquen les marques de temps dels existents. Les marques de temps més precises es poden apreciar, per exemple, en reproduir subtítols sincronitzats amb els canvis d&apos;escena amb la biblioteca SSA/ASS habilitada. Sense la correcció de PTS, la sincronització dels subtítols normalment tindrà un desfasament d&apos;alguns fotogrames. Aquesta opció no funciona correctament amb alguns desmultiplexors i còdecs.</translation>
     </message>
     <message>
         <location filename="../prefadvanced.cpp" line="502"/>
@@ -5865,7 +5868,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefadvanced.cpp" line="503"/>
         <source>Here you can specify a list of &lt;i&gt;actions&lt;/i&gt; which will be run every time a file is opened. You&apos;ll find all available actions in the key shortcut editor in the &lt;b&gt;Keyboard and mouse&lt;/b&gt; section. The actions must be separated by spaces. Checkable actions can be followed by &lt;i&gt;true&lt;/i&gt; or &lt;i&gt;false&lt;/i&gt; to enable or disable the action.</source>
-        <translation type="unfinished"></translation>
+        <translation>Aquí podeu especificar una llista d&apos;&lt;i&gt;accions&lt;/i&gt; que s&apos;executaran cada vegada que s&apos;obri un fitxer. Trobareu totes les accions disponibles a l&apos;editor de dreceres, a la secció &lt;b&gt;Teclat i ratolí&lt;/b&gt;. Les accions s&apos;han de separar amb espais. Les accions que es poden marcar poden anar seguides de &lt;i&gt;true&lt;/i&gt; o &lt;i&gt;false&lt;/i&gt; per habilitar o inhabilitar l&apos;acció.</translation>
     </message>
     <message>
         <location filename="../prefadvanced.cpp" line="104"/>
@@ -5901,7 +5904,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefadvanced.ui" line="187"/>
         <source>R&amp;un the following actions every time a file is opened. The actions must be separated with spaces:</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Executa les accions següents cada vegada que s&apos;obri un fitxer. Les accions s&apos;han de separar amb espais:</translation>
     </message>
     <message>
         <location filename="../prefadvanced.ui" line="457"/>
@@ -5924,17 +5927,17 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefadvanced.cpp" line="475"/>
         <source>Rebuilds index of files if no index was found, allowing seeking. Useful with broken/incomplete downloads, or badly created files. This option only works if the underlying media supports seeking (i.e. not with stdin, pipe, etc).&lt;br&gt; &lt;b&gt;Note:&lt;/b&gt; the creation of the index may take some time.</source>
-        <translation type="unfinished"></translation>
+        <translation>Reconstrueix l&apos;índex dels fitxers si no se n&apos;ha trobat cap, per permetre la cerca. És útil amb baixades trencades o incompletes, o amb fitxers mal creats. Aquesta opció només funciona si el mitjà subjacent permet la cerca (és a dir, no amb stdin, conductes, etc.).&lt;br&gt; &lt;b&gt;Nota:&lt;/b&gt; la creació de l&apos;índex pot trigar una estona.</translation>
     </message>
     <message>
         <location filename="../prefadvanced.ui" line="146"/>
         <source>C&amp;orrect PTS:</source>
-        <translation type="unfinished"></translation>
+        <translation>Corregeix els &amp;PTS:</translation>
     </message>
     <message>
         <location filename="../prefadvanced.ui" line="638"/>
         <source>&amp;Verbose</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Detallat</translation>
     </message>
     <message>
         <location filename="../prefadvanced.cpp" line="589"/>
@@ -5944,12 +5947,12 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefadvanced.cpp" line="590"/>
         <source>If this option is checked, the SMPlayer log wil be recorded to %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Si marqueu aquesta opció, el registre de SMPlayer es desarà a %1</translation>
     </message>
     <message>
         <location filename="../prefadvanced.ui" line="712"/>
         <source>Sa&amp;ve SMPlayer log to a file</source>
-        <translation>De&amp;sa el registre de SMPlayer a un fitxer</translation>
+        <translation>Desa &amp;el registre de SMPlayer a un fitxer</translation>
     </message>
 </context>
 <context>
@@ -5997,7 +6000,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefassociations.cpp" line="254"/>
         <source>Restoration doesn&apos;t work on Windows Vista.</source>
-        <translation type="unfinished"></translation>
+        <translation>La restauració no funciona al Windows Vista.</translation>
     </message>
     <message>
         <location filename="../prefassociations.ui" line="26"/>
@@ -6061,7 +6064,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefdrives.ui" line="72"/>
         <source>Select your &amp;CD device:</source>
-        <translation>Seleccioneu el vostre dispositiu de &amp;CD:</translation>
+        <translation>&amp;Seleccioneu el vostre dispositiu de CD:</translation>
     </message>
     <message>
         <location filename="../prefdrives.ui" line="172"/>
@@ -6096,37 +6099,37 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefdrives.cpp" line="223"/>
         <source>Select a CD device or an ISO file</source>
-        <translation type="unfinished"></translation>
+        <translation>Seleccioneu un dispositiu de CD o un fitxer ISO</translation>
     </message>
     <message>
         <location filename="../prefdrives.cpp" line="229"/>
         <source>Select a DVD device or an ISO file</source>
-        <translation type="unfinished"></translation>
+        <translation>Seleccioneu un dispositiu de DVD o un fitxer ISO</translation>
     </message>
     <message>
         <location filename="../prefdrives.cpp" line="235"/>
         <source>Select a Blu-ray device or an ISO file</source>
-        <translation type="unfinished"></translation>
+        <translation>Seleccioneu un dispositiu de Blu-ray o un fitxer ISO</translation>
     </message>
     <message>
         <location filename="../prefdrives.cpp" line="251"/>
         <source>If this option is checked, SMPlayer will play DVDs using dvdnav. Requires a version of MPlayer with dvdnav support.</source>
-        <translation type="unfinished"></translation>
+        <translation>Si marqueu aquesta opció, SMPlayer reproduirà els DVD amb dvdnav. Cal una versió de MPlayer compatible amb dvdnav.</translation>
     </message>
     <message>
         <location filename="../prefdrives.cpp" line="254"/>
         <source>&lt;b&gt;Note 1&lt;/b&gt;: cache will be disabled, this can affect performance.</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;Nota 1&lt;/b&gt;: la memòria cau s&apos;inhabilitarà, cosa que pot afectar el rendiment.</translation>
     </message>
     <message>
         <location filename="../prefdrives.cpp" line="255"/>
         <source>&lt;b&gt;Note 2&lt;/b&gt;: you may want to assign the action &quot;activate option in DVD menus&quot; to one of the mouse buttons.</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;Nota 2&lt;/b&gt;: potser voldreu assignar l&apos;acció «activa l&apos;opció als menús del DVD» a un dels botons del ratolí.</translation>
     </message>
     <message>
         <location filename="../prefdrives.cpp" line="257"/>
         <source>&lt;b&gt;Note 3&lt;/b&gt;: this feature is under development, expect a lot of issues with it.</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;Nota 3&lt;/b&gt;: aquesta funció està en desenvolupament; espereu molts problemes.</translation>
     </message>
     <message>
         <location filename="../prefdrives.ui" line="228"/>
@@ -6212,17 +6215,17 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefgeneral.cpp" line="213"/>
         <source>Here you can type your preferred language for the audio and subtitle streams. When a media with multiple audio or subtitle streams is found, SMPlayer will try to use your preferred language. This only will work with media that offer info about the language of audio and subtitle streams, like DVDs or mkv files.</source>
-        <translation>Aquí podeu teclejar el vostre idioma preferit per als fluxos de l&apos;àudio i del subtítol. Quan es trobi un mitjà amb diversos fluxos d&apos;àudio o de subtítols, smplayer intentarà utilitzar el vostre idioma preferit.&lt;br&gt;Això només funcionarà amb els mitjans que ofereixen informació sobre els fluxos de l&apos;idioma de l&apos;àudio i dels subtítols, com ara els DVD o els fitxers mkv.</translation>
+        <translation>Aquí podeu teclejar el vostre idioma preferit per als fluxos de l&apos;àudio i del subtítol. Quan es trobi un mitjà amb diversos fluxos d&apos;àudio o de subtítols, SMPlayer intentarà utilitzar el vostre idioma preferit.&lt;br&gt;Això només funcionarà amb els mitjans que ofereixen informació sobre els fluxos de l&apos;idioma de l&apos;àudio i dels subtítols, com ara els DVD o els fitxers mkv.</translation>
     </message>
     <message>
         <location filename="../prefgeneral.cpp" line="485"/>
         <source>hardware</source>
-        <translation type="unfinished"></translation>
+        <translation>maquinari</translation>
     </message>
     <message>
         <location filename="../prefgeneral.cpp" line="486"/>
         <source>software</source>
-        <translation type="unfinished"></translation>
+        <translation>programari</translation>
     </message>
     <message>
         <location filename="../prefgeneral.cpp" line="1070"/>
@@ -6237,7 +6240,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefgeneral.cpp" line="1072"/>
         <source>The option &apos;other&apos; allows you to manually select the path of the executable.</source>
-        <translation type="unfinished"></translation>
+        <translation>L&apos;opció «un altre» permet seleccionar manualment el camí de l&apos;executable.</translation>
     </message>
     <message>
         <location filename="../prefgeneral.cpp" line="1075"/>
@@ -6247,7 +6250,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefgeneral.cpp" line="1076"/>
         <source>Here you must specify the %1 executable that SMPlayer will use.</source>
-        <translation type="unfinished"></translation>
+        <translation>Aquí heu d&apos;especificar l&apos;executable de %1 que utilitzarà SMPlayer.</translation>
     </message>
     <message>
         <location filename="../prefgeneral.cpp" line="1091"/>
@@ -6257,12 +6260,12 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefgeneral.cpp" line="1092"/>
         <source>When this option is enabled the settings for online streams will be remembered as well.</source>
-        <translation type="unfinished"></translation>
+        <translation>Quan aquesta opció està habilitada, també es recordaran els ajusts de les transmissions en línia.</translation>
     </message>
     <message>
         <location filename="../prefgeneral.cpp" line="1107"/>
         <source>Screenshots folder</source>
-        <translation>Carpeta de les de captures de pantalla</translation>
+        <translation>Carpeta de les captures de pantalla</translation>
     </message>
     <message>
         <location filename="../prefgeneral.cpp" line="1113"/>
@@ -6272,12 +6275,12 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefgeneral.cpp" line="1115"/>
         <source>For example %1 would save the screenshot as &apos;moviename_0001.png&apos;.</source>
-        <translation type="unfinished"></translation>
+        <translation>Per exemple, %1 desaria la captura de pantalla com a &apos;moviename_0001.png&apos;.</translation>
     </message>
     <message>
         <location filename="../prefgeneral.cpp" line="1116"/>
         <source>%1 specifies the filename of the video without the extension, %2 adds a 4 digit number padded with zeros.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 especifica el nom del fitxer del vídeo sense l&apos;extensió, %2 afegeix un nombre de 4 xifres omplert amb zeros.</translation>
     </message>
     <message>
         <location filename="../prefgeneral.cpp" line="1126"/>
@@ -6287,22 +6290,22 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefgeneral.cpp" line="1127"/>
         <source>This option allows to choose the image file type used for saving screenshots.</source>
-        <translation type="unfinished"></translation>
+        <translation>Aquesta opció permet triar el tipus de fitxer d&apos;imatge utilitzat per desar les captures de pantalla.</translation>
     </message>
     <message>
         <location filename="../prefgeneral.cpp" line="1134"/>
         <source>Keep selected speed across files</source>
-        <translation type="unfinished"></translation>
+        <translation>Mantén la velocitat seleccionada per a tots els fitxers</translation>
     </message>
     <message>
         <location filename="../prefgeneral.cpp" line="1135"/>
         <source>If this option is enabled, the speed selected in the Play menu will be applied for all files.</source>
-        <translation type="unfinished"></translation>
+        <translation>Si aquesta opció està habilitada, la velocitat seleccionada al menú Reprodueix s&apos;aplicarà a tots els fitxers.</translation>
     </message>
     <message>
         <location filename="../prefgeneral.cpp" line="1136"/>
         <source>Otherwise each file will use its own speed setting.</source>
-        <translation type="unfinished"></translation>
+        <translation>En cas contrari, cada fitxer utilitzarà el seu propi ajust de velocitat.</translation>
     </message>
     <message>
         <location filename="../prefgeneral.cpp" line="1149"/>
@@ -6362,7 +6365,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefgeneral.cpp" line="1114"/>
         <source>This option specifies the filename template used to save screenshots.</source>
-        <translation type="unfinished"></translation>
+        <translation>Aquesta opció especifica la plantilla de nom de fitxer utilitzada per desar les captures de pantalla.</translation>
     </message>
     <message>
         <location filename="../prefgeneral.cpp" line="1118"/>
@@ -6408,7 +6411,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefgeneral.cpp" line="1259"/>
         <source>If it&apos;s not checked, the audio equalizer values are saved along each file and loaded back when the file is played later.</source>
-        <translation type="unfinished"></translation>
+        <translation>Si no està marcada, els valors de l&apos;equalitzador d&apos;àudio es desen amb cada fitxer i es tornen a carregar quan es reprodueix més endavant.</translation>
     </message>
     <message>
         <location filename="../prefgeneral.cpp" line="1262"/>
@@ -6418,12 +6421,12 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefgeneral.cpp" line="1268"/>
         <source>Requests the number of playback channels. %1 asks the decoder to decode the audio into as many channels as specified. Then it is up to the decoder to fulfill the requirement. This is usually only important when playing videos with AC3 audio (like DVDs). In that case liba52 does the decoding by default and correctly downmixes the audio into the requested number of channels. &lt;b&gt;Note&lt;/b&gt;: This option is honored by codecs (AC3 only), filters (surround) and audio output drivers (OSS at least).</source>
-        <translation type="unfinished"></translation>
+        <translation>Sol·licita el nombre de canals de reproducció. %1 demana al descodificador que descodifiqui l&apos;àudio en tants canals com s&apos;especifiqui. Després depèn del descodificador complir el requisit. Això normalment només és important quan es reprodueixen vídeos amb àudio AC3 (com els DVD). En aquest cas, liba52 s&apos;encarrega de la descodificació per defecte i barreja correctament l&apos;àudio en el nombre de canals sol·licitat. &lt;b&gt;Nota&lt;/b&gt;: respecten aquesta opció els còdecs (només AC3), els filtres (envoltant) i els controladors de sortida d&apos;àudio (com a mínim OSS).</translation>
     </message>
     <message>
         <location filename="../prefgeneral.cpp" line="1279"/>
         <source>Allows to change the playback speed without altering pitch.</source>
-        <translation>Permet canviar la velocitat de reproducció sense alteració de l&apos;altura.</translation>
+        <translation>Permet canviar la velocitat de reproducció sense alterar el to.</translation>
     </message>
     <message>
         <location filename="../prefgeneral.cpp" line="1287"/>
@@ -6448,7 +6451,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefgeneral.ui" line="1172"/>
         <source>&amp;Audio:</source>
-        <translation>&amp;Àudio:</translation>
+        <translation>Àu&amp;dio:</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="82"/>
@@ -6468,7 +6471,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefgeneral.ui" line="35"/>
         <source>Multimedia &amp;engine:</source>
-        <translation>Motor m&amp;ultimèdia:</translation>
+        <translation>&amp;Motor multimèdia:</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="163"/>
@@ -6478,27 +6481,27 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefgeneral.ui" line="220"/>
         <source>Temp&amp;late:</source>
-        <translation>P&amp;lantilla:</translation>
+        <translation>Pla&amp;ntilla:</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="240"/>
         <source>F&amp;ormat:</source>
-        <translation>F&amp;ormat:</translation>
+        <translation>&amp;Format:</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="269"/>
         <source>&amp;Keep selected speed across files</source>
-        <translation type="unfinished"></translation>
+        <translation>Mantén la velocitat &amp;seleccionada per a tots els fitxers</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="315"/>
         <source>S&amp;hut down computer</source>
-        <translation>Apa&amp;ga l&apos;ordinador</translation>
+        <translation>Apaga l&apos;ord&amp;inador</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="627"/>
         <source>Start videos in &amp;fullscreen</source>
-        <translation>Comença els vídeos a pantalla &amp;completa</translation>
+        <translation>Co&amp;mença els vídeos a pantalla completa</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="641"/>
@@ -6518,7 +6521,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefgeneral.ui" line="894"/>
         <source>Use s&amp;oftware volume control</source>
-        <translation>Utilitza el c&amp;ontrol de volum de programari</translation>
+        <translation>Utilitza el control &amp;de volum de programari</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="917"/>
@@ -6548,7 +6551,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefgeneral.cpp" line="1201"/>
         <source>Double buffering fixes flicker by storing two frames in memory, and displaying one while decoding another. If disabled it can affect OSD negatively, but often removes OSD flickering.</source>
-        <translation>Doblar la memòria intermèdia arregla el fliker en desar dos fotogrames en memòria, i mostrar-ne un mentre se&apos;n descodifica un altre. Si es desactiva, pot afectar negativament l&apos;OSD, però habitualment elimina el flickering de l&apos;OSD.</translation>
+        <translation>Doblar la memòria intermèdia arregla el parpelleig en desar dos fotogrames en memòria, i mostrar-ne un mentre se&apos;n descodifica un altre. Si es desactiva, pot afectar negativament l&apos;OSD, però habitualment elimina el parpelleig de l&apos;OSD.</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="435"/>
@@ -6628,7 +6631,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefgeneral.cpp" line="1292"/>
         <source>Sets the maximum amplification level in percent (default: 110). A value of 200 will allow you to adjust the volume up to a maximum of double the current level. With values below 100 the initial volume (which is 100%) will be above the maximum, which e.g. the OSD cannot display correctly.</source>
-        <translation>Selecciona el nivell d&apos;amplificació màxima per defecte (per defecte: 100). Un valor de 200 us permetrà ajustar el volum fins a un màxim del doble del volum actual. Amb valors per sota de 100 del volum inicial (que és 100%) serà per sota del màxim, que pot fer que OSD no es mostri correctament. </translation>
+        <translation>Estableix el nivell d&apos;amplificació màxima en percentatge (per defecte: 110). Un valor de 200 us permetrà ajustar el volum fins a un màxim del doble del nivell actual. Amb valors per sota de 100, el volum inicial (que és 100%) serà superior al màxim, cosa que, per exemple, l&apos;OSD no pot mostrar correctament.</translation>
     </message>
     <message>
         <location filename="../prefgeneral.cpp" line="1167"/>
@@ -6643,7 +6646,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefgeneral.cpp" line="1316"/>
         <source>This field accepts regular expressions. Example: &lt;b&gt;es|esp|spa&lt;/b&gt; will select the audio track if it matches with &lt;i&gt;es&lt;/i&gt;, &lt;i&gt;esp&lt;/i&gt; or &lt;i&gt;spa&lt;/i&gt;.</source>
-        <translation type="unfinished"></translation>
+        <translation>Aquest camp admet expressions regulars. Exemple: &lt;b&gt;es|esp|spa&lt;/b&gt; seleccionarà la pista d&apos;àudio si coincideix amb &lt;i&gt;es&lt;/i&gt;, &lt;i&gt;esp&lt;/i&gt; o &lt;i&gt;spa&lt;/i&gt;.</translation>
     </message>
     <message>
         <location filename="../prefgeneral.cpp" line="1324"/>
@@ -6653,7 +6656,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefgeneral.cpp" line="1327"/>
         <source>This field accepts regular expressions. Example: &lt;b&gt;es|esp|spa&lt;/b&gt; will select the subtitle stream if it matches with &lt;i&gt;es&lt;/i&gt;, &lt;i&gt;esp&lt;/i&gt; or &lt;i&gt;spa&lt;/i&gt;.</source>
-        <translation type="unfinished"></translation>
+        <translation>Aquest camp admet expressions regulars. Exemple: &lt;b&gt;es|esp|spa&lt;/b&gt; seleccionarà el flux de subtítols si coincideix amb &lt;i&gt;es&lt;/i&gt;, &lt;i&gt;esp&lt;/i&gt; o &lt;i&gt;spa&lt;/i&gt;.</translation>
     </message>
     <message>
         <location filename="../prefgeneral.cpp" line="1334"/>
@@ -6683,7 +6686,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefgeneral.ui" line="1253"/>
         <source>Audi&amp;o:</source>
-        <translation>Àudi&amp;o:</translation>
+        <translation>Àud&amp;io:</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="1207"/>
@@ -6693,7 +6696,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefgeneral.ui" line="1096"/>
         <source>Preferre&amp;d audio and subtitles</source>
-        <translation>I&amp;dioma preferit per a l&apos;àudio i els subtítols</translation>
+        <translation>Idioma preferit per a &amp;l&apos;àudio i els subtítols</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="1266"/>
@@ -6703,12 +6706,12 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefgeneral.ui" line="835"/>
         <source>High speed &amp;playback without altering pitch</source>
-        <translation>Alta velocitat de re&amp;producció sense alteració de l&apos;altura</translation>
+        <translation>Alta velocitat de re&amp;producció sense alterar el to</translation>
     </message>
     <message>
         <location filename="../prefgeneral.cpp" line="1278"/>
         <source>High speed playback without altering pitch</source>
-        <translation>Alta velocitat de reproducció sense alteració de l&apos;altura</translation>
+        <translation>Alta velocitat de reproducció sense alterar el to</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="355"/>
@@ -6718,12 +6721,12 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefgeneral.ui" line="523"/>
         <source>Add blac&amp;k borders for subtitles by default</source>
-        <translation>Afegeix per defecte les vores ne&amp;gres per als subtítols</translation>
+        <translation>Afegeix per defecte les vores &amp;negres per als subtítols</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="586"/>
         <source>Use s&amp;oftware video equalizer</source>
-        <translation>Utilitza l&apos;equalitzador de víde&amp;o de programari</translation>
+        <translation>Utilitza l&apos;equalitzador de vídeo de &amp;programari</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="685"/>
@@ -6813,27 +6816,27 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefgeneral.ui" line="752"/>
         <source>&amp;Enable the audio equalizer</source>
-        <translation>Habilita l&apos;&amp;equalitzador d&apos;àudio</translation>
+        <translation>&amp;Habilita l&apos;equalitzador d&apos;àudio</translation>
     </message>
     <message>
         <location filename="../prefgeneral.cpp" line="1205"/>
         <source>Draw video using slices</source>
-        <translation type="unfinished"></translation>
+        <translation>Dibuixa el vídeo per franges</translation>
     </message>
     <message>
         <location filename="../prefgeneral.cpp" line="1206"/>
         <source>Enable/disable drawing video by 16-pixel height slices/bands. If disabled, the whole frame is drawn in a single run. May be faster or slower, depending on video card and available cache. It has effect only with libmpeg2 and libavcodec codecs.</source>
-        <translation type="unfinished"></translation>
+        <translation>Habilita o inhabilita el dibuix del vídeo en franges de 16 píxels d&apos;alçada. Si està inhabilitat, tot el fotograma es dibuixa d&apos;una sola passada. Pot ser més ràpid o més lent, segons la targeta de vídeo i la memòria cau disponible. Només té efecte amb els còdecs libmpeg2 i libavcodec.</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="607"/>
         <source>Dra&amp;w video using slices</source>
-        <translation type="unfinished"></translation>
+        <translation>Dibuixa el vídeo per &amp;franges</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="283"/>
         <source>&amp;Close when finished playback</source>
-        <translation>Tan&amp;ca quan acabi la reproducció</translation>
+        <translation>Tanca &amp;quan acabi la reproducció</translation>
     </message>
     <message>
         <location filename="../prefgeneral.cpp" line="492"/>
@@ -6854,7 +6857,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefgeneral.cpp" line="1186"/>
         <source>This option sets the default zoom which will be used for new videos.</source>
-        <translation type="unfinished"></translation>
+        <translation>Aquesta opció estableix el zoom predeterminat que s&apos;utilitzarà per als vídeos nous.</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="532"/>
@@ -6864,22 +6867,22 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefgeneral.cpp" line="1078"/>
         <source>If this setting is wrong, SMPlayer won&apos;t be able to play anything!</source>
-        <translation type="unfinished"></translation>
+        <translation>Si aquest ajust és incorrecte, SMPlayer no podrà reproduir res!</translation>
     </message>
     <message>
         <location filename="../prefgeneral.cpp" line="1082"/>
         <source>Usually SMPlayer will remember the settings for each file you play (audio track selected, volume, filters...). Disable this option if you don&apos;t like this feature.</source>
-        <translation type="unfinished"></translation>
+        <translation>Normalment SMPlayer recorda els ajusts de cada fitxer que reproduïu (pista d&apos;àudio seleccionada, volum, filtres...). Inhabiliteu aquesta opció si no us agrada aquesta funció.</translation>
     </message>
     <message>
         <location filename="../prefgeneral.cpp" line="1139"/>
         <source>If this option is enabled, the file will be paused when the main window is hidden. When the window is restored, playback will be resumed.</source>
-        <translation type="unfinished"></translation>
+        <translation>Si aquesta opció està habilitada, el fitxer es posarà en pausa quan s&apos;oculti la finestra principal. Quan es restauri la finestra, es reprendrà la reproducció.</translation>
     </message>
     <message>
         <location filename="../prefgeneral.cpp" line="1243"/>
         <source>Check this option to disable the screensaver while playing.&lt;br&gt;The screensaver will enabled again when play finishes.</source>
-        <translation type="unfinished"></translation>
+        <translation>Marqueu aquesta opció per inhabilitar l&apos;estalvi de pantalla durant la reproducció.&lt;br&gt;L&apos;estalvi de pantalla es tornarà a habilitar quan s&apos;acabi la reproducció.</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="363"/>
@@ -6930,27 +6933,27 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefgeneral.cpp" line="1101"/>
         <source>The latter method could be faster if there is info for a lot of files.</source>
-        <translation type="unfinished"></translation>
+        <translation>Aquest últim mètode pot ser més ràpid si hi ha informació de molts fitxers.</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="128"/>
         <source>&amp;Store settings in</source>
-        <translation>Emmagatzema els ajusts en</translation>
+        <translation>Emmagat&amp;zema els ajusts en</translation>
     </message>
     <message>
         <location filename="../prefgeneral.cpp" line="1099"/>
         <source>&lt;b&gt;multiple ini files&lt;/b&gt;: one ini file will be used for each played file. Those ini files will be saved in the folder %1</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;diversos fitxers ini&lt;/b&gt;: s&apos;utilitzarà un fitxer ini per a cada fitxer reproduït. Aquests fitxers ini es desaran a la carpeta %1</translation>
     </message>
     <message>
         <location filename="../prefgeneral.cpp" line="1087"/>
         <source>If you check this option, SMPlayer will remember the last position of the file when you open it again. This option works only with regular files (not with DVDs, CDs, URLs...).</source>
-        <translation type="unfinished"></translation>
+        <translation>Si marqueu aquesta opció, SMPlayer recordarà l&apos;última posició del fitxer quan el torneu a obrir. Aquesta opció només funciona amb fitxers normals (no amb DVD, CD, adreces URL...).</translation>
     </message>
     <message>
         <location filename="../prefgeneral.cpp" line="1196"/>
         <source>If checked, turns on direct rendering (not supported by all codecs and video outputs)&lt;br&gt;&lt;b&gt;Warning:&lt;/b&gt; May cause OSD/SUB corruption!</source>
-        <translation type="unfinished"></translation>
+        <translation>Si està marcada, activa el renderitzat directe (no compatible amb tots els còdecs i sortides de vídeo)&lt;br&gt;&lt;b&gt;Advertència:&lt;/b&gt; pot malmetre l&apos;OSD o els subtítols!</translation>
     </message>
     <message>
         <location filename="../prefgeneral.cpp" line="1103"/>
@@ -6980,7 +6983,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefgeneral.ui" line="193"/>
         <source>&amp;Folder:</source>
-        <translation>&amp;Carpeta:</translation>
+        <translation>C&amp;arpeta:</translation>
     </message>
     <message>
         <location filename="../prefgeneral.cpp" line="1281"/>
@@ -6990,12 +6993,12 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefgeneral.cpp" line="1282"/>
         <source>If this option is checked, the same volume will be used for all files you play. If the option is not checked each file uses its own volume.</source>
-        <translation type="unfinished"></translation>
+        <translation>Si marqueu aquesta opció, s&apos;utilitzarà el mateix volum per a tots els fitxers que reproduïu. Si no està marcada, cada fitxer utilitza el seu propi volum.</translation>
     </message>
     <message>
         <location filename="../prefgeneral.cpp" line="1285"/>
         <source>This option also applies for the mute control.</source>
-        <translation type="unfinished"></translation>
+        <translation>Aquesta opció també s&apos;aplica al control de silenci.</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="879"/>
@@ -7030,12 +7033,12 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefgeneral.ui" line="654"/>
         <source>Swit&amp;ch screensaver off</source>
-        <translation>Desa&amp;ctiva l&apos;estalvi de pantalla</translation>
+        <translation>&amp;Desactiva l&apos;estalvi de pantalla</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="661"/>
         <source>Avoid &amp;screensaver</source>
-        <translation>Evita l&apos;e&amp;stalvi de pantalla</translation>
+        <translation>&amp;Evita l&apos;estalvi de pantalla</translation>
     </message>
     <message>
         <location filename="../prefgeneral.cpp" line="1301"/>
@@ -7075,7 +7078,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefgeneral.ui" line="1028"/>
         <source>A-V sync &amp;correction</source>
-        <translation>&amp;Correcció de la sincronització A-V</translation>
+        <translation>Co&amp;rrecció de la sincronització A-V</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="1051"/>
@@ -7090,7 +7093,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefgeneral.ui" line="488"/>
         <source>Dei&amp;nterlace by default (except for TV):</source>
-        <translation>Desentrella&amp;ça per defecte (excepte per a la TV):</translation>
+        <translation>Desentrellaça per defecte (e&amp;xcepte per a la TV):</translation>
     </message>
     <message>
         <location filename="../prefgeneral.cpp" line="1263"/>
@@ -7105,12 +7108,12 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefgeneral.cpp" line="493"/>
         <source>snap mode</source>
-        <translation type="unfinished"></translation>
+        <translation>mode d&apos;ajustament</translation>
     </message>
     <message>
         <location filename="../prefgeneral.cpp" line="494"/>
         <source>slower dive mode</source>
-        <translation type="unfinished"></translation>
+        <translation>mode de capbussada lenta</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="392"/>
@@ -7138,7 +7141,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefinput.ui" line="107"/>
         <source>Select &amp;keys...</source>
-        <translation type="unfinished"></translation>
+        <translation>Seleccio&amp;na les tecles...</translation>
     </message>
     <message>
         <location filename="../prefinput.ui" line="117"/>
@@ -7158,7 +7161,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefinput.ui" line="406"/>
         <source>Don&apos;t &amp;trigger the left click action with a double click</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;No activis l&apos;acció del clic esquerre amb un doble clic</translation>
     </message>
     <message>
         <location filename="../prefinput.cpp" line="161"/>
@@ -7176,7 +7179,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
         <location filename="../prefinput.cpp" line="163"/>
         <location filename="../prefinput.cpp" line="444"/>
         <source>Zoom video</source>
-        <translation>Zomm del vídeo</translation>
+        <translation>Zoom del vídeo</translation>
     </message>
     <message>
         <location filename="../prefinput.cpp" line="67"/>
@@ -7192,17 +7195,17 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefinput.cpp" line="183"/>
         <source>Here you can change any key shortcut. To do it double click or start typing over a shortcut cell. Optionally you can also save the list to share it with other people or load it in another computer.</source>
-        <translation>Aquí podeu canviar qualsevol tecla de drecera. Per fer-ho feu doble clic o premeu enter sobre una cel·la de drecera. Opcionalment també podeu desar la llista per compartir-la amb altres persones o carregar-la en un altre equip.</translation>
+        <translation>Aquí podeu canviar qualsevol tecla de drecera. Per fer-ho feu doble clic o comenceu a escriure sobre una cel·la de drecera. Opcionalment també podeu desar la llista per compartir-la amb altres persones o carregar-la en un altre equip.</translation>
     </message>
     <message>
         <location filename="../prefinput.ui" line="177"/>
         <source>&amp;Left click</source>
-        <translation>&amp;Clic esquerre</translation>
+        <translation>Clic &amp;esquerre</translation>
     </message>
     <message>
         <location filename="../prefinput.ui" line="200"/>
         <source>&amp;Double click</source>
-        <translation>&amp;Doble clic</translation>
+        <translation>Do&amp;ble clic</translation>
     </message>
     <message>
         <location filename="../prefinput.ui" line="321"/>
@@ -7433,22 +7436,22 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefinput.cpp" line="408"/>
         <source>X Button 1</source>
-        <translation type="unfinished"></translation>
+        <translation>Botó X 1</translation>
     </message>
     <message>
         <location filename="../prefinput.cpp" line="409"/>
         <source>Select the action for the X button 1.</source>
-        <translation type="unfinished"></translation>
+        <translation>Seleccioneu l&apos;acció per al botó X 1.</translation>
     </message>
     <message>
         <location filename="../prefinput.cpp" line="411"/>
         <source>X Button 2</source>
-        <translation type="unfinished"></translation>
+        <translation>Botó X 2</translation>
     </message>
     <message>
         <location filename="../prefinput.cpp" line="412"/>
         <source>Select the action for the X button 2.</source>
-        <translation type="unfinished"></translation>
+        <translation>Seleccioneu l&apos;acció per al botó X 2.</translation>
     </message>
     <message>
         <location filename="../prefinput.cpp" line="100"/>
@@ -7493,12 +7496,12 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefinput.cpp" line="99"/>
         <source>Previous chapter</source>
-        <translation>Anterior capítol</translation>
+        <translation>Capítol anterior</translation>
     </message>
     <message>
         <location filename="../prefinput.cpp" line="105"/>
         <source>Activate option under mouse in DVD menus</source>
-        <translation type="unfinished"></translation>
+        <translation>Activa l&apos;opció situada sota el ratolí als menús del DVD</translation>
     </message>
     <message>
         <location filename="../prefinput.cpp" line="106"/>
@@ -7533,7 +7536,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefinput.cpp" line="112"/>
         <source>Activate highlighted option in DVD menus</source>
-        <translation type="unfinished"></translation>
+        <translation>Activa l&apos;opció ressaltada als menús del DVD</translation>
     </message>
     <message>
         <location filename="../prefinput.cpp" line="175"/>
@@ -7545,7 +7548,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
         <location filename="../prefinput.cpp" line="177"/>
         <location filename="../prefinput.cpp" line="421"/>
         <source>Seek and volume</source>
-        <translation type="unfinished"></translation>
+        <translation>Cerca i volum</translation>
     </message>
     <message>
         <location filename="../prefinput.cpp" line="392"/>
@@ -7555,7 +7558,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefinput.cpp" line="393"/>
         <source>When this option is enabled the multimedia keys (Play, Stop, Volume+/-, Mute, etc.) will work even when SMPlayer is running in the background.</source>
-        <translation type="unfinished"></translation>
+        <translation>Quan aquesta opció està habilitada, les tecles multimèdia (reproducció, aturada, volum +/-, silenci, etc.) funcionaran fins i tot quan SMPlayer s&apos;executi en segon pla.</translation>
     </message>
     <message>
         <location filename="../prefinput.cpp" line="417"/>
@@ -7565,12 +7568,12 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefinput.cpp" line="418"/>
         <source>This option controls what to do when the mouse is moved while pressing the left button.</source>
-        <translation type="unfinished"></translation>
+        <translation>Aquesta opció controla què cal fer quan es mou el ratolí mentre es prem el botó esquerre.</translation>
     </message>
     <message>
         <location filename="../prefinput.cpp" line="419"/>
         <source>the main window is moved</source>
-        <translation type="unfinished"></translation>
+        <translation>es mou la finestra principal</translation>
     </message>
     <message>
         <location filename="../prefinput.cpp" line="422"/>
@@ -7580,17 +7583,17 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefinput.cpp" line="426"/>
         <source>Don&apos;t trigger the left click function with a double click</source>
-        <translation type="unfinished"></translation>
+        <translation>No activis la funció del clic esquerre amb un doble clic</translation>
     </message>
     <message>
         <location filename="../prefinput.cpp" line="427"/>
         <source>If this option is enabled when you double click on the video area only the double click function will be triggered. The left click action won&apos;t be activated.</source>
-        <translation type="unfinished"></translation>
+        <translation>Si aquesta opció està habilitada, quan feu doble clic a l&apos;àrea del vídeo només s&apos;activarà la funció del doble clic. L&apos;acció del clic esquerre no s&apos;activarà.</translation>
     </message>
     <message>
         <location filename="../prefinput.cpp" line="430"/>
         <source>By enabling this option the left click is delayed %1 milliseconds because it&apos;s necessary to wait that time to know if there&apos;s a double click or not.</source>
-        <translation type="unfinished"></translation>
+        <translation>En habilitar aquesta opció, el clic esquerre es retarda %1 mil·lisegons perquè cal esperar aquest temps per saber si hi ha un doble clic o no.</translation>
     </message>
     <message>
         <location filename="../prefinput.cpp" line="103"/>
@@ -7601,7 +7604,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
         <location filename="../prefinput.ui" line="459"/>
         <location filename="../prefinput.cpp" line="167"/>
         <source>Media &amp;seeking</source>
-        <translation type="unfinished"></translation>
+        <translation>Cerca en el &amp;mitjà</translation>
     </message>
     <message>
         <location filename="../prefinput.ui" line="473"/>
@@ -7619,7 +7622,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
         <location filename="../prefinput.ui" line="480"/>
         <location filename="../prefinput.cpp" line="170"/>
         <source>&amp;Change speed</source>
-        <translation>&amp;Canvi de velocitat</translation>
+        <translation>Canvi &amp;de velocitat</translation>
     </message>
     <message>
         <location filename="../prefinput.cpp" line="436"/>
@@ -7629,7 +7632,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefinput.cpp" line="439"/>
         <source>Check it to enable seeking as one function.</source>
-        <translation type="unfinished"></translation>
+        <translation>Marqueu-ho per habilitar la cerca com a una funció.</translation>
     </message>
     <message>
         <location filename="../prefinput.cpp" line="442"/>
@@ -7649,27 +7652,27 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefinput.ui" line="437"/>
         <source>M&amp;ouse wheel functions</source>
-        <translation>Funci&amp;ons de la roda del ratolí</translation>
+        <translation>Funcions de &amp;la roda del ratolí</translation>
     </message>
     <message>
         <location filename="../prefinput.ui" line="449"/>
         <source>Select the actions that should be cycled through when using the &quot;Change function of wheel&quot; option.</source>
-        <translation type="unfinished"></translation>
+        <translation>Seleccioneu les accions que s&apos;han d&apos;alternar quan s&apos;utilitza l&apos;opció «Canvia la funció de la roda».</translation>
     </message>
     <message>
         <location filename="../prefinput.cpp" line="433"/>
         <source>Reverse mouse wheel seeking</source>
-        <translation type="unfinished"></translation>
+        <translation>Inverteix la cerca amb la roda del ratolí</translation>
     </message>
     <message>
         <location filename="../prefinput.cpp" line="434"/>
         <source>Check it to seek in the opposite direction.</source>
-        <translation type="unfinished"></translation>
+        <translation>Marqueu-ho per cercar en la direcció contrària.</translation>
     </message>
     <message>
         <location filename="../prefinput.ui" line="413"/>
         <source>R&amp;everse wheel media seeking</source>
-        <translation type="unfinished"></translation>
+        <translation>Inverteix la cerca &amp;amb la roda</translation>
     </message>
 </context>
 <context>
@@ -7689,7 +7692,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefinterface.ui" line="36"/>
         <source>&amp;Interface</source>
-        <translation>&amp;Interfície</translation>
+        <translation>I&amp;nterfície</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="67"/>
@@ -7750,7 +7753,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefinterface.cpp" line="212"/>
         <source>Mouse &amp;wheel jump</source>
-        <translation>Salt amb la &amp;roda del ratolí</translation>
+        <translation>Salt &amp;amb la roda del ratolí</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="697"/>
@@ -7765,17 +7768,17 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefinterface.ui" line="365"/>
         <source>St&amp;yle:</source>
-        <translation>Est&amp;il:</translation>
+        <translation>E&amp;stil:</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="251"/>
         <source>Ico&amp;n set:</source>
-        <translation>Conjunt d&apos;ico&amp;nes:</translation>
+        <translation>Con&amp;junt d&apos;icones:</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="182"/>
         <source>L&amp;anguage:</source>
-        <translation>Idiom&amp;a:</translation>
+        <translation>I&amp;dioma:</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="42"/>
@@ -7790,12 +7793,12 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefinterface.ui" line="121"/>
         <source>&amp;Prevent window to get outside of screen</source>
-        <translation>Evita que la finestra surti fora de la &amp;pantalla</translation>
+        <translation>Evita &amp;que la finestra surti fora de la pantalla</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="143"/>
         <source>Center &amp;window</source>
-        <translation>Centra la &amp;finestra</translation>
+        <translation>Centra &amp;la finestra</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="150"/>
@@ -7805,7 +7808,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefinterface.ui" line="308"/>
         <source>S&amp;kin:</source>
-        <translation>&amp;Tema:</translation>
+        <translation>Te&amp;ma:</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="433"/>
@@ -7815,17 +7818,17 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefinterface.ui" line="447"/>
         <source>&amp;Change...</source>
-        <translation>&amp;Canvia...</translation>
+        <translation>Can&amp;via...</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="456"/>
         <source>Use the syste&amp;m native file dialog</source>
-        <translation>Utilitza el diàleg natiu de fitxers del siste&amp;ma</translation>
+        <translation>&amp;Utilitza el diàleg natiu de fitxers del sistema</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="603"/>
         <source>&amp;Behaviour of time slider:</source>
-        <translation>&amp;Comportament de la barra de temps:</translation>
+        <translation>Comportament &amp;de la barra de temps:</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="620"/>
@@ -7845,7 +7848,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefinterface.ui" line="674"/>
         <source>S&amp;how thumbnail preview on hover</source>
-        <translation type="unfinished"></translation>
+        <translation>Mostra una miniatura en passar-&amp;hi per sobre</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="739"/>
@@ -7855,12 +7858,12 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefinterface.ui" line="826"/>
         <source>Show only when moving the mouse to the &amp;bottom of the screen</source>
-        <translation type="unfinished"></translation>
+        <translation>Mostra només en moure el ratolí a &amp;la part inferior de la pantalla</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="842"/>
         <source>Tim&amp;e (in milliseconds) to hide the control:</source>
-        <translation>T&amp;emps (en mil·lisegons) a ocultar el control:</translation>
+        <translation>Temps (&amp;en mil·lisegons) per ocultar el control:</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="957"/>
@@ -7875,17 +7878,17 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefinterface.ui" line="1017"/>
         <source>&amp;Remember last directory</source>
-        <translation>&amp;Recorda l&apos;últim directori</translation>
+        <translation>Recorda l&apos;últim &amp;directori</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="1038"/>
         <source>High &amp;DPI</source>
-        <translation>PPP elevat</translation>
+        <translation>&amp;PPP elevat</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="1044"/>
         <source>SMPlayer can scale the interface in high DPI screens. Here you can disable this feature or change the scale factor.</source>
-        <translation>SMPlayer pot canvia d&apos;escala la interfície en pantalles amb PPP elevat. Aquí podeu inhabilitar aquesta funció o canviar el factor d&apos;escala.</translation>
+        <translation>SMPlayer pot canviar l&apos;escala de la interfície en pantalles amb PPP elevat. Aquí podeu inhabilitar aquesta funció o canviar el factor d&apos;escala.</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="1054"/>
@@ -7915,17 +7918,17 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefinterface.ui" line="477"/>
         <source>&amp;Seeking</source>
-        <translation>&amp;Cerca</translation>
+        <translation>Ce&amp;rca</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="563"/>
         <source>&amp;Absolute seeking</source>
-        <translation type="unfinished"></translation>
+        <translation>Cerca absol&amp;uta</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="576"/>
         <source>&amp;Relative seeking</source>
-        <translation type="unfinished"></translation>
+        <translation>Cerca relati&amp;va</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="682"/>
@@ -7950,32 +7953,32 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefinterface.cpp" line="765"/>
         <source>If you check this option, the position and size of the main window will be saved and restored when you run SMPlayer again.</source>
-        <translation>Si seleccioneu aquesta opció, la posició i la mida de la finestra principal es desaran i es recuperaran que torneu a executar SMPlayer.</translation>
+        <translation>Si seleccioneu aquesta opció, la posició i la mida de la finestra principal es desaran i es recuperaran quan torneu a executar SMPlayer.</translation>
     </message>
     <message>
         <location filename="../prefinterface.cpp" line="775"/>
         <source>Select the graphic interface you prefer for the application.</source>
-        <translation type="unfinished"></translation>
+        <translation>Seleccioneu la interfície gràfica que preferiu per a l&apos;aplicació.</translation>
     </message>
     <message>
         <location filename="../prefinterface.cpp" line="776"/>
         <source>The &lt;b&gt;Basic GUI&lt;/b&gt; provides the traditional interface, with the toolbar and control bar.</source>
-        <translation type="unfinished"></translation>
+        <translation>La &lt;b&gt;IGU bàsica&lt;/b&gt; proporciona la interfície tradicional, amb la barra d&apos;eines i la barra de control.</translation>
     </message>
     <message>
         <location filename="../prefinterface.cpp" line="778"/>
         <source>The &lt;b&gt;Mini GUI&lt;/b&gt; provides a more simple interface, without toolbar and a control bar with few buttons.</source>
-        <translation type="unfinished"></translation>
+        <translation>La &lt;b&gt;IGU reduïda&lt;/b&gt; proporciona una interfície més senzilla, sense barra d&apos;eines i amb una barra de control amb pocs botons.</translation>
     </message>
     <message>
         <location filename="../prefinterface.cpp" line="786"/>
         <source>The &lt;b&gt;Skinnable GUI&lt;/b&gt; provides an interface where several skins are available.</source>
-        <translation type="unfinished"></translation>
+        <translation>La &lt;b&gt;IGU amb temes&lt;/b&gt; proporciona una interfície amb diversos temes disponibles.</translation>
     </message>
     <message>
         <location filename="../prefinterface.cpp" line="782"/>
         <source>The &lt;b&gt;Mpc GUI&lt;/b&gt; looks like the interface in Media Player Classic.</source>
-        <translation type="unfinished"></translation>
+        <translation>La &lt;b&gt;IGU de MPC&lt;/b&gt; s&apos;assembla a la interfície del Media Player Classic.</translation>
     </message>
     <message>
         <location filename="../prefinterface.cpp" line="893"/>
@@ -8005,12 +8008,12 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefinterface.cpp" line="254"/>
         <source>Skinnable GUI</source>
-        <translation type="unfinished"></translation>
+        <translation>IGU amb temes</translation>
     </message>
     <message>
         <location filename="../prefinterface.cpp" line="267"/>
         <source>Scale fact&amp;or:</source>
-        <translation>Fact&amp;or de canvi d&apos;escala:</translation>
+        <translation>Factor de canvi d&apos;&amp;escala:</translation>
     </message>
     <message>
         <location filename="../prefinterface.cpp" line="270"/>
@@ -8025,7 +8028,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefinterface.cpp" line="758"/>
         <source>If after an autoresize the main window gets outside of the screen this option will center the window to prevent it.</source>
-        <translation type="unfinished"></translation>
+        <translation>Si després d&apos;un canvi de mida automàtic la finestra principal queda fora de la pantalla, aquesta opció centrarà la finestra per evitar-ho.</translation>
     </message>
     <message>
         <location filename="../prefinterface.cpp" line="761"/>
@@ -8035,12 +8038,12 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefinterface.cpp" line="762"/>
         <source>When this option is enabled, the main window will be centered on the desktop.</source>
-        <translation type="unfinished"></translation>
+        <translation>Quan aquesta opció està habilitada, la finestra principal se centrarà a l&apos;escriptori.</translation>
     </message>
     <message>
         <location filename="../prefinterface.cpp" line="792"/>
         <source>Select the icon set you prefer for the application.</source>
-        <translation>Seleccioneu la icona que voleu per l&apos;aplicació.</translation>
+        <translation>Seleccioneu el conjunt d&apos;icones que preferiu per a l&apos;aplicació.</translation>
     </message>
     <message>
         <location filename="../prefinterface.cpp" line="795"/>
@@ -8050,7 +8053,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefinterface.cpp" line="796"/>
         <source>Select the skin you prefer for the application. Only available with the skinnable GUI.</source>
-        <translation type="unfinished"></translation>
+        <translation>Seleccioneu el tema que preferiu per a l&apos;aplicació. Només disponible amb la IGU amb temes.</translation>
     </message>
     <message>
         <location filename="../prefinterface.cpp" line="799"/>
@@ -8060,7 +8063,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefinterface.cpp" line="800"/>
         <source>Select the style you prefer for the application.</source>
-        <translation>Seleccioneu l&apos;estil que preferiu per l&apos;aplicació.</translation>
+        <translation>Seleccioneu l&apos;estil que preferiu per a l&apos;aplicació.</translation>
     </message>
     <message>
         <location filename="../prefinterface.cpp" line="803"/>
@@ -8080,7 +8083,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefinterface.cpp" line="807"/>
         <source>When this option is enabled, SMPlayer will try to use the system native file dialog. Otherwise it will use the internal one.</source>
-        <translation type="unfinished"></translation>
+        <translation>Quan aquesta opció està habilitada, SMPlayer intentarà utilitzar el diàleg natiu de fitxers del sistema. En cas contrari, utilitzarà l&apos;intern.</translation>
     </message>
     <message>
         <location filename="../prefinterface.cpp" line="809"/>
@@ -8097,7 +8100,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
         <location filename="../prefinterface.cpp" line="816"/>
         <location filename="../prefinterface.cpp" line="820"/>
         <source>Select the time that should be go forward or backward when you choose the %1 action.</source>
-        <translation>Seleccioneu el temps que s&apos;ha d&apos;anar cap endavant o enrere quan seleccioneu l&apos;acció %1.</translation>
+        <translation>Seleccioneu el temps que cal anar endavant o enrere quan trieu l&apos;acció %1.</translation>
     </message>
     <message>
         <location filename="../prefinterface.cpp" line="813"/>
@@ -8132,7 +8135,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefinterface.cpp" line="824"/>
         <source>Select the time that should be go forward or backward when you move the mouse wheel.</source>
-        <translation>Seleccioneu el temps que s&apos;ha d&apos;anar cap endavant o enrere quan moveu la roda del ratolí.</translation>
+        <translation>Seleccioneu el temps que cal anar endavant o enrere quan moveu la roda del ratolí.</translation>
     </message>
     <message>
         <location filename="../prefinterface.cpp" line="827"/>
@@ -8147,17 +8150,17 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefinterface.cpp" line="840"/>
         <source>Note: this option only works when using mpv as multimedia engine.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nota: aquesta opció només funciona quan s&apos;utilitza mpv com a motor multimèdia.</translation>
     </message>
     <message>
         <location filename="../prefinterface.cpp" line="842"/>
         <source>Show thumbnail preview on hover</source>
-        <translation type="unfinished"></translation>
+        <translation>Mostra una miniatura en passar-hi per sobre</translation>
     </message>
     <message>
         <location filename="../prefinterface.cpp" line="843"/>
         <source>Shows a thumbnail of the video when hovering the mouse over the seek bar. Only available for local files, not for streams.</source>
-        <translation type="unfinished"></translation>
+        <translation>Mostra una miniatura del vídeo quan el ratolí passa per sobre de la barra de cerca. Només disponible per a fitxers locals, no per a transmissions.</translation>
     </message>
     <message>
         <location filename="../prefinterface.cpp" line="847"/>
@@ -8187,17 +8190,17 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefinterface.cpp" line="887"/>
         <source>&lt;b&gt;Warning:&lt;/b&gt; the floating control has not been designed for compact mode and it might not work properly.</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;Advertència:&lt;/b&gt; el control flotant no s&apos;ha dissenyat per al mode compacte i podria no funcionar correctament.</translation>
     </message>
     <message>
         <location filename="../prefinterface.cpp" line="890"/>
         <source>Time to hide the control</source>
-        <translation>Temps a ocultar el control</translation>
+        <translation>Temps per ocultar el control</translation>
     </message>
     <message>
         <location filename="../prefinterface.cpp" line="891"/>
         <source>Sets the time (in milliseconds) to hide the control after the mouse went away from the control.</source>
-        <translation type="unfinished"></translation>
+        <translation>Estableix el temps (en mil·lisegons) per ocultar el control després que el ratolí se n&apos;hagi allunyat.</translation>
     </message>
     <message>
         <location filename="../prefinterface.cpp" line="900"/>
@@ -8207,7 +8210,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefinterface.cpp" line="901"/>
         <source>Select the maximum number of items that the &lt;b&gt;Open-&gt;URL&lt;/b&gt; dialog will remember. Set it to 0 if you don&apos;t want any URL to be stored.</source>
-        <translation type="unfinished"></translation>
+        <translation>Seleccioneu el nombre màxim d&apos;elements que recordarà el diàleg &lt;b&gt;Obre-&gt;URL&lt;/b&gt;. Establiu-lo a 0 si no voleu que s&apos;emmagatzemi cap adreça URL.</translation>
     </message>
     <message>
         <location filename="../prefinterface.cpp" line="905"/>
@@ -8223,12 +8226,12 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
         <location filename="../prefinterface.ui" line="551"/>
         <location filename="../prefinterface.cpp" line="831"/>
         <source>Seeking method</source>
-        <translation type="unfinished"></translation>
+        <translation>Mètode de cerca</translation>
     </message>
     <message>
         <location filename="../prefinterface.cpp" line="832"/>
         <source>Sets the method to be used when seeking with the slider. Absolute seeking may be a little bit more accurate, while relative seeking may work better with files with a wrong length.</source>
-        <translation type="unfinished"></translation>
+        <translation>Estableix el mètode que s&apos;utilitzarà en cercar amb la barra de desplaçament. La cerca absoluta pot ser una mica més precisa, mentre que la cerca relativa pot funcionar millor amb fitxers amb una duració incorrecta.</translation>
     </message>
     <message>
         <location filename="../prefinterface.cpp" line="848"/>
@@ -8243,7 +8246,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefinterface.cpp" line="858"/>
         <source>Use only one running instance of SMPlayer</source>
-        <translation>Useu només una instància en execució de SMPlayer</translation>
+        <translation>Utilitza només una instància en execució de SMPlayer</translation>
     </message>
     <message>
         <location filename="../prefinterface.cpp" line="859"/>
@@ -8288,7 +8291,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefinterface.cpp" line="870"/>
         <source>Specifies the width of the control (as a percentage).</source>
-        <translation type="unfinished"></translation>
+        <translation>Especifica l&apos;amplada del control (en percentatge).</translation>
     </message>
     <message>
         <location filename="../prefinterface.cpp" line="872"/>
@@ -8313,7 +8316,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefinterface.ui" line="749"/>
         <source>&amp;Animated</source>
-        <translation>Amb &amp;animacions</translation>
+        <translation>Am&amp;b animacions</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="758"/>
@@ -8335,7 +8338,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefinterface.ui" line="833"/>
         <source>Display in &amp;compact mode too</source>
-        <translation>Visualitza-ho també al mode &amp;compacte</translation>
+        <translation>&amp;Visualitza-ho també al mode compacte</translation>
     </message>
     <message>
         <location filename="../prefinterface.cpp" line="251"/>
@@ -8350,27 +8353,27 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefinterface.cpp" line="769"/>
         <source>If this option is enabled the video window will be hidden when playing audio files.</source>
-        <translation type="unfinished"></translation>
+        <translation>Si aquesta opció està habilitada, la finestra del vídeo s&apos;ocultarà quan es reprodueixin fitxers d&apos;àudio.</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="157"/>
         <source>&amp;Hide video window when playing audio files</source>
-        <translation>&amp;Oculta la finestra del vídeo quan es reprodueixen els fitxers d&apos;àudio</translation>
+        <translation>Oculta la finestra del vídeo quan es reprodueixen els fit&amp;xers d&apos;àudio</translation>
     </message>
     <message>
         <location filename="../prefinterface.cpp" line="837"/>
         <source>Precise seeking</source>
-        <translation type="unfinished"></translation>
+        <translation>Cerca precisa</translation>
     </message>
     <message>
         <location filename="../prefinterface.cpp" line="838"/>
         <source>If this option is enabled, seeks are more accurate but they can be a little bit slower. May not work with some video formats.</source>
-        <translation type="unfinished"></translation>
+        <translation>Si aquesta opció està habilitada, les cerques són més precises, però poden ser una mica més lentes. Pot ser que no funcioni amb alguns formats de vídeo.</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="499"/>
         <source>&amp;Precise seeking</source>
-        <translation type="unfinished"></translation>
+        <translation>C&amp;erca precisa</translation>
     </message>
 </context>
 <context>
@@ -8398,27 +8401,27 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefnetwork.ui" line="126"/>
         <source>Playback &amp;quality:</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Qualitat de la reproducció:</translation>
     </message>
     <message>
         <location filename="../prefnetwork.ui" line="154"/>
         <source>Use a&amp;daptive streams (resolution up to 4K)</source>
-        <translation type="unfinished"></translation>
+        <translation>Utilitza &amp;fluxos adaptatius (resolució fins a 4K)</translation>
     </message>
     <message>
         <location filename="../prefnetwork.ui" line="188"/>
         <source>Use &amp;60 fps if available</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Utilitza 60 fps si està disponible</translation>
     </message>
     <message>
         <location filename="../prefnetwork.ui" line="209"/>
         <source>&amp;User agent:</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Agent d&apos;usuari:</translation>
     </message>
     <message>
         <location filename="../prefnetwork.ui" line="227"/>
         <source>YouTube support application</source>
-        <translation type="unfinished"></translation>
+        <translation>Aplicació de compatibilitat amb YouTube</translation>
     </message>
     <message>
         <location filename="../prefnetwork.ui" line="253"/>
@@ -8463,7 +8466,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefnetwork.ui" line="409"/>
         <source>&amp;Overwrite existing VTT files</source>
-        <translation>S&amp;obreescriu els fitxers VTT existents</translation>
+        <translation>Sobreescriu els &amp;fitxers VTT existents</translation>
     </message>
     <message>
         <location filename="../prefnetwork.ui" line="416"/>
@@ -8478,7 +8481,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefnetwork.ui" line="480"/>
         <source>&amp;Proxy</source>
-        <translation>&amp;Servidor intermediari</translation>
+        <translation>Servidor i&amp;ntermediari</translation>
     </message>
     <message>
         <location filename="../prefnetwork.ui" line="486"/>
@@ -8499,7 +8502,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefnetwork.ui" line="200"/>
         <source>Allow AV&amp;1 codec</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Permet el còdec AV1</translation>
     </message>
     <message>
         <location filename="../prefnetwork.ui" line="532"/>
@@ -8553,7 +8556,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
         <location filename="../prefnetwork.cpp" line="98"/>
         <location filename="../prefnetwork.cpp" line="336"/>
         <source>Internal YouTube support</source>
-        <translation type="unfinished"></translation>
+        <translation>Compatibilitat interna amb YouTube</translation>
     </message>
     <message>
         <location filename="../prefnetwork.cpp" line="111"/>
@@ -8580,22 +8583,22 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefnetwork.cpp" line="331"/>
         <source>support for video sites is turned off</source>
-        <translation type="unfinished"></translation>
+        <translation>la compatibilitat amb llocs de vídeos està desactivada</translation>
     </message>
     <message>
         <location filename="../prefnetwork.cpp" line="333"/>
         <source>it will try to use mpv with yt-dlp (or youtube-dl) only for the sites that require it</source>
-        <translation type="unfinished"></translation>
+        <translation>intentarà utilitzar mpv amb yt-dlp (o youtube-dl) només per als llocs que ho requereixin</translation>
     </message>
     <message>
         <location filename="../prefnetwork.cpp" line="336"/>
         <source>only the internal support for YouTube will be used</source>
-        <translation type="unfinished"></translation>
+        <translation>només s&apos;utilitzarà la compatibilitat interna amb YouTube</translation>
     </message>
     <message>
         <location filename="../prefnetwork.cpp" line="339"/>
         <source>uses mpv with yt-dlp (or youtube-dl) for all sites</source>
-        <translation type="unfinished"></translation>
+        <translation>utilitza mpv amb yt-dlp (o youtube-dl) per a tots els llocs</translation>
     </message>
     <message>
         <location filename="../prefnetwork.cpp" line="345"/>
@@ -8605,7 +8608,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefnetwork.cpp" line="346"/>
         <source>This option specifies the preferred quality for the video streams handled by yt-dlp or youtube-dl.</source>
-        <translation type="unfinished"></translation>
+        <translation>Aquesta opció especifica la qualitat preferida per als fluxos de vídeo gestionats per yt-dlp o youtube-dl.</translation>
     </message>
     <message>
         <location filename="../prefnetwork.cpp" line="348"/>
@@ -8621,17 +8624,17 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefnetwork.cpp" line="232"/>
         <source>yt-dlp (based on youtube-dl with improvements)</source>
-        <translation type="unfinished"></translation>
+        <translation>yt-dlp (basat en youtube-dl amb millores)</translation>
     </message>
     <message>
         <location filename="../prefnetwork.cpp" line="250"/>
         <source>Other</source>
-        <translation type="unfinished"></translation>
+        <translation>Un altre</translation>
     </message>
     <message>
         <location filename="../prefnetwork.cpp" line="349"/>
         <source>selects the best quality format available as a single file</source>
-        <translation type="unfinished"></translation>
+        <translation>selecciona el format de millor qualitat disponible en un sol fitxer</translation>
     </message>
     <message>
         <location filename="../prefnetwork.cpp" line="350"/>
@@ -8661,22 +8664,22 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefnetwork.cpp" line="364"/>
         <source>Use adaptive streams</source>
-        <translation type="unfinished"></translation>
+        <translation>Utilitza fluxos adaptatius</translation>
     </message>
     <message>
         <location filename="../prefnetwork.cpp" line="365"/>
         <source>This option enables adaptive streams which can provide videos up to 4K.</source>
-        <translation type="unfinished"></translation>
+        <translation>Aquesta opció habilita els fluxos adaptatius, que poden proporcionar vídeos de fins a 4K.</translation>
     </message>
     <message>
         <location filename="../prefnetwork.cpp" line="367"/>
         <source>Use 60 fps if available</source>
-        <translation type="unfinished"></translation>
+        <translation>Utilitza 60 fps si està disponible</translation>
     </message>
     <message>
         <location filename="../prefnetwork.cpp" line="368"/>
         <source>This option enables streams at 60 frames per second if available.</source>
-        <translation type="unfinished"></translation>
+        <translation>Aquesta opció habilita els fluxos de 60 fotogrames per segon si estan disponibles.</translation>
     </message>
     <message>
         <location filename="../prefnetwork.cpp" line="373"/>
@@ -8711,7 +8714,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefnetwork.cpp" line="396"/>
         <source>When the web server is running, any device in your network can access the files from this computer. If this option is on, any device can get a listing of the files in this computer. If this option is off, the list won&apos;t be available.</source>
-        <translation type="unfinished"></translation>
+        <translation>Quan el servidor web s&apos;està executant, qualsevol dispositiu de la vostra xarxa pot accedir als fitxers d&apos;aquest ordinador. Si aquesta opció està activada, qualsevol dispositiu pot obtenir un llistat dels fitxers d&apos;aquest ordinador. Si està desactivada, el llistat no estarà disponible.</translation>
     </message>
     <message>
         <location filename="../prefnetwork.cpp" line="402"/>
@@ -8721,7 +8724,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefnetwork.cpp" line="403"/>
         <source>When this option is enabled SMPlayer will convert automatically subtitle files in SRT format to VTT format. The VTT subtitle will have the same filename but extension .vtt</source>
-        <translation type="unfinished"></translation>
+        <translation>Quan aquesta opció està habilitada, SMPlayer convertirà automàticament els fitxers de subtítols en format SRT al format VTT. El subtítol VTT tindrà el mateix nom de fitxer, però amb l&apos;extensió .vtt</translation>
     </message>
     <message>
         <location filename="../prefnetwork.cpp" line="406"/>
@@ -8807,7 +8810,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefnetwork.cpp" line="432"/>
         <source>If the proxy requires authentication, this sets the username.</source>
-        <translation>Si el servidor intermediari requereix autenticació, aquest estableix el nom d&apos;usuari.</translation>
+        <translation>Si el servidor intermediari requereix autenticació, això estableix el nom d&apos;usuari.</translation>
     </message>
     <message>
         <location filename="../prefnetwork.cpp" line="434"/>
@@ -8841,7 +8844,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefperformance.ui" line="27"/>
         <source>&amp;Performance</source>
-        <translation>&amp;Rendiment</translation>
+        <translation>Re&amp;ndiment</translation>
     </message>
     <message>
         <location filename="../prefperformance.ui" line="33"/>
@@ -8852,7 +8855,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefperformance.ui" line="77"/>
         <source>realtime</source>
-        <translation>realtime</translation>
+        <translation>temps real</translation>
     </message>
     <message>
         <location filename="../prefperformance.ui" line="82"/>
@@ -8877,7 +8880,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefperformance.ui" line="102"/>
         <source>idle</source>
-        <translation>idle</translation>
+        <translation>inactiu</translation>
     </message>
     <message>
         <location filename="../prefperformance.ui" line="145"/>
@@ -8942,7 +8945,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefperformance.ui" line="138"/>
         <source>Allow &amp;hard frame drop (can lead to image distortion)</source>
-        <translation>Permet refusar &amp;força fotogrames (pot portar a la distorsió de la imatge)</translation>
+        <translation>Permet refusar força fotogrames (pot portar a la distorsió de la &amp;imatge)</translation>
     </message>
     <message>
         <location filename="../prefperformance.ui" line="290"/>
@@ -8952,7 +8955,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefperformance.ui" line="318"/>
         <source>Fast &amp;seek to chapters in dvds</source>
-        <translation>&amp;Cerca ràpida pels capítols en dvds</translation>
+        <translation>Cerca ràpida pels capítols &amp;en dvds</translation>
     </message>
     <message>
         <location filename="../prefperformance.cpp" line="383"/>
@@ -9032,7 +9035,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefperformance.ui" line="45"/>
         <source>Select the priority for the player process.</source>
-        <translation type="unfinished"></translation>
+        <translation>Seleccioneu la prioritat del procés del reproductor.</translation>
     </message>
     <message>
         <location filename="../prefperformance.ui" line="411"/>
@@ -9072,7 +9075,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefperformance.cpp" line="37"/>
         <source>Auto (safe)</source>
-        <translation type="unfinished"></translation>
+        <translation>Automàtic (segur)</translation>
     </message>
     <message>
         <location filename="../prefperformance.cpp" line="38"/>
@@ -9083,7 +9086,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefperformance.cpp" line="324"/>
         <source>Set process priority for %1 according to the predefined priorities available under Windows.&lt;br&gt;&lt;b&gt;Warning:&lt;/b&gt; Using realtime priority can cause system lockup.</source>
-        <translation type="unfinished"></translation>
+        <translation>Estableix la prioritat del procés %1 segons les prioritats predefinides disponibles al Windows.&lt;br&gt;&lt;b&gt;Advertència:&lt;/b&gt; utilitzar la prioritat de temps real pot bloquejar el sistema.</translation>
     </message>
     <message>
         <location filename="../prefperformance.cpp" line="340"/>
@@ -9103,12 +9106,12 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefperformance.cpp" line="345"/>
         <source>None: only software decoding will be used.</source>
-        <translation>Sense: Únicament s&apos;utilitzarà la descodificació de maquinari.</translation>
+        <translation>Cap: només s&apos;utilitzarà la descodificació per programari.</translation>
     </message>
     <message>
         <location filename="../prefperformance.cpp" line="346"/>
         <source>Auto: it tries to automatically enable hardware decoding using the first available method.</source>
-        <translation type="unfinished"></translation>
+        <translation>Automàtic: intenta habilitar automàticament la descodificació per maquinari amb el primer mètode disponible.</translation>
     </message>
     <message>
         <location filename="../prefperformance.cpp" line="348"/>
@@ -9123,7 +9126,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefperformance.cpp" line="350"/>
         <source>vaapi-copy: it copies video back into system RAM. For Intel GPUs only.</source>
-        <translation>vaapi-copy: copia el vídeo de nou a la RAM del sistema.  Només per a les GPU d&apos;Intel.</translation>
+        <translation>vaapi-copy: copia el vídeo de nou a la RAM del sistema. Només per a les GPU d&apos;Intel.</translation>
     </message>
     <message>
         <location filename="../prefperformance.cpp" line="353"/>
@@ -9153,7 +9156,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefperformance.cpp" line="373"/>
         <source>&lt;b&gt;Skip only on HD videos&lt;/b&gt;: the loop filter will be skipped only on videos which height is %1 or greater.</source>
-        <translation>&lt;b&gt;Omet només en vídeos d&apos;alta definició&lt;/b&gt;: el filtre de repetició s&apos;ometrà només en vídeos amb una alçada %1 o superior.</translation>
+        <translation>&lt;b&gt;Omet només en vídeos d&apos;alta definició&lt;/b&gt;: el filtre de repetició s&apos;ometrà només en vídeos amb una alçada de %1 o superior.</translation>
     </message>
     <message>
         <location filename="../prefperformance.cpp" line="378"/>
@@ -9163,7 +9166,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefperformance.cpp" line="380"/>
         <source>Requires a %1 build with CoreAVC support.</source>
-        <translation>Requereix una construcció de %1 compatible amb CoreAVC.</translation>
+        <translation>Requereix una versió de %1 compilada amb CoreAVC.</translation>
     </message>
     <message>
         <location filename="../prefperformance.cpp" line="399"/>
@@ -9173,7 +9176,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefperformance.cpp" line="402"/>
         <source>Usually this option will enable the cache when it&apos;s necessary.</source>
-        <translation type="unfinished"></translation>
+        <translation>Normalment aquesta opció habilitarà la memòria cau quan sigui necessari.</translation>
     </message>
     <message>
         <location filename="../prefperformance.cpp" line="417"/>
@@ -9183,7 +9186,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefperformance.cpp" line="418"/>
         <source>This option specifies how much memory (in kBytes) to use when precaching an audio CD.</source>
-        <translation type="unfinished"></translation>
+        <translation>Aquesta opció especifica quina quantitat de memòria (en KBytes) s&apos;utilitza quan es precarrega un CD d&apos;àudio.</translation>
     </message>
     <message>
         <location filename="../prefperformance.ui" line="485"/>
@@ -9198,7 +9201,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefperformance.cpp" line="422"/>
         <source>This option specifies how much memory (in kBytes) to use when precaching a VCD.</source>
-        <translation type="unfinished"></translation>
+        <translation>Aquesta opció especifica quina quantitat de memòria (en KBytes) s&apos;utilitza quan es precarrega un VCD.</translation>
     </message>
     <message>
         <location filename="../prefperformance.ui" line="522"/>
@@ -9246,7 +9249,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefplaylist.cpp" line="208"/>
         <source>If this option is enabled, every time a file is opened, SMPlayer will first clear the playlist and then add the file to it. In case of DVDs, CDs and VCDs, all titles in the disc will be added to the playlist.</source>
-        <translation type="unfinished"></translation>
+        <translation>Si aquesta opció està habilitada, cada vegada que s&apos;obri un fitxer, SMPlayer primer netejarà la llista de reproducció i després hi afegirà el fitxer. En el cas dels DVD, CD i VCD, s&apos;afegiran tots els títols del disc a la llista de reproducció.</translation>
     </message>
     <message>
         <location filename="../prefplaylist.cpp" line="51"/>
@@ -9311,22 +9314,22 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefplaylist.cpp" line="234"/>
         <source>Display title name instead of filename</source>
-        <translation type="unfinished"></translation>
+        <translation>Mostra el títol en lloc del nom de fitxer</translation>
     </message>
     <message>
         <location filename="../prefplaylist.cpp" line="235"/>
         <source>The playlist will display the title (if any) instead of the filename.</source>
-        <translation type="unfinished"></translation>
+        <translation>La llista de reproducció mostrarà el títol (si n&apos;hi ha) en lloc del nom de fitxer.</translation>
     </message>
     <message>
         <location filename="../prefplaylist.cpp" line="237"/>
         <source>The playlist window is dockable</source>
-        <translation type="unfinished"></translation>
+        <translation>La finestra de la llista de reproducció es pot acoblar</translation>
     </message>
     <message>
         <location filename="../prefplaylist.cpp" line="238"/>
         <source>If this option is checked, the playlist window can be docked inside the main window. Otherwise the playlist would be a regular window.</source>
-        <translation type="unfinished"></translation>
+        <translation>Si marqueu aquesta opció, la finestra de la llista de reproducció es pot acoblar dins de la finestra principal. En cas contrari, la llista de reproducció serà una finestra normal.</translation>
     </message>
     <message>
         <location filename="../prefplaylist.cpp" line="241"/>
@@ -9361,12 +9364,12 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefplaylist.cpp" line="250"/>
         <source>If this option is checked, a copy of the playlist will be saved in the configuration file when SMPlayer is closed, and it will reloaded automatically when SMPlayer is run again.</source>
-        <translation type="unfinished"></translation>
+        <translation>Si marqueu aquesta opció, es desarà una còpia de la llista de reproducció al fitxer de configuració quan es tanqui SMPlayer, i es tornarà a carregar automàticament quan SMPlayer s&apos;executi de nou.</translation>
     </message>
     <message>
         <location filename="../prefplaylist.cpp" line="255"/>
         <source>Enable the option to delete files from disk</source>
-        <translation>Habiliteu aquesta opció per suprimir els fitxers del disc</translation>
+        <translation>Habilita l&apos;opció de suprimir fitxers del disc</translation>
     </message>
     <message>
         <location filename="../prefplaylist.cpp" line="256"/>
@@ -9396,7 +9399,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefplaylist.cpp" line="219"/>
         <source>&lt;b&gt;Consecutive files&lt;/b&gt;: consecutive files (like video_1.avi, video_2.avi) will be added</source>
-        <translation>&lt;b&gt;Fitxers consecutius&lt;/b&gt;: s&apos;afegiran els fitxes consecutius (com ara vídeo_1.avi i vídeo_2.avi)</translation>
+        <translation>&lt;b&gt;Fitxers consecutius&lt;/b&gt;: s&apos;afegiran els fitxers consecutius (com ara vídeo_1.avi i vídeo_2.avi)</translation>
     </message>
     <message>
         <location filename="../prefplaylist.cpp" line="192"/>
@@ -9436,17 +9439,17 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefplaylist.cpp" line="223"/>
         <source>Check this option if you want that adding a directory will also add the files in subdirectories recursively. Otherwise only the files in the selected directory will be added.</source>
-        <translation type="unfinished"></translation>
+        <translation>Marqueu aquesta opció si voleu que, en afegir un directori, també s&apos;afegeixin de forma recursiva els fitxers dels subdirectoris. En cas contrari, només s&apos;afegiran els fitxers del directori seleccionat.</translation>
     </message>
     <message>
         <location filename="../prefplaylist.cpp" line="228"/>
         <source>Check this option to inquire the files to be added to the playlist for some info. That allows to show the title name (if available) and length of the files. Otherwise this info won&apos;t be available until the file is actually played. Beware: this option can be slow, specially if you add many files.</source>
-        <translation type="unfinished"></translation>
+        <translation>Marqueu aquesta opció per obtenir informació dels fitxers que s&apos;afegeixin a la llista de reproducció. Això permet mostrar el títol (si està disponible) i la duració dels fitxers. En cas contrari, aquesta informació no estarà disponible fins que el fitxer es reprodueixi. Compte: aquesta opció pot ser lenta, especialment si afegiu molts fitxers.</translation>
     </message>
     <message>
         <location filename="../prefplaylist.ui" line="101"/>
         <source>Add files from &amp;folder:</source>
-        <translation>Afegeix els fitxers de la &amp;carpeta:</translation>
+        <translation>Afegeix els fitxers &amp;de la carpeta:</translation>
     </message>
     <message>
         <location filename="../prefplaylist.ui" line="36"/>
@@ -9481,7 +9484,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefplaylist.ui" line="73"/>
         <source>&amp;Add files to the playlist automatically</source>
-        <translation>&amp;Afegeix automàticament els fitxers a la llista de reproducció</translation>
+        <translation>Afegeix automàticament &amp;els fitxers a la llista de reproducció</translation>
     </message>
     <message>
         <location filename="../prefplaylist.ui" line="133"/>
@@ -9496,12 +9499,12 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefplaylist.ui" line="157"/>
         <source>Display title name instead of &amp;filename</source>
-        <translation type="unfinished"></translation>
+        <translation>Mostra el &amp;títol en lloc del nom de fitxer</translation>
     </message>
     <message>
         <location filename="../prefplaylist.ui" line="164"/>
         <source>The playlist window is &amp;dockable</source>
-        <translation type="unfinished"></translation>
+        <translation>La &amp;finestra de la llista de reproducció es pot acoblar</translation>
     </message>
     <message>
         <location filename="../prefplaylist.ui" line="185"/>
@@ -9526,7 +9529,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefplaylist.ui" line="212"/>
         <source>Enable the option to delete files from &amp;disk</source>
-        <translation>Habiliteu aquesta opció per suprimir els fitxers del &amp;disc</translation>
+        <translation>Habilita l&apos;opció de suprimir fitxers del &amp;disc</translation>
     </message>
 </context>
 <context>
@@ -9556,7 +9559,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefsubtitles.ui" line="230"/>
         <source>Use the &amp;ASS library</source>
-        <translation>Utilitza la biblioteca &amp;ASS</translation>
+        <translation>Utilitza la &amp;biblioteca ASS</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.ui" line="244"/>
@@ -9628,7 +9631,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefsubtitles.cpp" line="484"/>
         <source>Select the color for the text of the subtitles.</source>
-        <translation>Selecciona el color pel text i els subtítols.</translation>
+        <translation>Seleccioneu el color del text dels subtítols.</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.cpp" line="486"/>
@@ -9648,7 +9651,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefsubtitles.cpp" line="408"/>
         <source>If there are one or more subtitle tracks available, one of them will be automatically selected, usually the first one, although if one of them matches the user&apos;s preferred language that one will be used instead.</source>
-        <translation>Si hi ha un o més pistes de subtítols disponibles, una d&apos;elles se seleccionarà automàticament, normalment la primera, tot i que si una d&apos;elles coincideix amb la preferida de l&apos;usuari, se seleccionarà aquesta última.</translation>
+        <translation>Si hi ha una o més pistes de subtítols disponibles, una d&apos;elles se seleccionarà automàticament, normalment la primera, tot i que si una d&apos;elles coincideix amb l&apos;idioma preferit de l&apos;usuari, se seleccionarà aquesta última.</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.cpp" line="414"/>
@@ -9778,7 +9781,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefsubtitles.cpp" line="502"/>
         <source>Specifies the horizontal alignment. Possible values are left, centered and right.</source>
-        <translation>Especifica l&apos;alineament horitzontal. Els valors possibles són esquerre, centre i dret.</translation>
+        <translation>Especifica l&apos;alineació horitzontal. Els valors possibles són esquerra, centre i dreta.</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.cpp" line="505"/>
@@ -9798,7 +9801,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefsubtitles.cpp" line="510"/>
         <source>Specifies the border style. Possible values: outline and opaque box.</source>
-        <translation type="unfinished"></translation>
+        <translation>Especifica l&apos;estil de la vora. Els valors possibles són: contorn i quadre opac.</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.cpp" line="517"/>
@@ -9833,12 +9836,12 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefsubtitles.ui" line="456"/>
         <source>&amp;Text:</source>
-        <translation>&amp;Text:</translation>
+        <translation>Te&amp;xt:</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.ui" line="482"/>
         <source>&amp;Border:</source>
-        <translation>&amp;Vora:</translation>
+        <translation>Vor&amp;a:</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.ui" line="534"/>
@@ -9848,7 +9851,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefsubtitles.ui" line="543"/>
         <source>L&amp;eft:</source>
-        <translation>&amp;Esquerre:</translation>
+        <translation>Es&amp;querre:</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.ui" line="563"/>
@@ -9858,7 +9861,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefsubtitles.ui" line="583"/>
         <source>Verti&amp;cal:</source>
-        <translation>Verti&amp;cal:</translation>
+        <translation>V&amp;ertical:</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.ui" line="619"/>
@@ -9878,7 +9881,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefsubtitles.ui" line="665"/>
         <source>Border st&amp;yle:</source>
-        <translation>Est&amp;il de la vora:</translation>
+        <translation>Estil &amp;de la vora:</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.ui" line="694"/>
@@ -9888,33 +9891,33 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefsubtitles.ui" line="730"/>
         <source>&amp;Outline:</source>
-        <translation>C&amp;ontorn:</translation>
+        <translation>Con&amp;torn:</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.ui" line="750"/>
         <source>Shado&amp;w:</source>
-        <translation>O&amp;bra:</translation>
+        <translation>Om&amp;bra:</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.ui" line="790"/>
         <source>A&amp;pply style to ASS files too</source>
-        <translation>A&amp;plica també l&apos;estil als fitxers ASS</translation>
+        <translation>Aplica també l&apos;estil als &amp;fitxers ASS</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.ui" line="839"/>
         <source>Use custo&amp;m style</source>
-        <translation>Utilitza l&apos;estil perso&amp;nalitzat</translation>
+        <translation>&amp;Utilitza l&apos;estil personalitzat</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.cpp" line="468"/>
         <source>The following options allows you to define the style to be used for non-styled subtitles (srt, sub...).</source>
-        <translation type="unfinished"></translation>
+        <translation>Les opcions següents permeten definir l&apos;estil que s&apos;utilitzarà per als subtítols sense estil (srt, sub...).</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.cpp" line="108"/>
         <source>Left</source>
         <comment>horizontal alignment</comment>
-        <translation>Esquerre</translation>
+        <translation>Esquerra</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.cpp" line="109"/>
@@ -9926,7 +9929,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
         <location filename="../prefsubtitles.cpp" line="110"/>
         <source>Right</source>
         <comment>horizontal alignment</comment>
-        <translation>Dret</translation>
+        <translation>Dreta</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.cpp" line="115"/>
@@ -9961,27 +9964,27 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefsubtitles.cpp" line="418"/>
         <source>When this option is on, the encoding of the subtitles will be tried to be autodetected for the given language. It will fall back to the default encoding if the autodetection fails. This option requires a %1 with ENCA support.</source>
-        <translation type="unfinished"></translation>
+        <translation>Quan aquesta opció està activada, s&apos;intentarà detectar automàticament la codificació dels subtítols per a l&apos;idioma indicat. Si la detecció falla, s&apos;utilitzarà la codificació predeterminada. Aquesta opció requereix un %1 compatible amb ENCA.</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.cpp" line="438"/>
         <source>You should normally not disable this option. Do it only if your %1 is compiled without freetype support. &lt;b&gt;Disabling this option could make subtitles not to work at all!&lt;/b&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>Normalment no hauríeu d&apos;inhabilitar aquesta opció. Feu-ho només si el vostre %1 s&apos;ha compilat sense compatibilitat amb freetype. &lt;b&gt;Si inhabiliteu aquesta opció, els subtítols podrien no funcionar en absolut!&lt;/b&gt;</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.cpp" line="514"/>
         <source>If border style is set to &lt;i&gt;outline&lt;/i&gt;, this option specifies the width of the outline around the text in pixels.</source>
-        <translation type="unfinished"></translation>
+        <translation>Si l&apos;estil de la vora és &lt;i&gt;contorn&lt;/i&gt;, aquesta opció especifica l&apos;amplada en píxels del contorn al voltant del text.</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.cpp" line="518"/>
         <source>If border style is set to &lt;i&gt;outline&lt;/i&gt;, this option specifies the depth of the drop shadow behind the text in pixels.</source>
-        <translation type="unfinished"></translation>
+        <translation>Si l&apos;estil de la vora és &lt;i&gt;contorn&lt;/i&gt;, aquesta opció especifica la profunditat en píxels de l&apos;ombra projectada darrere del text.</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.cpp" line="454"/>
         <source>This option does NOT change the size of the subtitles in the current video. To do so, use the options &lt;i&gt;Size+&lt;/i&gt; and &lt;i&gt;Size-&lt;/i&gt; in the subtitles menu.</source>
-        <translation type="unfinished"></translation>
+        <translation>Aquesta opció NO canvia la mida dels subtítols del vídeo actual. Per fer-ho, utilitzeu les opcions &lt;i&gt;+ mida&lt;/i&gt; i &lt;i&gt;- mida&lt;/i&gt; del menú de subtítols.</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.cpp" line="458"/>
@@ -9996,12 +9999,12 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefsubtitles.cpp" line="463"/>
         <source>Line spacing</source>
-        <translation type="unfinished"></translation>
+        <translation>Interlineat</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.cpp" line="464"/>
         <source>This specifies the spacing that will be used to separate multiple lines. It can have negative values.</source>
-        <translation type="unfinished"></translation>
+        <translation>Especifica l&apos;espai que s&apos;utilitzarà per separar diverses línies. Pot tenir valors negatius.</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.ui" line="271"/>
@@ -10011,12 +10014,12 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefsubtitles.ui" line="298"/>
         <source>Defa&amp;ult scale:</source>
-        <translation>Can&amp;vi d&apos;escala predeterminat:</translation>
+        <translation>Canvi d&apos;escala &amp;predeterminat:</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.ui" line="337"/>
         <source>&amp;Line spacing:</source>
-        <translation>Inter&amp;lineat:</translation>
+        <translation>I&amp;nterlineat:</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.cpp" line="437"/>
@@ -10031,7 +10034,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefsubtitles.cpp" line="430"/>
         <source>If this option is checked, the subtitles will appear in the screenshots. &lt;b&gt;Note:&lt;/b&gt; it may cause some troubles sometimes.</source>
-        <translation type="unfinished"></translation>
+        <translation>Si marqueu aquesta opció, els subtítols apareixeran a les captures de pantalla. &lt;b&gt;Nota:&lt;/b&gt; de vegades pot causar problemes.</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.cpp" line="351"/>
@@ -10046,7 +10049,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefsubtitles.cpp" line="353"/>
         <source>Clear the edit line to disable the customized style.</source>
-        <translation type="unfinished"></translation>
+        <translation>Netegeu la línia d&apos;edició per inhabilitar l&apos;estil personalitzat.</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.cpp" line="467"/>
@@ -10071,12 +10074,12 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefsubtitles.ui" line="813"/>
         <source>Custo&amp;mize...</source>
-        <translation>Perso&amp;nalitza...</translation>
+        <translation>Personalit&amp;za...</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.cpp" line="522"/>
         <source>If this option is checked, the style defined above will be applied to ass subtitles too.</source>
-        <translation type="unfinished"></translation>
+        <translation>Si marqueu aquesta opció, l&apos;estil definit més amunt també s&apos;aplicarà als subtítols ass.</translation>
     </message>
 </context>
 <context>
@@ -10104,7 +10107,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../preftv.cpp" line="56"/>
         <source>Yadif (double framerate)</source>
-        <translation type="unfinished">Yadif (doble taxa de refresc de fotogrames)</translation>
+        <translation>Yadif (doble taxa de refresc de fotogrames)</translation>
     </message>
     <message>
         <location filename="../preftv.cpp" line="57"/>
@@ -10129,7 +10132,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../preftv.cpp" line="109"/>
         <source>Rescan ~/.mplayer/channels.conf on startup</source>
-        <translation type="unfinished"></translation>
+        <translation>Torna a explorar ~/.mplayer/channels.conf a l&apos;inici</translation>
     </message>
     <message>
         <location filename="../preftv.ui" line="32"/>
@@ -10149,7 +10152,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../preftv.ui" line="90"/>
         <source>&amp;Check for new channels on startup</source>
-        <translation>&amp;Comprova si hi ha canals nous a l&apos;inici</translation>
+        <translation>Comprova si hi ha canals nous a l&apos;&amp;inici</translation>
     </message>
 </context>
 <context>
@@ -10157,7 +10160,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefupdates.ui" line="24"/>
         <source>U&amp;pdates</source>
-        <translation>A&amp;ctualitzacions</translation>
+        <translation>&amp;Actualitzacions</translation>
     </message>
     <message>
         <location filename="../prefupdates.ui" line="30"/>
@@ -10172,7 +10175,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefupdates.ui" line="104"/>
         <source>&amp;Open an informative page after an upgrade</source>
-        <translation>&amp;Obre una pàgina informativa després d&apos;una actualització de versió</translation>
+        <translation>Obre una pàgina &amp;informativa després d&apos;una actualització de versió</translation>
     </message>
     <message>
         <location filename="../prefupdates.cpp" line="46"/>
@@ -10279,7 +10282,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../clhelp.cpp" line="186"/>
         <source>if there&apos;s another instance running, the media will be added to that instance&apos;s playlist. If there&apos;s no other instance, this option will be ignored and the files will be opened in a new instance.</source>
-        <translation>si s&apos;està executant una altra instància, el suport s&apos;afegirà a la llista de reproducció de la instància en execució. Si no hi ha altres instàncies, aquesta opció no es considerarà i els fitxers s&apos;obriran en una nova instància.</translation>
+        <translation>si s&apos;està executant una altra instància, el mitjà s&apos;afegirà a la llista de reproducció de la instància en execució. Si no hi ha altres instàncies, aquesta opció no es considerarà i els fitxers s&apos;obriran en una nova instància.</translation>
     </message>
     <message>
         <location filename="../clhelp.cpp" line="153"/>
@@ -10304,7 +10307,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../clhelp.cpp" line="117"/>
         <source>opens the mini gui instead of the default one.</source>
-        <translation>obre l&apos;IGU reduïda en lloc de la predeterminada.</translation>
+        <translation>obre la IGU reduïda en lloc de la predeterminada.</translation>
     </message>
     <message>
         <location filename="../clhelp.cpp" line="114"/>
@@ -10335,17 +10338,17 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../clhelp.cpp" line="123"/>
         <source>opens the default gui.</source>
-        <translation>obre l&apos;IGU predeterminada.</translation>
+        <translation>obre la IGU predeterminada.</translation>
     </message>
     <message>
         <location filename="../clhelp.cpp" line="98"/>
         <source>subtitle_file</source>
-        <translation>fixer_subtítol</translation>
+        <translation>fitxer_subtítol</translation>
     </message>
     <message>
         <location filename="../clhelp.cpp" line="168"/>
         <source>specifies the subtitle file to be loaded for the first video.</source>
-        <translation type="unfinished"></translation>
+        <translation>especifica el fitxer de subtítols que s&apos;ha de carregar per al primer vídeo.</translation>
     </message>
     <message numerus="yes">
         <location filename="../helper.cpp" line="131"/>
@@ -10396,7 +10399,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../clhelp.cpp" line="120"/>
         <source>opens the mpc gui.</source>
-        <translation>obre l&apos;IGU de mpc.</translation>
+        <translation>obre la IGU de mpc.</translation>
     </message>
     <message>
         <location filename="../clhelp.cpp" line="99"/>
@@ -10411,12 +10414,12 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../clhelp.cpp" line="101"/>
         <source>time</source>
-        <translation type="unfinished"></translation>
+        <translation>temps</translation>
     </message>
     <message>
         <location filename="../clhelp.cpp" line="127"/>
         <source>opens the gui with support for skins.</source>
-        <translation type="unfinished"></translation>
+        <translation>obre la IGU compatible amb temes.</translation>
     </message>
     <message>
         <location filename="../clhelp.cpp" line="162"/>
@@ -10446,18 +10449,18 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../clhelp.cpp" line="180"/>
         <source>specifies the start time (in seconds) of the first file to be played. Also valid h:m:s and m:s</source>
-        <translation type="unfinished"></translation>
+        <translation>especifica l&apos;instant inicial (en segons) del primer fitxer que s&apos;ha de reproduir. També són vàlids h:m:s i m:s</translation>
     </message>
     <message>
         <location filename="../clhelp.cpp" line="192"/>
         <source>&apos;media&apos; is any kind of file that SMPlayer can open. It can be a local file, a DVD (e.g. dvd://1), an Internet stream (e.g. mms://....) or a local playlist in format m3u or pls.</source>
-        <translation type="unfinished"></translation>
+        <translation>&apos;media&apos; és qualsevol tipus de fitxer que SMPlayer pugui obrir. Pot ser un fitxer local, un DVD (p. ex. dvd://1), una transmissió d&apos;Internet (p. ex. mms://....) o una llista de reproducció local en format m3u o pls.</translation>
     </message>
     <message>
         <location filename="../sharedata.cpp" line="40"/>
         <source>SMPlayer is my favorite media player for my PC. Check it out!</source>
         <comment>This text is to be published on twitter and the translation should not be more than 99 characters long</comment>
-        <translation type="unfinished"></translation>
+        <translation>SMPlayer és el meu reproductor multimèdia preferit per al PC. Proveu-lo!</translation>
     </message>
     <message>
         <location filename="../version.cpp" line="44"/>
@@ -10490,7 +10493,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../sharedialog.cpp" line="47"/>
         <source>You can support SMPlayer by sending a donation or sharing it with your friends.</source>
-        <translation>Podeu donar suport a SMPlayer amb l&apos;enviament d&apos;un donatiu o compartint-ho amb els vostres amics.</translation>
+        <translation>Podeu donar suport a SMPlayer amb l&apos;enviament d&apos;un donatiu o compartint-lo amb els vostres amics.</translation>
     </message>
 </context>
 <context>
@@ -10518,7 +10521,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../sharewidget.cpp" line="118"/>
         <source>Donate / Share SMPlayer with your friends</source>
-        <translation>Feu un donatiu / compatiu SMPlayer amb els vostres amics</translation>
+        <translation>Feu un donatiu / compartiu SMPlayer amb els vostres amics</translation>
     </message>
 </context>
 <context>
@@ -10569,7 +10572,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../shutdowndialog.cpp" line="41"/>
         <source>Playback has finished. SMPlayer is about to exit.</source>
-        <translation type="unfinished"></translation>
+        <translation>La reproducció ha acabat. SMPlayer es tancarà.</translation>
     </message>
     <message>
         <location filename="../shutdowndialog.cpp" line="42"/>
@@ -10579,7 +10582,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../shutdowndialog.cpp" line="42"/>
         <source>Press &lt;b&gt;Cancel&lt;/b&gt; to abort shutdown.</source>
-        <translation type="unfinished"></translation>
+        <translation>Premeu &lt;b&gt;Cancel·la&lt;/b&gt; per avortar l&apos;apagada.</translation>
     </message>
 </context>
 <context>
@@ -10592,7 +10595,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../skingui/skingui.cpp" line="394"/>
         <source>Status&amp;bar</source>
-        <translation>&amp;Barra d&apos;estat</translation>
+        <translation>Barra d&apos;&amp;estat</translation>
     </message>
     <message>
         <location filename="../skingui/skingui.cpp" line="397"/>
@@ -10617,7 +10620,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../skingui/skingui.cpp" line="408"/>
         <source>&amp;Scroll title</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Desplaça el títol</translation>
     </message>
     <message>
         <location filename="../skingui/skingui.cpp" line="416"/>
@@ -10655,112 +10658,112 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../stereo3ddialog.cpp" line="26"/>
         <source>Side by side parallel (left eye left, right eye right)</source>
-        <translation type="unfinished"></translation>
+        <translation>Paral·lel costat per costat (ull esquerre a l&apos;esquerra, ull dret a la dreta)</translation>
     </message>
     <message>
         <location filename="../stereo3ddialog.cpp" line="27"/>
         <source>Side by side crosseye (right eye left, left eye right)</source>
-        <translation type="unfinished"></translation>
+        <translation>Encreuat costat per costat (ull dret a l&apos;esquerra, ull esquerre a la dreta)</translation>
     </message>
     <message>
         <location filename="../stereo3ddialog.cpp" line="28"/>
         <source>Side by side with half width resolution (left eye left, right eye right)</source>
-        <translation type="unfinished"></translation>
+        <translation>Costat per costat amb la meitat de la resolució horitzontal (ull esquerre a l&apos;esquerra, ull dret a la dreta)</translation>
     </message>
     <message>
         <location filename="../stereo3ddialog.cpp" line="29"/>
         <source>Side by side with half width resolution (right eye left, left eye right)</source>
-        <translation type="unfinished"></translation>
+        <translation>Costat per costat amb la meitat de la resolució horitzontal (ull dret a l&apos;esquerra, ull esquerre a la dreta)</translation>
     </message>
     <message>
         <location filename="../stereo3ddialog.cpp" line="31"/>
         <source>Above-below (left eye above, right eye below)</source>
-        <translation type="unfinished"></translation>
+        <translation>A dalt i a baix (ull esquerre a dalt, ull dret a baix)</translation>
     </message>
     <message>
         <location filename="../stereo3ddialog.cpp" line="32"/>
         <source>Above-below (right eye above, left eye below)</source>
-        <translation type="unfinished"></translation>
+        <translation>A dalt i a baix (ull dret a dalt, ull esquerre a baix)</translation>
     </message>
     <message>
         <location filename="../stereo3ddialog.cpp" line="33"/>
         <source>Above-below with half height resolution (left eye above, right eye below)</source>
-        <translation type="unfinished"></translation>
+        <translation>A dalt i a baix amb la meitat de la resolució vertical (ull esquerre a dalt, ull dret a baix)</translation>
     </message>
     <message>
         <location filename="../stereo3ddialog.cpp" line="34"/>
         <source>Above-below with half height resolution (right eye above, left eye below)</source>
-        <translation type="unfinished"></translation>
+        <translation>A dalt i a baix amb la meitat de la resolució vertical (ull dret a dalt, ull esquerre a baix)</translation>
     </message>
     <message>
         <location filename="../stereo3ddialog.cpp" line="41"/>
         <source>Anaglyph red/cyan gray</source>
-        <translation type="unfinished"></translation>
+        <translation>Anàglif vermell/cian gris</translation>
     </message>
     <message>
         <location filename="../stereo3ddialog.cpp" line="42"/>
         <source>Anaglyph red/cyan half colored</source>
-        <translation type="unfinished"></translation>
+        <translation>Anàglif vermell/cian semiacolorit</translation>
     </message>
     <message>
         <location filename="../stereo3ddialog.cpp" line="43"/>
         <source>Anaglyph red/cyan color</source>
-        <translation type="unfinished"></translation>
+        <translation>Anàglif vermell/cian en color</translation>
     </message>
     <message>
         <location filename="../stereo3ddialog.cpp" line="44"/>
         <source>Anaglyph red/cyan color optimized with the least-squares projection of Dubois</source>
-        <translation type="unfinished"></translation>
+        <translation>Anàglif vermell/cian en color optimitzat amb la projecció de mínims quadrats de Dubois</translation>
     </message>
     <message>
         <location filename="../stereo3ddialog.cpp" line="46"/>
         <source>Anaglyph green/magenta gray</source>
-        <translation type="unfinished"></translation>
+        <translation>Anàglif verd/magenta gris</translation>
     </message>
     <message>
         <location filename="../stereo3ddialog.cpp" line="47"/>
         <source>Anaglyph green/magenta half colored</source>
-        <translation type="unfinished"></translation>
+        <translation>Anàglif verd/magenta semiacolorit</translation>
     </message>
     <message>
         <location filename="../stereo3ddialog.cpp" line="48"/>
         <source>Anaglyph green/magenta colored</source>
-        <translation type="unfinished"></translation>
+        <translation>Anàglif verd/magenta en color</translation>
     </message>
     <message>
         <location filename="../stereo3ddialog.cpp" line="50"/>
         <source>Anaglyph yellow/blue gray</source>
-        <translation type="unfinished"></translation>
+        <translation>Anàglif groc/blau gris</translation>
     </message>
     <message>
         <location filename="../stereo3ddialog.cpp" line="51"/>
         <source>Anaglyph yellow/blue half colored</source>
-        <translation type="unfinished"></translation>
+        <translation>Anàglif groc/blau semiacolorit</translation>
     </message>
     <message>
         <location filename="../stereo3ddialog.cpp" line="52"/>
         <source>Anaglyph yellow/blue colored</source>
-        <translation type="unfinished"></translation>
+        <translation>Anàglif groc/blau en color</translation>
     </message>
     <message>
         <location filename="../stereo3ddialog.cpp" line="54"/>
         <source>Interleaved rows (left eye has top row, right eye starts on next row)</source>
-        <translation type="unfinished"></translation>
+        <translation>Files entrellaçades (l&apos;ull esquerre té la fila superior, l&apos;ull dret comença a la fila següent)</translation>
     </message>
     <message>
         <location filename="../stereo3ddialog.cpp" line="55"/>
         <source>Interleaved rows (right eye has top row, left eye starts on next row)</source>
-        <translation type="unfinished"></translation>
+        <translation>Files entrellaçades (l&apos;ull dret té la fila superior, l&apos;ull esquerre comença a la fila següent)</translation>
     </message>
     <message>
         <location filename="../stereo3ddialog.cpp" line="57"/>
         <source>Mono output (left eye only)</source>
-        <translation type="unfinished"></translation>
+        <translation>Sortida mono (només l&apos;ull esquerre)</translation>
     </message>
     <message>
         <location filename="../stereo3ddialog.cpp" line="58"/>
         <source>Mono output (right eye only)</source>
-        <translation type="unfinished"></translation>
+        <translation>Sortida mono (només l&apos;ull dret)</translation>
     </message>
     <message>
         <location filename="../stereo3ddialog.cpp" line="60"/>
@@ -10770,7 +10773,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../stereo3ddialog.cpp" line="61"/>
         <source>Auto</source>
-        <translation type="unfinished"></translation>
+        <translation>Automàtic</translation>
     </message>
 </context>
 <context>
@@ -10783,7 +10786,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../findsubtitles/subchooserdialog.ui" line="19"/>
         <source>This archive contains more than one subtitle file. Please choose the ones you want to extract.</source>
-        <translation type="unfinished"></translation>
+        <translation>Aquest arxiu conté més d&apos;un fitxer de subtítols. Trieu els que voleu extreure.</translation>
     </message>
     <message>
         <location filename="../findsubtitles/subchooserdialog.ui" line="68"/>
@@ -10793,7 +10796,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../findsubtitles/subchooserdialog.ui" line="75"/>
         <source>Select None</source>
-        <translation type="unfinished">No en seleccionis cap</translation>
+        <translation>No en seleccionis cap</translation>
     </message>
 </context>
 <context>
@@ -10819,7 +10822,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../timedialog.cpp" line="26"/>
         <source>SMPlayer - Seek</source>
-        <translation type="unfinished"></translation>
+        <translation>SMPlayer - Cerca</translation>
     </message>
 </context>
 <context>
@@ -10837,7 +10840,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../toolbareditor.ui" line="57"/>
         <source>&amp;Left</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Esquerre:</translation>
     </message>
     <message>
         <location filename="../toolbareditor.ui" line="67"/>
@@ -10872,12 +10875,12 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../toolbareditor.cpp" line="255"/>
         <source>Time slider</source>
-        <translation type="unfinished"></translation>
+        <translation>Barra de temps</translation>
     </message>
     <message>
         <location filename="../toolbareditor.cpp" line="257"/>
         <source>Volume slider</source>
-        <translation type="unfinished"></translation>
+        <translation>Control lliscant del volum</translation>
     </message>
     <message>
         <location filename="../toolbareditor.cpp" line="259"/>
@@ -10902,12 +10905,12 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../toolbareditor.cpp" line="267"/>
         <source>3 in 1 rewind</source>
-        <translation type="unfinished"></translation>
+        <translation>Rebobinat 3 en 1</translation>
     </message>
     <message>
         <location filename="../toolbareditor.cpp" line="269"/>
         <source>3 in 1 forward</source>
-        <translation type="unfinished"></translation>
+        <translation>Avanç 3 en 1</translation>
     </message>
     <message>
         <location filename="../toolbareditor.cpp" line="271"/>
@@ -10970,7 +10973,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../updatechecker.cpp" line="260"/>
         <source>Checking for updates</source>
-        <translation>Comprovació per a les actualitzacions</translation>
+        <translation>S&apos;estan cercant actualitzacions</translation>
     </message>
     <message>
         <location filename="../updatechecker.cpp" line="261"/>
@@ -11003,7 +11006,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../vdpauproperties.ui" line="20"/>
         <source>Select the vdpau codecs to use. Not all of them may work.</source>
-        <translation>Selecciona els còdecs vdpau a utilitzar. No tots ells poden funcionar.</translation>
+        <translation>Seleccioneu els còdecs vdpau a utilitzar. Pot ser que no tots funcionin.</translation>
     </message>
     <message>
         <location filename="../vdpauproperties.ui" line="79"/>
@@ -11021,7 +11024,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../videoequalizer.ui" line="22"/>
         <source>&amp;Contrast</source>
-        <translation>&amp;Contrast</translation>
+        <translation>Co&amp;ntrast</translation>
     </message>
     <message>
         <location filename="../videoequalizer.ui" line="76"/>
@@ -11159,7 +11162,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../videopreview/videopreview.cpp" line="416"/>
         <source>The mplayer process didn&apos;t run</source>
-        <translation>No funciona el procés mplayer</translation>
+        <translation>El procés mplayer no s&apos;ha executat</translation>
     </message>
     <message>
         <location filename="../videopreview/videopreview.cpp" line="530"/>
@@ -11184,12 +11187,12 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../videopreview/videopreview.cpp" line="574"/>
         <source>No filename</source>
-        <translation type="unfinished"></translation>
+        <translation>Sense nom de fitxer</translation>
     </message>
     <message>
         <location filename="../videopreview/videopreview.cpp" line="668"/>
         <source>The mplayer process didn&apos;t start while trying to get info about the video</source>
-        <translation>El procés mplayer no es va iniciar mentre s&apos;intentava obtenir la informació sobre el vídeo</translation>
+        <translation>El procés mplayer no s&apos;ha iniciat mentre s&apos;intentava obtenir la informació sobre el vídeo</translation>
     </message>
     <message>
         <location filename="../videopreview/videopreview.cpp" line="236"/>
@@ -11258,7 +11261,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../videopreview/videopreviewconfigdialog.ui" line="56"/>
         <source>&amp;Columns:</source>
-        <translation>&amp;Columnes:</translation>
+        <translation>Colum&amp;nes:</translation>
     </message>
     <message>
         <location filename="../videopreview/videopreviewconfigdialog.ui" line="92"/>
@@ -11359,7 +11362,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../videopreview/videopreviewconfigdialog.ui" line="291"/>
         <source>Remember folder used to &amp;save the preview</source>
-        <translation>Recorda la carpeta que s&apos;utilitza per de&amp;sar la vista prèvia</translation>
+        <translation>&amp;Recorda la carpeta utilitzada per desar la vista prèvia</translation>
     </message>
 </context>
 <context>
