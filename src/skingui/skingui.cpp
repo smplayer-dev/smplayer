@@ -161,9 +161,6 @@ void SkinGui::togglePlayAction(Core::State state) {
 
 void SkinGui::createMenus() {
 	menuBar()->setObjectName("menubar");
-	QFont font = menuBar()->font();
-	font.setPixelSize(11);
-	menuBar()->setFont(font);
 	/*menuBar()->setFixedHeight(21);*/
 
 	toolbar_menu = new QMenu(this);
