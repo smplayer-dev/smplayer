@@ -221,7 +221,7 @@ Do you want to overwrite?</source>
     <message>
         <location filename="../actionseditor.cpp" line="256"/>
         <source>&amp;Change shortcut...</source>
-        <translation>ショートカットの変更(&amp;C)...</translation>
+        <translation>ショートカットの変更(&amp;A)...</translation>
     </message>
 </context>
 <context>
@@ -608,7 +608,7 @@ Do you want to overwrite?</source>
     <message>
         <location filename="../basegui.cpp" line="2092"/>
         <source>S&amp;tay on top</source>
-        <translation>手前に表示(&amp;T)</translation>
+        <translation>手前に表示(&amp;Y)</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1852"/>
@@ -749,7 +749,7 @@ Do you want to overwrite?</source>
     <message>
         <location filename="../basegui.cpp" line="1907"/>
         <source>P&amp;references</source>
-        <translation>環境設定(&amp;R)</translation>
+        <translation>環境設定(&amp;C)</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1941"/>
@@ -919,7 +919,7 @@ The configuration dialog will be shown now, so you can do it.</source>
     <message>
         <location filename="../basegui.cpp" line="1824"/>
         <source>Move &amp;right</source>
-        <translation>右へ移動(&amp;R)</translation>
+        <translation>右へ移動(&amp;M)</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1825"/>
@@ -1061,7 +1061,7 @@ The configuration dialog will be shown now, so you can do it.</source>
     <message>
         <location filename="../basegui.cpp" line="1919"/>
         <source>T&amp;ablet mode</source>
-        <translation>タブレット モード(&amp;A)</translation>
+        <translation>タブレット モード(&amp;L)</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1922"/>
@@ -1293,7 +1293,7 @@ The configuration dialog will be shown now, so you can do it.</source>
     <message>
         <location filename="../basegui.cpp" line="2179"/>
         <source>Prim&amp;ary track</source>
-        <translation>プライマリ トラック(&amp;A)</translation>
+        <translation>プライマリ トラック(&amp;G)</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="2184"/>
@@ -1988,7 +1988,7 @@ The configuration dialog will be shown now, so you can do it.</source>
     <message>
         <location filename="../basegui.cpp" line="2048"/>
         <source>F&amp;avorites</source>
-        <translation>お気に入り(&amp;A)</translation>
+        <translation>お気に入り(&amp;E)</translation>
     </message>
     <message>
         <location filename="../basegui.cpp" line="1925"/>
@@ -2026,7 +2026,7 @@ The configuration dialog will be shown now, so you can do it.</source>
     <message>
         <location filename="../baseguiplus.cpp" line="415"/>
         <source>Send &amp;video to screen</source>
-        <translation>ビデオの送信先画面(&amp;V)</translation>
+        <translation>ビデオの送信先画面(&amp;B)</translation>
     </message>
     <message>
         <location filename="../baseguiplus.cpp" line="417"/>
@@ -2051,7 +2051,7 @@ The configuration dialog will be shown now, so you can do it.</source>
     <message>
         <location filename="../baseguiplus.cpp" line="464"/>
         <source>&amp;Restore</source>
-        <translation>復元(&amp;R)</translation>
+        <translation>復元(&amp;A)</translation>
     </message>
     <message>
         <location filename="../baseguiplus.cpp" line="988"/>
@@ -2207,7 +2207,7 @@ The configuration dialog will be shown now, so you can do it.</source>
     <message>
         <location filename="../chromecast.cpp" line="94"/>
         <source>&amp;Stop the SMPlayer web server</source>
-        <translation>SMPlayer サーバーの停止(&amp;S)</translation>
+        <translation>SMPlayer Web サーバーの停止(&amp;S)</translation>
     </message>
 </context>
 <context>
@@ -2835,12 +2835,12 @@ Example: extrastereo,karaoke</source>
     <message>
         <location filename="../filepropertiesdialog.ui" line="287"/>
         <source>&amp;Options:</source>
-        <translation>オプション(&amp;O):</translation>
+        <translation>オプション(&amp;T):</translation>
     </message>
     <message>
         <location filename="../filepropertiesdialog.ui" line="347"/>
         <source>V&amp;ideo filters:</source>
-        <translation>ビデオ フィルター(&amp;I):</translation>
+        <translation>ビデオ フィルター(&amp;L):</translation>
     </message>
     <message>
         <location filename="../filepropertiesdialog.ui" line="406"/>
@@ -2988,12 +2988,12 @@ Example: extrastereo,karaoke</source>
     <message>
         <location filename="../findsubtitles/findsubtitlesconfigdialog.ui" line="132"/>
         <source>&amp;Host:</source>
-        <translation>ホスト(&amp;H):</translation>
+        <translation>ホスト(&amp;B):</translation>
     </message>
     <message>
         <location filename="../findsubtitles/findsubtitlesconfigdialog.ui" line="145"/>
         <source>&amp;Port:</source>
-        <translation>ポート(&amp;P):</translation>
+        <translation>ポート(&amp;A):</translation>
     </message>
     <message>
         <location filename="../findsubtitles/findsubtitlesconfigdialog.ui" line="74"/>
@@ -3824,7 +3824,7 @@ Please check the permissions of that folder.</source>
     <message>
         <location filename="../languages.cpp" line="75"/>
         <source>Guarani</source>
-        <translation>グアラーニ</translation>
+        <translation>グアラニー語</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="76"/>
@@ -3936,7 +3936,7 @@ Please check the permissions of that folder.</source>
         <location filename="../languages.cpp" line="107"/>
         <location filename="../languages.cpp" line="437"/>
         <source>Kannada</source>
-        <translation>カンナダ</translation>
+        <translation>カンナダ語</translation>
     </message>
     <message>
         <location filename="../languages.cpp" line="108"/>
@@ -4874,7 +4874,7 @@ Please check the permissions of that folder.</source>
     <message>
         <location filename="../logwindow.cpp" line="107"/>
         <source>Choose a filename to save under</source>
-        <translation>下に保存するファイル名の選択</translation>
+        <translation>保存するファイル名の選択</translation>
     </message>
     <message>
         <location filename="../logwindow.cpp" line="113"/>
@@ -4994,7 +4994,7 @@ Do you want to overwrite?</source>
         <location filename="../mpvoptions.cpp" line="992"/>
         <location filename="../mpvprocess.h" line="226"/>
         <source>Sample Rate:</source>
-        <translation>サンプル レート</translation>
+        <translation>サンプル レート:</translation>
     </message>
     <message>
         <location filename="../mpvoptions.cpp" line="993"/>
@@ -5558,12 +5558,12 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefadvanced.ui" line="387"/>
         <source>&amp;Options:</source>
-        <translation>オプション(&amp;O):</translation>
+        <translation>オプション(&amp;T):</translation>
     </message>
     <message>
         <location filename="../prefadvanced.ui" line="422"/>
         <source>V&amp;ideo filters:</source>
-        <translation>ビデオ フィルター(&amp;I):</translation>
+        <translation>ビデオ フィルター(&amp;L):</translation>
     </message>
     <message>
         <location filename="../prefadvanced.ui" line="506"/>
@@ -5633,7 +5633,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefadvanced.cpp" line="523"/>
         <source>If you see parts of the video over any other window, you can change the colorkey to fix it. Try to select a color close to black.</source>
-        <translation>何かその他のウィンドウを超えてビデオの部分が見える場合は、修正するのにカラーキーを変更できます。黒に近い色の選択を試行します。</translation>
+        <translation>何かその他のウィンドウの上にビデオの一部が表示される場合は、修正するのにカラーキーを変更できます。黒に近い色の選択を試行します。</translation>
     </message>
     <message>
         <location filename="../prefadvanced.cpp" line="531"/>
@@ -5738,7 +5738,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefadvanced.cpp" line="607"/>
         <source>Autosave %1 log filename</source>
-        <translation>%1 のログのファイル名を自動保存する</translation>
+        <translation>自動保存する %1 のログのファイル名</translation>
     </message>
     <message>
         <location filename="../prefadvanced.cpp" line="608"/>
@@ -5773,12 +5773,12 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefadvanced.cpp" line="107"/>
         <source>Log %1 &amp;output</source>
-        <translation>%1 の出力を記録する(&amp;O)</translation>
+        <translation>%1 の出力を記録する(&amp;L)</translation>
     </message>
     <message>
         <location filename="../prefadvanced.cpp" line="102"/>
         <source>Notify %1 crash&amp;es</source>
-        <translation>%1 のクラッシュを通知する(%E)</translation>
+        <translation>%1 のクラッシュを通知する(&amp;E)</translation>
     </message>
     <message>
         <location filename="../prefadvanced.cpp" line="105"/>
@@ -5932,7 +5932,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefadvanced.ui" line="146"/>
         <source>C&amp;orrect PTS:</source>
-        <translation>PTS を修正する(&amp;O):</translation>
+        <translation>PTS を修正する(&amp;R):</translation>
     </message>
     <message>
         <location filename="../prefadvanced.ui" line="638"/>
@@ -5952,7 +5952,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefadvanced.ui" line="712"/>
         <source>Sa&amp;ve SMPlayer log to a file</source>
-        <translation>ファイルへ SMPlayer のログを保存する(&amp;V)</translation>
+        <translation>ファイルへ SMPlayer のログを保存する(&amp;E)</translation>
     </message>
 </context>
 <context>
@@ -6064,7 +6064,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefdrives.ui" line="72"/>
         <source>Select your &amp;CD device:</source>
-        <translation>お使いの CD デバイスを選択します(&amp;C):</translation>
+        <translation>お使いの CD デバイスを選択します(&amp;L):</translation>
     </message>
     <message>
         <location filename="../prefdrives.ui" line="172"/>
@@ -6079,7 +6079,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefdrives.ui" line="42"/>
         <source>SMPlayer does not choose any CDROM or DVD devices by default. So before you can actually play a CD or DVD you have to select the devices you want to use (they can be the same).</source>
-        <translation>SMPlayer が既定では CDROM または DVD デバイスを選択しません。したがって実際に CD または DVD を再生する前に使用したいデバイスを選択する必要があります (同じにできます)。</translation>
+        <translation>SMPlayer は既定では CDROM または DVD デバイスを選択しません。したがって実際に CD または DVD を再生する前に使用したいデバイスを選択する必要があります (同じにできます)。</translation>
     </message>
     <message>
         <location filename="../prefdrives.cpp" line="262"/>
@@ -6471,7 +6471,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefgeneral.ui" line="35"/>
         <source>Multimedia &amp;engine:</source>
-        <translation>マルチメディア エンジン(&amp;E):</translation>
+        <translation>マルチメディア エンジン(&amp;I):</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="163"/>
@@ -6481,12 +6481,12 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefgeneral.ui" line="220"/>
         <source>Temp&amp;late:</source>
-        <translation>テンプレート(&amp;L)</translation>
+        <translation>テンプレート(&amp;L):</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="240"/>
         <source>F&amp;ormat:</source>
-        <translation>形式(&amp;O):</translation>
+        <translation>形式(&amp;A):</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="269"/>
@@ -6506,7 +6506,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefgeneral.ui" line="641"/>
         <source>Disable &amp;screensaver</source>
-        <translation>スクリーンセーバーを無効にする(&amp;S)</translation>
+        <translation>スクリーンセーバーを無効にする(&amp;L)</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="775"/>
@@ -6521,7 +6521,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefgeneral.ui" line="894"/>
         <source>Use s&amp;oftware volume control</source>
-        <translation>ソフトウェアのボリューム コントロールを使用する(&amp;O)</translation>
+        <translation>ソフトウェアのボリューム コントロールを使用する(&amp;W)</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="917"/>
@@ -6541,7 +6541,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefgeneral.ui" line="593"/>
         <source>D&amp;irect rendering</source>
-        <translation>直接描画(&amp;R)</translation>
+        <translation>直接描画(&amp;I)</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="600"/>
@@ -6551,7 +6551,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefgeneral.cpp" line="1201"/>
         <source>Double buffering fixes flicker by storing two frames in memory, and displaying one while decoding another. If disabled it can affect OSD negatively, but often removes OSD flickering.</source>
-        <translation>ダブル バッファーはメモリに 2 つのフレームが保存されるのと、別のデコード中の表示によるちらつきを修正します。無効な場合は OSD を悪化させることがありますが、大抵 OSD のちらつきを削除します。</translation>
+        <translation>ダブル バッファーは 2 つのフレームをメモリに保存し、一方を表示しながらもう一方をデコードすることでちらつきを解消します。無効にすると OSD に悪影響を与えることがありますが、多くの場合 OSD のちらつきはなくなります。</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="435"/>
@@ -6686,7 +6686,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefgeneral.ui" line="1253"/>
         <source>Audi&amp;o:</source>
-        <translation>オーディオ(&amp;O):</translation>
+        <translation>オーディオ(&amp;I):</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="1207"/>
@@ -6726,7 +6726,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefgeneral.ui" line="586"/>
         <source>Use s&amp;oftware video equalizer</source>
-        <translation>ソフトウェアのビデオ イコライザーを使用する(&amp;O)</translation>
+        <translation>ソフトウェアのビデオ イコライザーを使用する(&amp;J)</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="685"/>
@@ -6836,7 +6836,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefgeneral.ui" line="283"/>
         <source>&amp;Close when finished playback</source>
-        <translation>再生の完了時に閉じる(&amp;C)</translation>
+        <translation>再生の完了時に閉じる(&amp;W)</translation>
     </message>
     <message>
         <location filename="../prefgeneral.cpp" line="492"/>
@@ -6943,7 +6943,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefgeneral.cpp" line="1099"/>
         <source>&lt;b&gt;multiple ini files&lt;/b&gt;: one ini file will be used for each played file. Those ini files will be saved in the folder %1</source>
-        <translation>&lt;b&gt;複数の ini ファイル&lt;/b&gt;: 1 つの ini ファイルは再生されるファイルごとに使用されます。それらの ini ファイルはフォルダ %1 に保存されます</translation>
+        <translation>&lt;b&gt;複数の ini ファイル&lt;/b&gt;: 1 つの ini ファイルは再生されるファイルごとに使用されます。それらの ini ファイルはフォルダー %1 に保存されます</translation>
     </message>
     <message>
         <location filename="../prefgeneral.cpp" line="1087"/>
@@ -6998,7 +6998,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefgeneral.cpp" line="1285"/>
         <source>This option also applies for the mute control.</source>
-        <translation>このオプションはミュート コントロールにも適用します。</translation>
+        <translation>このオプションはミュート コントロールにも適用されます。</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="879"/>
@@ -7033,7 +7033,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefgeneral.ui" line="654"/>
         <source>Swit&amp;ch screensaver off</source>
-        <translation>スクリーンセーバーをオフにする(&amp;C)</translation>
+        <translation>スクリーンセーバーをオフにする(&amp;H)</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="661"/>
@@ -7058,7 +7058,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefgeneral.cpp" line="1306"/>
         <source>Maximum A-V sync correction per frame (in seconds)</source>
-        <translation>1 フレームあたりの 最大 A-V 同期の修正です (秒)</translation>
+        <translation>1 フレームあたりの最大 A-V 同期修正量 (秒)</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="955"/>
@@ -7078,7 +7078,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefgeneral.ui" line="1028"/>
         <source>A-V sync &amp;correction</source>
-        <translation>A-V 同期の修正(&amp;C)</translation>
+        <translation>A-V 同期の修正(&amp;Y)</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="1051"/>
@@ -7113,7 +7113,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefgeneral.cpp" line="494"/>
         <source>slower dive mode</source>
-        <translation>高速ダイブ モード</translation>
+        <translation>低速ダイブ モード</translation>
     </message>
     <message>
         <location filename="../prefgeneral.ui" line="392"/>
@@ -7141,7 +7141,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefinput.ui" line="107"/>
         <source>Select &amp;keys...</source>
-        <translation>キーの選択(&amp;K)...</translation>
+        <translation>キーの選択(&amp;E)...</translation>
     </message>
     <message>
         <location filename="../prefinput.ui" line="117"/>
@@ -7190,12 +7190,12 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefinput.ui" line="57"/>
         <source>Here you can change any key shortcut. To do it double click or press enter over a shortcut cell. Optionally you can also save the list to share it with other people or load it in another computer.</source>
-        <translation>ここではすべてのショートカットを変更できます。それにはショートカット セルの上でダブル クリックまたは enter を押します。また任意にその他の人または別のコンピューターでの読み込みおよび共有するのに一覧を保存できます。</translation>
+        <translation>ここではすべてのショートカットを変更できます。それにはショートカット セルの上でダブル クリックまたは enter を押します。また、ほかの人と共有したり別のコンピューターで読み込んだりできるように、一覧を保存することもできます。</translation>
     </message>
     <message>
         <location filename="../prefinput.cpp" line="183"/>
         <source>Here you can change any key shortcut. To do it double click or start typing over a shortcut cell. Optionally you can also save the list to share it with other people or load it in another computer.</source>
-        <translation>ここではすべてのショートカットを変更できます。それにはショートカット セルの上でダブル クリックまたは入力を開始します。また任意にその他の人または別のコンピューターで読み込みおよび共有するのに一覧を保存できます。</translation>
+        <translation>ここではすべてのショートカットを変更できます。それにはショートカット セルの上でダブル クリックまたは入力を開始します。また、ほかの人と共有したり別のコンピューターで読み込んだりできるように、一覧を保存することもできます。</translation>
     </message>
     <message>
         <location filename="../prefinput.ui" line="177"/>
@@ -7245,7 +7245,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefinput.cpp" line="414"/>
         <source>Wheel function</source>
-        <translation>ボタンの機能</translation>
+        <translation>ホイールの機能</translation>
     </message>
     <message>
         <location filename="../prefinput.cpp" line="415"/>
@@ -7593,7 +7593,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefinput.cpp" line="430"/>
         <source>By enabling this option the left click is delayed %1 milliseconds because it&apos;s necessary to wait that time to know if there&apos;s a double click or not.</source>
-        <translation>このオプションを有効にすると左クリックは %1 秒遅れます。ダブル クリックがあるかどうかを知るためにその間待つ必要があるためです。</translation>
+        <translation>このオプションを有効にすると左クリックは %1 ミリ秒遅れます。ダブル クリックがあるかどうかを知るためにその間待つ必要があるためです。</translation>
     </message>
     <message>
         <location filename="../prefinput.cpp" line="103"/>
@@ -7622,7 +7622,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
         <location filename="../prefinput.ui" line="480"/>
         <location filename="../prefinput.cpp" line="170"/>
         <source>&amp;Change speed</source>
-        <translation>速度の変更(&amp;C)</translation>
+        <translation>速度の変更(&amp;A)</translation>
     </message>
     <message>
         <location filename="../prefinput.cpp" line="436"/>
@@ -7652,7 +7652,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefinput.ui" line="437"/>
         <source>M&amp;ouse wheel functions</source>
-        <translation>マウス ホイールの機能(&amp;O)</translation>
+        <translation>マウス ホイールの機能(&amp;H)</translation>
     </message>
     <message>
         <location filename="../prefinput.ui" line="449"/>
@@ -7733,7 +7733,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefinterface.cpp" line="209"/>
         <source>&amp;Short jump</source>
-        <translation>短いジャンプ(&amp;S)</translation>
+        <translation>短いジャンプ(&amp;J)</translation>
     </message>
     <message>
         <location filename="../prefinterface.cpp" line="180"/>
@@ -7768,7 +7768,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefinterface.ui" line="365"/>
         <source>St&amp;yle:</source>
-        <translation>スタイル(&amp;Y):</translation>
+        <translation>スタイル(&amp;L):</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="251"/>
@@ -7818,7 +7818,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefinterface.ui" line="447"/>
         <source>&amp;Change...</source>
-        <translation>変更(&amp;C)...</translation>
+        <translation>変更(&amp;B)...</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="456"/>
@@ -8013,12 +8013,12 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefinterface.cpp" line="267"/>
         <source>Scale fact&amp;or:</source>
-        <translation>倍率(&amp;O):</translation>
+        <translation>倍率(&amp;A):</translation>
     </message>
     <message>
         <location filename="../prefinterface.cpp" line="270"/>
         <source>Pixel rati&amp;o:</source>
-        <translation>ピクセル比(&amp;O):</translation>
+        <translation>ピクセル比(&amp;P):</translation>
     </message>
     <message>
         <location filename="../prefinterface.cpp" line="757"/>
@@ -8100,7 +8100,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
         <location filename="../prefinterface.cpp" line="816"/>
         <location filename="../prefinterface.cpp" line="820"/>
         <source>Select the time that should be go forward or backward when you choose the %1 action.</source>
-        <translation>%1動作を選択するときに進むか戻る時間を選択します。</translation>
+        <translation>%1 動作を選択するときに進むか戻る時間を選択します。</translation>
     </message>
     <message>
         <location filename="../prefinterface.cpp" line="813"/>
@@ -8338,7 +8338,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefinterface.ui" line="833"/>
         <source>Display in &amp;compact mode too</source>
-        <translation>コンパクト モードでも表示する(&amp;C)</translation>
+        <translation>コンパクト モードでも表示する(&amp;P)</translation>
     </message>
     <message>
         <location filename="../prefinterface.cpp" line="251"/>
@@ -8353,7 +8353,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefinterface.cpp" line="769"/>
         <source>If this option is enabled the video window will be hidden when playing audio files.</source>
-        <translation>このオプションが有効な場合ウィンドウはオーディオ ファイルの再生中に非表示になります。</translation>
+        <translation>このオプションが有効な場合ビデオ ウィンドウはオーディオ ファイルの再生中に非表示になります。</translation>
     </message>
     <message>
         <location filename="../prefinterface.ui" line="157"/>
@@ -8416,7 +8416,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefnetwork.ui" line="209"/>
         <source>&amp;User agent:</source>
-        <translation>ユーザー エージェント(&amp;U)</translation>
+        <translation>ユーザー エージェント(&amp;U):</translation>
     </message>
     <message>
         <location filename="../prefnetwork.ui" line="227"/>
@@ -8466,7 +8466,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefnetwork.ui" line="409"/>
         <source>&amp;Overwrite existing VTT files</source>
-        <translation>既存の VTT ファイルを上書きする(&amp;O)</translation>
+        <translation>既存の VTT ファイルを上書きする(&amp;E)</translation>
     </message>
     <message>
         <location filename="../prefnetwork.ui" line="416"/>
@@ -8491,13 +8491,13 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefnetwork.ui" line="499"/>
         <source>&amp;Host:</source>
-        <translation>ホスト(&amp;H):</translation>
+        <translation>ホスト(&amp;B):</translation>
     </message>
     <message>
         <location filename="../prefnetwork.ui" line="321"/>
         <location filename="../prefnetwork.ui" line="512"/>
         <source>&amp;Port:</source>
-        <translation>ポート(&amp;P):</translation>
+        <translation>ポート(&amp;A):</translation>
     </message>
     <message>
         <location filename="../prefnetwork.ui" line="200"/>
@@ -8855,32 +8855,32 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefperformance.ui" line="77"/>
         <source>realtime</source>
-        <translation>realtime</translation>
+        <translation>リアルタイム</translation>
     </message>
     <message>
         <location filename="../prefperformance.ui" line="82"/>
         <source>high</source>
-        <translation>high</translation>
+        <translation>高</translation>
     </message>
     <message>
         <location filename="../prefperformance.ui" line="87"/>
         <source>abovenormal</source>
-        <translation>abovenormal</translation>
+        <translation>通常以上</translation>
     </message>
     <message>
         <location filename="../prefperformance.ui" line="92"/>
         <source>normal</source>
-        <translation>normal</translation>
+        <translation>通常</translation>
     </message>
     <message>
         <location filename="../prefperformance.ui" line="97"/>
         <source>belownormal</source>
-        <translation>belownormal</translation>
+        <translation>通常以下</translation>
     </message>
     <message>
         <location filename="../prefperformance.ui" line="102"/>
         <source>idle</source>
-        <translation>idle</translation>
+        <translation>アイドル</translation>
     </message>
     <message>
         <location filename="../prefperformance.ui" line="145"/>
@@ -8985,7 +8985,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefperformance.cpp" line="384"/>
         <source>Possible values:&lt;br&gt; &lt;b&gt;Yes&lt;/b&gt;: it will try the fastest method to switch the audio track (it might not work with some formats).&lt;br&gt; &lt;b&gt;No&lt;/b&gt;: the MPlayer process will be restarted whenever you change the audio track.&lt;br&gt; &lt;b&gt;Auto&lt;/b&gt;: SMPlayer will decide what to do according to the MPlayer version.</source>
-        <translation>可能な値:&lt;br&gt; &lt;b&gt;はい&lt;/b&gt;: オーディオ トラックの切り替えに最速の方法を試行します (一部の形式では動作しない可能性があります).&lt;br&gt; &lt;b&gt;いいえ&lt;/b&gt;: MPlayer プロセスはオーディオ トラックの切り替え時にいつも再起動されます。&lt;br&gt; &lt;b&gt;自動&lt;/b&gt;: SMPlayer は MPlayer バージョンによってどうするかを決定します。</translation>
+        <translation>可能な値:&lt;br&gt; &lt;b&gt;はい&lt;/b&gt;: オーディオ トラックの切り替えに最速の方法を試行します (一部の形式では動作しない可能性があります)。&lt;br&gt; &lt;b&gt;いいえ&lt;/b&gt;: MPlayer プロセスはオーディオ トラックの切り替え時にいつも再起動されます。&lt;br&gt; &lt;b&gt;自動&lt;/b&gt;: SMPlayer は MPlayer バージョンによってどうするかを決定します。</translation>
     </message>
     <message>
         <location filename="../prefperformance.cpp" line="404"/>
@@ -9020,7 +9020,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefperformance.ui" line="339"/>
         <source>&amp;Cache</source>
-        <translation>キャッシュ(&amp;C)</translation>
+        <translation>キャッシュ(&amp;E)</translation>
     </message>
     <message>
         <location filename="../prefperformance.ui" line="448"/>
@@ -9060,12 +9060,12 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefperformance.ui" line="244"/>
         <source>Loop &amp;filter</source>
-        <translation>ループ フィルター(&amp;F)</translation>
+        <translation>ループ フィルター(&amp;L)</translation>
     </message>
     <message>
         <location filename="../prefperformance.cpp" line="362"/>
         <source>This option allows to skips the loop filter (AKA deblocking) during H.264 decoding. Since the filtered frame is supposed to be used as reference for decoding dependent frames this has a worse effect on quality than not doing deblocking on e.g. MPEG-2 video. But at least for high bitrate HDTV this provides a big speedup with no visible quality loss.</source>
-        <translation>このオプションは H.264 のデコード中のループ フィルター (別名: ブロック除去) のスキップを許可します。フィルターされたフレームは依存するフレームのデコードの参照として使用されると推量されますのでこれには MPEG-2 ビデオなどでブロック解除をしないこと以上に品質に悪影響があります。しかし少なくとも高ビットレート HDTV にはこれは目に見える品質劣化なしで多大な高速化をもたらします。</translation>
+        <translation>このオプションは H.264 のデコード中のループ フィルター (別名: ブロック除去) のスキップを許可します。フィルターされたフレームは依存するフレームのデコードの参照として使用されると推量されますのでこれには MPEG-2 ビデオなどでブロック除去をしないこと以上に品質に悪影響があります。しかし少なくとも高ビットレート HDTV にはこれは目に見える品質劣化なしで多大な高速化をもたらします。</translation>
     </message>
     <message>
         <location filename="../prefperformance.cpp" line="36"/>
@@ -9121,7 +9121,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefperformance.cpp" line="349"/>
         <source>vaapi: for the opengl and vaapi video outputs. For Intel GPUs only.</source>
-        <translation>vappi: opengl および vaapi ビデオ出力用。Intel の GPU のみ。</translation>
+        <translation>vaapi: opengl および vaapi ビデオ出力用。Intel の GPU のみ。</translation>
     </message>
     <message>
         <location filename="../prefperformance.cpp" line="350"/>
@@ -9419,7 +9419,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefplaylist.cpp" line="227"/>
         <source>Get info automatically about files added</source>
-        <translation>追加されるファイルについての自動的に情報を取得する</translation>
+        <translation>追加されるファイルについて自動的に情報を取得する</translation>
     </message>
     <message>
         <location filename="../prefplaylist.cpp" line="204"/>
@@ -9499,7 +9499,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefplaylist.ui" line="157"/>
         <source>Display title name instead of &amp;filename</source>
-        <translation>ファイル名の代わりにタイトル名を表示する(&amp;F)</translation>
+        <translation>ファイル名の代わりにタイトル名を表示する(&amp;S)</translation>
     </message>
     <message>
         <location filename="../prefplaylist.ui" line="164"/>
@@ -9861,7 +9861,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefsubtitles.ui" line="583"/>
         <source>Verti&amp;cal:</source>
-        <translation>垂直(&amp;C):</translation>
+        <translation>垂直(&amp;G):</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.ui" line="619"/>
@@ -9891,7 +9891,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefsubtitles.ui" line="730"/>
         <source>&amp;Outline:</source>
-        <translation>アウトライン(&amp;O):</translation>
+        <translation>アウトライン(&amp;N):</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.ui" line="750"/>
@@ -9906,7 +9906,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefsubtitles.ui" line="839"/>
         <source>Use custo&amp;m style</source>
-        <translation>カスタム スタイルを使用する(&amp;M)</translation>
+        <translation>カスタム スタイルを使用する(&amp;A)</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.cpp" line="468"/>
@@ -9964,7 +9964,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefsubtitles.cpp" line="418"/>
         <source>When this option is on, the encoding of the subtitles will be tried to be autodetected for the given language. It will fall back to the default encoding if the autodetection fails. This option requires a %1 with ENCA support.</source>
-        <translation>このオプションがオンだと、字幕のエンコードは与えられた言語の自動検出に試行されます。自動検出が失敗する場合は既定のエンコードに戻ります。このオプションは ENCA サポート付きでコンパイルされた %1 を必要とします。</translation>
+        <translation>このオプションがオンだと、指定された言語の字幕エンコードの自動検出が試行されます。自動検出が失敗する場合は既定のエンコードに戻ります。このオプションは ENCA サポート付きでコンパイルされた %1 を必要とします。</translation>
     </message>
     <message>
         <location filename="../prefsubtitles.cpp" line="438"/>
@@ -10152,7 +10152,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../preftv.ui" line="90"/>
         <source>&amp;Check for new channels on startup</source>
-        <translation>起動時に新しいチャンネルがあるか確認する(&amp;C)</translation>
+        <translation>起動時に新しいチャンネルがあるか確認する(&amp;H)</translation>
     </message>
 </context>
 <context>
@@ -10175,7 +10175,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../prefupdates.ui" line="104"/>
         <source>&amp;Open an informative page after an upgrade</source>
-        <translation>アップグレード後に情報ページを開く(&amp;O)</translation>
+        <translation>アップグレード後に情報ページを開く(&amp;E)</translation>
     </message>
     <message>
         <location filename="../prefupdates.cpp" line="46"/>
@@ -10266,7 +10266,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../clhelp.cpp" line="135"/>
         <source>tries to make a connection to another running instance and send to it the specified action. Example: -send-action pause The rest of options (if any) will be ignored and the application will exit. It will return 0 on success or -1 on failure.</source>
-        <translation>別の実行中のインスタンスへの接続と指定された動作の送信を試行します。例: -send-action pause 残りのオプションは (あれば) 無視されてアプリケーションは終了します。成功時には 0 または 失敗時には -1 を返します。</translation>
+        <translation>別の実行中のインスタンスへの接続と指定された動作の送信を試行します。例: -send-action pause 残りのオプションは (あれば) 無視されてアプリケーションは終了します。成功時には 0、失敗時には -1 を返します。</translation>
     </message>
     <message>
         <location filename="../clhelp.cpp" line="142"/>
@@ -10343,7 +10343,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../clhelp.cpp" line="98"/>
         <source>subtitle_file</source>
-        <translation>subtitle_file</translation>
+        <translation>字幕ファイル</translation>
     </message>
     <message>
         <location filename="../clhelp.cpp" line="168"/>
@@ -10402,12 +10402,12 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../clhelp.cpp" line="99"/>
         <source>width</source>
-        <translation>width</translation>
+        <translation>幅</translation>
     </message>
     <message>
         <location filename="../clhelp.cpp" line="99"/>
         <source>height</source>
-        <translation>height</translation>
+        <translation>高さ</translation>
     </message>
     <message>
         <location filename="../clhelp.cpp" line="101"/>
@@ -10432,7 +10432,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../clhelp.cpp" line="171"/>
         <source>sets the media title for the first video.</source>
-        <translation>最初のビデオに読み込まれるメディア ファイルを設定します。</translation>
+        <translation>最初のビデオのメディア タイトルを設定します。</translation>
     </message>
     <message>
         <location filename="../clhelp.cpp" line="174"/>
@@ -10651,7 +10651,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../stereo3ddialog.ui" line="33"/>
         <source>&amp;Output format:</source>
-        <translation>出力形式(&amp;O)</translation>
+        <translation>出力形式(&amp;O):</translation>
     </message>
     <message>
         <location filename="../stereo3ddialog.cpp" line="26"/>
@@ -10746,12 +10746,12 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../stereo3ddialog.cpp" line="54"/>
         <source>Interleaved rows (left eye has top row, right eye starts on next row)</source>
-        <translation>インターリーブ列 (左目は上の列、右目は次の列)</translation>
+        <translation>インターリーブ行 (左目は上の行、右目は次の行)</translation>
     </message>
     <message>
         <location filename="../stereo3ddialog.cpp" line="55"/>
         <source>Interleaved rows (right eye has top row, left eye starts on next row)</source>
-        <translation>インターリーブ列 (右目は上の列、左目は次の列)</translation>
+        <translation>インターリーブ行 (右目は上の行、左目は次の行)</translation>
     </message>
     <message>
         <location filename="../stereo3ddialog.cpp" line="57"/>
@@ -10784,7 +10784,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../findsubtitles/subchooserdialog.ui" line="19"/>
         <source>This archive contains more than one subtitle file. Please choose the ones you want to extract.</source>
-        <translation>このアーカイブは 1 個以上の字幕ファイルを含みます。展開したいものを選択してください。</translation>
+        <translation>このアーカイブは 複数の字幕ファイルを含みます。展開したいものを選択してください。</translation>
     </message>
     <message>
         <location filename="../findsubtitles/subchooserdialog.ui" line="68"/>
@@ -11022,7 +11022,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../videoequalizer.ui" line="22"/>
         <source>&amp;Contrast</source>
-        <translation>コントラスト(&amp;C)</translation>
+        <translation>コントラスト(&amp;O)</translation>
     </message>
     <message>
         <location filename="../videoequalizer.ui" line="76"/>
@@ -11160,7 +11160,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../videopreview/videopreview.cpp" line="416"/>
         <source>The mplayer process didn&apos;t run</source>
-        <translation>mplayer プロセスが実行しませんでした</translation>
+        <translation>mplayer プロセスが実行されませんでした</translation>
     </message>
     <message>
         <location filename="../videopreview/videopreview.cpp" line="530"/>
@@ -11259,7 +11259,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../videopreview/videopreviewconfigdialog.ui" line="56"/>
         <source>&amp;Columns:</source>
-        <translation>列(&amp;C):</translation>
+        <translation>列(&amp;L):</translation>
     </message>
     <message>
         <location filename="../videopreview/videopreviewconfigdialog.ui" line="92"/>
@@ -11360,7 +11360,7 @@ Playlist file name must end with a specific suffix which is pls, xspf or m3u. &a
     <message>
         <location filename="../videopreview/videopreviewconfigdialog.ui" line="291"/>
         <source>Remember folder used to &amp;save the preview</source>
-        <translation>プレビューの保存に使用されたフォルダーを記憶する(&amp;S)</translation>
+        <translation>プレビューの保存に使用されたフォルダーを記憶する(&amp;B)</translation>
     </message>
 </context>
 <context>
